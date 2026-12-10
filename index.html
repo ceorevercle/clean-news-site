@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>클린 뉴스 (미리보기)</title>
+<meta name="claude:search" content="광고 없는 텍스트 뉴스 리더 미리보기. 금리, 회사채, 비트코인, 암호화폐, 서울 부동산 탭을 눌러 여러 언론사가 보도한 이슈를 대표 제목과 짧은 요약으로 읽고, 관련 기사 링크를 펼쳐 볼 수 있다. 이미지 없는 단순한 카드 목록 형태의 뉴스 모아보기 페이지.">
+
+<!--
+  임시 미리보기 화면. 디자인은 최소한만 적용.
+  OpenUI 단계에서 이 파일 대신 React 컴포넌트로 교체 예정.
+  데이터 계약(data contract)은 README.md의 "데이터 구조" 참고.
+-->
+<style>
+  :root {
+    --bg: #fafaf8; --fg: #1d1d1b; --muted: #6b6b66; --line: #e4e4df;
+    --accent: #2f5d50; --card: #ffffff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #161615; --fg: #ececea; --muted: #9a9a94; --line: #2b2b29; --accent: #8cc3b0; --card: #1e1e1c; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg);
+         font: 17px/1.7 "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", system-ui, sans-serif; }
+  header { max-width: 760px; margin: 0 auto; padding: 28px 20px 8px; }
+  h1 { font-size: 22px; margin: 0; letter-spacing: -0.02em; }
+  .meta { color: var(--muted); font-size: 14px; }
+  nav { position: sticky; top: 0; background: var(--bg); border-bottom: 1px solid var(--line); z-index: 1; }
+  nav .tabs { max-width: 760px; margin: 0 auto; padding: 0 12px; display: flex; gap: 4px; overflow-x: auto; }
+  nav button { border: 0; background: none; color: var(--muted); font: inherit; font-size: 15px;
+               padding: 12px 10px; cursor: pointer; white-space: nowrap; border-bottom: 2px solid transparent; }
+  nav button[aria-selected="true"] { color: var(--fg); border-bottom-color: var(--accent); font-weight: 600; }
+  main { max-width: 760px; margin: 0 auto; padding: 16px 20px 60px; }
+  .cat-desc { color: var(--muted); font-size: 14px; margin: 4px 0 16px; }
+  article { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 18px 20px; margin-bottom: 14px; }
+  article h2 { font-size: 18px; line-height: 1.5; margin: 0 0 6px; letter-spacing: -0.01em; }
+  .badge { display: inline-block; font-size: 12px; color: var(--accent); border: 1px solid currentColor;
+           border-radius: 99px; padding: 0 8px; margin-right: 6px; vertical-align: 2px; }
+  .summary { margin: 8px 0; }
+  .summary.empty { color: var(--muted); font-size: 14px; font-style: italic; }
+  details { margin-top: 8px; font-size: 14px; }
+  summary { cursor: pointer; color: var(--muted); }
+  ul { margin: 8px 0 0; padding-left: 18px; }
+  li a { color: var(--fg); }
+  li .src { color: var(--muted); }
+  .empty-state { color: var(--muted); padding: 40px 0; text-align: center; }
+  footer { max-width: 760px; margin: 0 auto; padding: 0 20px 40px; color: var(--muted); font-size: 13px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>클린 뉴스</h1>
+  <div class="meta" id="generated"></div>
+</header>
+<nav><div class="tabs" role="tablist" id="tabs"></div></nav>
+<main id="main"></main>
+<footer>제목과 링크만 모아 보여줍니다. 기사 원문과 저작권은 각 언론사에 있습니다.</footer>
+
+<script src="news-data.js"></script>
+<script>
+  const data = window.NEWS_DATA;
+  const $ = (id) => document.getElementById(id);
+  const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[c]));
+  const fmt = (iso) => iso ? new Date(iso).toLocaleString("ko-KR", { month: "short", day: "numeric", hour: "2-digit", minute: "2-digit" }) : "";
+
+  function render(catId) {
+    const cat = data.categories.find((c) => c.id === catId);
+    document.querySelectorAll("#tabs button").forEach((b) => b.setAttribute("aria-selected", b.dataset.id === catId));
+    if (!cat.stories.length) { $("main").innerHTML = `<p class="empty-state">아직 수집된 이슈가 없습니다.</p>`; return; }
+    $("main").innerHTML = `<p class="cat-desc">${esc(cat.description)}</p>` + cat.stories.map((s) => `
+      <article>
+        <h2><span class="badge">언론사 ${s.sourceCount}곳</span>${esc(s.headline)}</h2>
+        <p class="summary ${s.summary ? "" : "empty"}">${s.summary ? esc(s.summary) : "요약 준비 중"}</p>
+        <div class="meta">최근 보도 ${fmt(s.updatedAt)}</div>
+        <details><summary>관련 기사 ${s.articles.length}건</summary>
+          <ul>${s.articles.map((a) => `<li><a href="${esc(a.url)}" target="_blank" rel="noopener noreferrer">${esc(a.title)}</a> <span class="src">· ${esc(a.source)}</span></li>`).join("")}</ul>
+        </details>
+      </article>`).join("");
+    try { localStorage.setItem("lastCat", catId); } catch {}
+  }
+
+  if (!data) {
+    $("main").innerHTML = `<p class="empty-state">데이터가 없습니다. <code>node scripts/collect.mjs</code>를 먼저 실행하세요.</p>`;
+  } else {
+    $("generated").textContent = `갱신: ${fmt(data.generatedAt)}`;
+    $("tabs").innerHTML = data.categories.map((c) =>
+      `<button role="tab" data-id="${c.id}">${esc(c.name)}</button>`).join("");
+    $("tabs").addEventListener("click", (e) => { const b = e.target.closest("button"); if (b) render(b.dataset.id); });
+    let start = data.categories[0].id;
+    try { const s = localStorage.getItem("lastCat"); if (data.categories.some((c) => c.id === s)) start = s; } catch {}
+    render(start);
+  }
+</script>
+</body>
+</html>
