@@ -1,5 +1,5 @@
 window.NEWS_DATA = {
-  "generatedAt": "2026-12-11T03:01:51.825Z",
+  "generatedAt": "2026-12-11T09:01:51.245Z",
   "categories": [
     {
       "id": "rates",
@@ -9,21 +9,27 @@ window.NEWS_DATA = {
         {
           "id": "rates-1",
           "headline": "美연준, 기준금리 0.25%p 인상…내년 2차례 추가 인상 시사",
-          "summary": "연준이 위원 전원 찬성으로 기준금리를 0.25%p 올려 4.00~4.25%로 정했다. 점도표에는 내년에도 두 번 더 올릴 수 있다는 신호가 담겼다.",
-          "sourceCount": 15,
-          "updatedAt": "2026-12-10T21:35:44.000Z",
-          "score": 147.3,
+          "summary": "연준이 금리를 0.25%포인트 올려 4.25%가 되면서 한미 금리차가 1%포인트로 다시 벌어졌다. 한국은행은 가계대출 1208조원 부담 속에 추가 인상 여부를 고민하게 됐다는 보도가 나왔다.",
+          "sourceCount": 13,
+          "updatedAt": "2026-12-11T05:23:55.000Z",
+          "score": 128.2,
           "articles": [
             {
-              "title": "美 기준금리 0.25%p 인상…내년에도 최소 두차례 더 올린다(상보)",
-              "source": "머니투데이",
-              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1hTlFoVWh4c1kyeDR6Nk5tMDFsaXpMa05SZE9qcEExZUNIdkYtNG9lcUcwclBpTFFtUGt3Qm1SSFBYSEdheURQamVzUE02cHFyMHdidVdlWTBTNVJfVWJkbEUyV1hVYUdQ0gFuQVVfeXFMTWdremRsNzFVcWVudTNPeGxORkxiYUgyLUMySm9DczZ0LW5GanNOcDY2d3phOVRjaG1FSnNXNlZGM1kzcjl0QUQ3QjNSWVVpck40YXRvVzlTMTJEN012Y0h6d05WZE1QbnFEdTFvakE?oc=5",
-              "publishedAt": "2026-12-10T21:35:44.000Z"
+              "title": "美 연준, 만장일치로 금리 0.25%P 인상…한미 금리차 1%P",
+              "source": "서울경제",
+              "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5fTWt0Q2JKQlFoQVR3dG9XZVRfSDJhN3hQNUJ2UVlwdEdWR3B3QVV1aEp3ZkZyb0Y0bTItQmljTmdEVnB6cjFwaHRCZWVkakNCYnfSAVNBVV95cUxNVHNZSUlDazhOZFh1TmE5UHdydlprWkp4VktGZ1h3dEJHMzJNdWNzVE95QWNJSzdIWGZ4c2JfY2IzalpCYUUydkh5cjdnTUtDeHNqVQ?oc=5",
+              "publishedAt": "2026-12-11T05:23:55.000Z"
+            },
+            {
+              "title": "美연준, 금리 0.25%p 인상… 워시 \"동시다발 긴축 시대\"",
+              "source": "조선일보",
+              "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQmNJX2RwX3VCTFFkb3FEdVJmbTFSbHR5ZlhwamNEcGZkUWIwaDdwZXI3QTJ0d2hDYUxUeW9md1ZQTUdEWkxPb2VLNmo2OHI4UDBmRVBXbnY5U0JiMFljcVlFT2hjTFVhWkhHNXF3Q2l2c1FFZUllOVU3SEpvc2lNMk5hZWFFWVNYdFItYXpn?oc=5",
+              "publishedAt": "2026-12-10T15:31:00.000Z"
             },
             {
               "title": "미 연준, 기준금리 0.25%P 올려…내년 추가 인상 가능성 시사",
               "source": "VOA 한국어 홈페이지",
-              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBOTzkwRTB5cVdiaDNOY0ljUmtxaTQ0QVhwNUFrNUdTekc2QkdnTzlLNnpVOUFMdEJ4R2ZidkxpT2xJQmFxU0tncEVuZ3FhUG5JY1pNSTN2OElGQ3A3eGU4UE9SQXVHU2dfZEJNUWJB0gFuQVVfeXFMUE5POTBFMHlxV2JoM05jSWNSa3FpNDRBWHA1QWs1R1N6RzZCR2dPOUs2elU5QUx0QnhHZmJ2TGlPbElCYXFTS2dwRW5ncWFQbkljWk1JM3Y4SUZDcDd4ZThQT1JBdUdTZ19kQk1RYkE?oc=5",
+              "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5PNmdYd1doeEF6WkMwejNEMHU0blZxQXdYaFZxbFZSdkptZEIxRzk0cEVWMThwZTZyWW5YZngwVmVhMzRBWGsxUzNSQkFQQnViT1YyRzF3UmFYRm1hUnlOVGlDUlYwdnRadmNR0gFuQVVfeXFMUE5POTBFMHlxV2JoM05jSWNSa3FpNDRBWHA1QWs1R1N6RzZCR2dPOUs2elU5QUx0QnhHZmJ2TGlPbElCYXFTS2dwRW5ncWFQbkljWk1JM3Y4SUZDcDd4ZThQT1JBdUdTZ19kQk1RYkE?oc=5",
               "publishedAt": "2026-12-10T13:00:07.000Z"
             },
             {
@@ -33,22 +39,22 @@ window.NEWS_DATA = {
               "publishedAt": "2026-12-10T10:43:00.000Z"
             },
             {
-              "title": "美연준 석달만에 금리인상 … 내년 2차례 추가인상 시사",
-              "source": "매일경제",
-              "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9kcDlQWDEwQmdxSTRTdjJYaGtjRW9rYVJDbDJwTFZMRURHOFNkS1dqR3NMdlZzb29VV0dSdFdPdHFQVURDLTlKcjFjaTljMUhSNFE?oc=5",
-              "publishedAt": "2026-12-10T08:42:09.000Z"
+              "title": "미 연준, 금리 0.25%p 인상… 한미 금리차 1%p로 재확대",
+              "source": "국제신문",
+              "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWjdvcFNOMDRScEZoTEpsY0F3dU03VURuNGR5OTRHNjZpczlhZHVXMURpYURaN1MtTjNFVWc0LUVQSEdNT1dyUTIzX0NRZ25YNFZVU3FFS29rUXExUFpQcXBDQzA0NUg1ZWZ6dXM3ZDQxX2x1UUwxemZmOWNmdnZ3am9OeUhsWk1IWXZjQjR3?oc=5",
+              "publishedAt": "2026-12-10T08:23:00.000Z"
             },
             {
-              "title": "美 연준, 기준금리 0.25%p 만장일치 인상∙∙∙비트코인 향방은?",
-              "source": "이투데이",
-              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFByQ1RXelFYN2dCNzBaR1BHUmpobzNWT2JBY2NTT3dOc2RMa0hZMDBZQUlnSnhiT2luTmMwcTNNSFY5VjNzX2E5TE5QU1lLWngwTzBQZQ?oc=5",
-              "publishedAt": "2026-12-10T06:59:00.000Z"
+              "title": "미 연준 금리 4.25%로 인상…한미 금리차 1.00%p 확대",
+              "source": "Dosya Haber",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5uT1lrTHZLTFk0UkZiZld1WGo3M1JvelB5emd1SFdSZzVYY1I5WGI4LWM3SndDN3pWY2dEdmpyNXg2OHh3QUNtdDlVQ2ZueEdkaFdfVk5zclFTckJ5dmpwcXBVWi1XS2p4ZWU1Szl2NVY?oc=5",
+              "publishedAt": "2026-12-09T23:34:00.000Z"
             },
             {
-              "title": "美 연준, 기준금리 0.25%포인트 인상 결정",
-              "source": "VOV World",
-              "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcWJpbE1YSXhnX1hjWnd5UkZ5V2JLWlJ6X2xBOGNfYW5RUjdHYVhSSjVCOER1dG1VXzZFS2NiWXJTeFpKTzB4WEdKN3kwOVk3OVpvZ0hRNEZMajE4TTB1dGNxVmpsSWtrbi1iNVhBMDFvNlJCTzliS2xoZlZaVGNmV0tRUE9vWFBnSHJ0WjMweWQ0aW5RbzlyMC1VZTZVZw?oc=5",
-              "publishedAt": "2026-12-10T04:59:29.000Z"
+              "title": "美연준, 기준금리 0.25%p 인상…내년 2차례 인상도 시사",
+              "source": "연합뉴스 한민족센터",
+              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE55dTVtc0N5NTVqdHNiQXNfalRibm1feUk4d1JveWxBRWplR0lIZThKYV9WQ2hnLUt6SlpjRkVaZlhkaXhoMjRzcm9ueGlybUo4TlBzRWdZMVJFSzY0UVNHNU9KSlpiam5JOU5wWGs4cHNCV2JW?oc=5",
+              "publishedAt": "2026-12-09T22:32:49.000Z"
             },
             {
               "title": "美연준, 기준금리 0.25%p 인상…내년 2차례 인상도 시사",
@@ -61,24 +67,6 @@ window.NEWS_DATA = {
               "source": "주간조선",
               "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAwOU0tbWFKWEdBQXNXTnhWMGVTYUdIbG1VVWQ1dUI3enNzUDhHcHV3blhNdFhBRlZDZkhocldQWEUtYk9nS3RXT243UWJRaUhlcWZXQlVXV1Y2Ml92cXhEWFJpeHFqSHdKVkF3?oc=5",
               "publishedAt": "2026-12-09T22:27:25.000Z"
-            },
-            {
-              "title": "미 연준, 기준금리 4∼4.25%로 인상...내년에도 두 차례 더 올린다 [스타트 경제]",
-              "source": "YTN",
-              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBVTFNFSzdYbGRFWjNYNXhrZ1lad0hlYVRWNkwwREVkZ2o5TkRVbUdIOThlQjU4SlBKSHFOQ0syeFBsbERyWmVaUWw5d3FhTWtLN2oxdS1zMTIwWmljYlE?oc=5",
-              "publishedAt": "2026-12-09T22:09:00.000Z"
-            },
-            {
-              "title": "연준, 석달만에 다시 금리 인상…내년 '두번 인상' 시사(상보)",
-              "source": "연합인포맥스",
-              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE04RzJHcUlERHdCNGd1RFQtZkJhdFVrV2FjWkphcVMxdTdWbkNNQlE1ZnBnUjZWU0paRHJBSDVndEg0X3dWS3l1amM5dVF1Zmp0M0k3cXJpSnNuRmhCWDBmV3FxaFNOa2JRRUg1Q1dLVHE?oc=5",
-              "publishedAt": "2026-12-09T21:21:00.000Z"
-            },
-            {
-              "title": "美 연준, 만장일치로 금리 0.25%p 인상… 내년에도 두 차례 추가 인상 시사",
-              "source": "조선일보",
-              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUDd0OXdTYl9lNFFONXYtOUZFaFRGVlNfaHhjdjJQRDl6SkdqaFluQ0Z6UkpUXzZPVlllUEJxZ29zT1lxdEVDV1BPd1FQaTViWFZFdXNOQ3VoNnBZNHVfckNDYUNadXplTFZ6bHFHeXRpS0dRLWlib0pSU0hkaC16YzNNUFpqMldy?oc=5",
-              "publishedAt": "2026-12-09T20:17:44.000Z"
             },
             {
               "title": "美연준, 기준금리 0.25%p 인상…내년 2차례 추가 인상 시사",
@@ -112,7 +100,7 @@ window.NEWS_DATA = {
           "summary": "한국은행이 기준금리를 올렸는데도 11월 장기 국고채 금리는 오히려 떨어졌다. 안전자산을 찾는 수요 속에 개인은 채권을 3조2천억원어치 순매수했다.",
           "sourceCount": 8,
           "updatedAt": "2026-12-10T06:12:00.000Z",
-          "score": 69.6,
+          "score": 66.6,
           "articles": [
             {
               "title": "기준금리 인상에도 장기금리 하락…11월 개인 채권 매수↑",
@@ -140,9 +128,9 @@ window.NEWS_DATA = {
             },
             {
               "title": "11월 한은 금리 인상에도 국고채 장기금리 하락…안전자산 선호",
-              "source": "뉴스1",
-              "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4ySm1GWDJjdVhQWS1lU05uTFUxQ200cFBQLVVHQ3U2dWFhLXAtQWZIanB6ZW1ISFZNU051R010dkZXNmw3c3ZYaW4yOFJPVmRpT0RNRTlzb2NRdjdEemhj?oc=5",
-              "publishedAt": "2026-12-10T02:20:42.000Z"
+              "source": "파이낸셜뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5hVzNnckNJRWpRenREVUxKTXkzNVdDb3Y4LWR2b0lVWlFLOHBLWEluc2ltZHdSMERBWktNS0xRWFhwNGFhNFZfNWVFUktGaW4wMDVoUVkzS1VDZw?oc=5",
+              "publishedAt": "2026-12-10T02:22:23.000Z"
             },
             {
               "title": "기준금리 올랐지만 장기 국고채 금리는 하락…11월 개인 채권 순매수 3조2134억",
@@ -166,47 +154,47 @@ window.NEWS_DATA = {
         },
         {
           "id": "rates-3",
-          "headline": "트럼프, 연준 금리인상 후 증시 하락에 “금리 정책 제정신 아냐”",
-          "summary": "트럼프 대통령이 연준의 통화정책을 강하게 비판하며 그 여파로 주가가 떨어졌다고 주장했다. 보도에 따라 시가총액 감소분이 2.3조 달러, 하락폭이 1,500포인트로 전해졌다.",
+          "headline": "트럼프, 연준 금리 인상에 \"실망…워시, 이사회와 맞서야\"",
+          "summary": "도널드 트럼프 대통령이 연준의 기준금리 인상에 불만을 나타냈다. 케빈 워시 연준 의장이 이사회에 맞서지 않는다고 지적하며 금리를 더 낮춰야 한다는 취지로 말했다는 보도가 나왔다.",
           "sourceCount": 6,
-          "updatedAt": "2026-12-11T01:48:59.000Z",
-          "score": 59.4,
+          "updatedAt": "2026-12-11T06:08:38.000Z",
+          "score": 58.6,
           "articles": [
             {
-              "title": "트럼프, 뉴욕증시 급락에 연준 맹비난…\"금리 정책 미쳤다“",
-              "source": "인더스트리뉴스",
-              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE55bktRWTRfQkhSeV9YYmt1bUFadEFSZWU3WE9tY3ptTFgyTlVuX1k1Z3BTUWVlYW4xelZmQXM0a2VpWVgzSnVIRGo1VjFidWN6S1REMC1CTTRSRzR1eThKdTlKQlBHSEdUMzN6NEQ5YkJGdw?oc=5",
-              "publishedAt": "2026-12-11T01:48:59.000Z"
+              "title": "\"워시에게 실망했다\"···트럼프, 연준 금리 인상에 직격탄",
+              "source": "뉴스웨이",
+              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Kcmc4cGYwNi1LU0ZyV3pCWHZoaTJFbk9JQVNwWUtrOFRRUkJQRl9HY3N2NmoyOER3SEl4eS1HSjBNVUwyd0lMbDk1SjJwTHB4aTVwbWdlNndWaDZMcU9QOVZWQThmNGIxQlE?oc=5",
+              "publishedAt": "2026-12-11T06:08:38.000Z"
             },
             {
-              "title": "트럼프, 연준 금리인상 후 증시 하락에 “금리 정책 제정신 아냐”",
-              "source": "동아일보",
-              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB0WTNNcWZWTFQ2VTQ0bER3cVpNWkFpWjNlc21BUWJJXzRLdnROM3lEMnpzbDk2Q0RBRVZiT3UtRHZfamkzZ1VYZ1VJaVVMUlV6N05BTWpKZkJyc05sVDBta1lWbjFWYmlKOW40SjlUdlhOTUHSAWZBVV95cUxONDhuNHpnVkN6c01wMWNtWWdhX1NadW15ZzY3eTBtaUZYUExoeFoxTGVYdVZMOFVLdnRGMnRVZUo2T0kwU0hwV2U5bFNsWTlhTFpjd0lrNVlZUzJCZUJkZU5PbkVGcGc?oc=5",
-              "publishedAt": "2026-12-10T23:08:54.000Z"
+              "title": "트럼프, 연준 금리 인상에 \"실망\"이라더니...케빈 워시 '감싸기'",
+              "source": "코인리더스",
+              "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBmNm1pdDdPUUxFZGNGRGRLdjByQnB6QWp1SzQ5TFIxdklyTkFIMjF0TEJ1VGF4Qkx6SXgwcjQ2dU5IU0ZpSjZZMkx3?oc=5",
+              "publishedAt": "2026-12-11T03:00:00.000Z"
             },
             {
-              "title": "트럼프, 연일 연준 비난…\"금리 정책 제정신 아냐\"",
-              "source": "뉴시스",
-              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBzQXN4NTU1M1RGa2hqb1hOVm9yalRYa1lJZnlEOUdVbWUyV3ZLbzVSSmlIc2lUczhTMmFmMEg2Y3NtZlpSYUFwbWkwVkU1bGpDZG9fUUthWFZBVXhoRkFCMdIBeEFVX3lxTFAzVVNzeHVtUW10YzNQbE1ocnpvLUVUNFhHcElZMkktSmRlajR6Rkw5WlhLbWVOdW9pSXVZZ0g3ak15Q0FjdHVSMEkybzdJNTNIZHQtLU8zR25TWTg5cVR2dkM5LWxnLW04MUliY2UzcF9kTXVKZllfcw?oc=5",
-              "publishedAt": "2026-12-10T23:00:03.000Z"
+              "title": "트럼프, 워시 연준 의장에 \"실망…금리 더 낮춰야\"",
+              "source": "전남일보|진일보",
+              "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE01bXl3ckliUVVQXzJvNzkySGd1cTFYU3pNMjhqWVN5V0NCbnpNdGhmcE5xMmd3VWZveEFXR0t6NFgzN20wQWtrVkg3UnZfZjFoTGNIUUVTdWROa040RVY5bzRrV01mQ1ZRRWdVSW5ZOA?oc=5",
+              "publishedAt": "2026-12-11T00:50:00.000Z"
             },
             {
-              "title": "트럼프 \"연준 금리정책은 미친 짓…주식 끌어내려\"",
-              "source": "뉴스핌",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBSc0lpaXBmR3d5UUFIdHRvV2pTdlp0RjVmSDctaVNjS3k3RGF3eWM2U21JeXZyRFA5bnVoV2JReGVmdThhcHJYc1V5LWxvcHdFeDJJX1YzbFlwS1Z6?oc=5",
-              "publishedAt": "2026-12-10T19:54:00.000Z"
+              "title": "트럼프, ‘기준금리 인상’ 연준 의장에 “실망했다”",
+              "source": "KBS 뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAtdlVJd00tTnBGNlV4OE16WnY0N201RUdfU25vT1l0bVUzcm96dzEtVE0tNTRYS0Izc2dBWmVWZGNrZy11Zzk4ZGdBNmVvUno4TEpkZTVLR2JkWkE?oc=5",
+              "publishedAt": "2026-12-11T00:40:00.000Z"
             },
             {
-              "title": "트럼프 \"연준 금리 정책 제정신 아냐…증시 2.3조 달러 날려\"",
-              "source": "뉴스1",
-              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1hZ2MwLThHMTVkZTdwakF0T1Nva2I2TmJDNkFZMFY2TVRTbWpteGlmeTRrTGY0a3o1X1ZjUndEaXRyVTRLenUtZmh2anZSMG1WYmc4ZGl3eC0?oc=5",
-              "publishedAt": "2026-12-10T19:43:48.000Z"
+              "title": "트럼프 “워시, 이사회와 맞서려 하지 않아..연준 금리 정책 미쳤다”",
+              "source": "TradingView",
+              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9wUVdJUjhWV2RLdlltNGJhOUU5LXpJbmxFbXduT0oxUVo0cWRIT1RHVEFGV0kxS3FaVUxVTnpZWE16LTJNbWtfVGNEWnVRLXB4ZXVRRGVWRzhDYmQ1OW5CcTdnNzZxanVCaFJSR3BiZmFHNUxYX1hV?oc=5",
+              "publishedAt": "2026-12-10T23:19:34.000Z"
             },
             {
-              "title": "트럼프 \"연준 금리 정책 미쳤다…증시 1천500포인트 끌어내려\"",
-              "source": "연합인포맥스",
-              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9OOEc0Vm45MGZ5ZE1OTE1FbTVtdnlCWlJ2ODIwMUpUTFM1U29aSXhUMjczMWZHRWNKbjV6TTgxUFc4RUdBTU5NdHNDaDNrai1rMmFkQzc4dWxXY1pST19Vd0FzZG9PSUVwVDBTTUNTY2k?oc=5",
-              "publishedAt": "2026-12-10T19:30:00.000Z"
+              "title": "트럼프, 연준 금리 인상에 \"실망…워시, 이사회와 맞서야\"",
+              "source": "파이낸셜뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5XUm5iWEVsMUVYVjFIbHBGN0hhZ1ZzbzZ5LXpJazBxWDVxcE05aUhVNGtWSlpHdlBLN2JaZ045VnBDcUh0ZDF5UUFqMkxKV3VZTVZwbnJTeFZsQQ?oc=5",
+              "publishedAt": "2026-12-10T15:51:11.000Z"
             }
           ]
         },
@@ -215,20 +203,20 @@ window.NEWS_DATA = {
           "headline": "추가 긴축·AI 투자 불안에 뉴욕증시 급락…트럼프 “금리 인상 탓”",
           "summary": "미국 증시가 2~3%대 하락률로 크게 떨어졌다. 연준의 추가 긴축 우려와 인공지능 관련 투자에 대한 불안이 함께 작용했다는 보도가 나왔고, 트럼프 대통령은 연준의 금리 결정을 비판했다.",
           "sourceCount": 5,
-          "updatedAt": "2026-12-10T22:58:00.000Z",
-          "score": 48,
+          "updatedAt": "2026-12-11T07:48:14.000Z",
+          "score": 49.4,
           "articles": [
+            {
+              "title": "국고채 금리 위험회피 속 하락…AI 투자 불안에 증시 급락(종합)",
+              "source": "매일경제 마켓",
+              "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1UVVU3R1A5a3Jxc0JCQm5oRk9tamNyWmZ5VEEyZzVyQUxhTkxNMmViNkxhNnhFSXVJUUJRblN3TGJGR0lNVDR0OWwyeW5yQnNMS2c?oc=5",
+              "publishedAt": "2026-12-11T07:48:14.000Z"
+            },
             {
               "title": "뉴욕증시, 추가 긴축 경계감·AI 투자 불안에 3%대 급락",
               "source": "SBS Biz",
               "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE03cVBVVEZiamFHWG5oS3hSalRtR21RR2VETWkxdlhNclh4SDR2MHN5RGk5bDhReEdpTnpZOWlWaV96MV9QWWRkME1qWDdzaWNWNWY00gFYQVVfeXFMUGpGRTV4TlQxR2Zsc0JsX1Z0TVBjelhSMVd3ZVpMMTBjSHdzMUdiZXFTbGxZNEhkSzNKSGRzclhGR09NX1dPLWtJRkdJRDNfRDBSRlVONjhuaA?oc=5",
               "publishedAt": "2026-12-10T22:58:00.000Z"
-            },
-            {
-              "title": "[1211개장체크] 美 증시, AI 투자 불안·추가 금리 인상 우려에 급락",
-              "source": "인포스탁데일리",
-              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5nR2ZCQ3pZX2xEY2ZCN2IwM25WX19FS2tCZUZQaHdvSVlOOFlDMHl3MTA4cHl2SU1wdjFVdERlM05Hcm5oSUVpc1RITXY0dlhjcWg4Wno2eXFRbzVJcEN6RUdaRzI4OXZoQlA0UUw5eFFfd1ZZMWc?oc=5",
-              "publishedAt": "2026-12-10T22:43:44.000Z"
             },
             {
               "title": "뉴욕증시, AI 자금 불안에 긴축 우려까지…3% 안팎 급락(종합)",
@@ -252,11 +240,113 @@ window.NEWS_DATA = {
         },
         {
           "id": "rates-5",
+          "headline": "트럼프 \"연준 금리 정책 미쳤다…증시 1천500포인트 끌어내려\"",
+          "summary": "미국 증시가 급락하자 트럼프 대통령이 연준의 금리 정책을 비판하며 증시 하락의 책임을 돌렸다. 연준 의장이 증시에 크게 신경 쓰지 않는다고 밝힌 다음 날 주가가 크게 떨어졌다.",
+          "sourceCount": 4,
+          "updatedAt": "2026-12-11T06:13:09.000Z",
+          "score": 38.6,
+          "articles": [
+            {
+              "title": "연준 의장 \"증시 크게 신경 안 써\"…이튿날 3% 급락, 트럼프 \"금리정책 미쳤다\"",
+              "source": "뉴시스",
+              "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE83SHI3VmJrZ3ZSQWxPbHd6VzBRSGJYcjZyOUlwWm1fOE1HZFd6MkFYeEJSakJFckdoYnphV21COHhsTVhjbG5ZbkJSRFNBTVhGSm8tQVJfOGZfVXM3cDN4MGFET3VSOFExRjlSQ044WXN1MjVDZEdXcdIBeEFVX3lxTE83SHI3VmJrZ3ZSQWxPbHd6VzBRSGJYcjZyOUlwWm1fOE1HZFd6MkFYeEJSakJFckdoYnphV21COHhsTVhjbG5ZbkJSRFNBTVhGSm8tQVJfOGZfVXM3cDN4MGFET3VSOFExRjlSQ044WXN1MjVDZEdXcQ?oc=5",
+              "publishedAt": "2026-12-11T06:13:09.000Z"
+            },
+            {
+              "title": "트럼프, 뉴욕증시 급락에 연준 맹비난…\"금리 정책 미쳤다“",
+              "source": "인더스트리뉴스",
+              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE55bktRWTRfQkhSeV9YYmt1bUFadEFSZWU3WE9tY3ptTFgyTlVuX1k1Z3BTUWVlYW4xelZmQXM0a2VpWVgzSnVIRGo1VjFidWN6S1REMC1CTTRSRzR1eThKdTlKQlBHSEdUMzN6NEQ5YkJGdw?oc=5",
+              "publishedAt": "2026-12-11T01:48:59.000Z"
+            },
+            {
+              "title": "트럼프 \"연준 금리정책은 미친 짓…주식 끌어내려\"",
+              "source": "뉴스핌",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBSc0lpaXBmR3d5UUFIdHRvV2pTdlp0RjVmSDctaVNjS3k3RGF3eWM2U21JeXZyRFA5bnVoV2JReGVmdThhcHJYc1V5LWxvcHdFeDJJX1YzbFlwS1Z6?oc=5",
+              "publishedAt": "2026-12-10T19:54:00.000Z"
+            },
+            {
+              "title": "트럼프 \"연준 금리 정책 미쳤다…증시 1천500포인트 끌어내려\"",
+              "source": "연합인포맥스",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9OOEc0Vm45MGZ5ZE1OTE1FbTVtdnlCWlJ2ODIwMUpUTFM1U29aSXhUMjczMWZHRWNKbjV6TTgxUFc4RUdBTU5NdHNDaDNrai1rMmFkQzc4dWxXY1pST19Vd0FzZG9PSUVwVDBTTUNTY2k?oc=5",
+              "publishedAt": "2026-12-10T19:30:00.000Z"
+            }
+          ]
+        },
+        {
+          "id": "rates-6",
+          "headline": "미 연준, 기준금리 4∼4.25%로 인상...내년에도 두 차례 더 올린다 [스타트 경제]",
+          "summary": "미국 연준이 기준금리를 4.00~4.25%로 올렸다. 내년에도 추가 인상이 두 차례 더 있을 것이라는 전망이 함께 전해졌고, 워시 의장은 증시 하락 시 연준이 개입한다는 기대에는 선을 그었다.",
+          "sourceCount": 4,
+          "updatedAt": "2026-12-11T04:36:59.000Z",
+          "score": 37.8,
+          "articles": [
+            {
+              "title": "미 연준 기준금리 4.00~4.25%로 인상…한국 경제에 미칠 파장은",
+              "source": "한국공공정책신문",
+              "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE8xU0ZDd2NrRmUwSWl3YkxmbmFhSWRBOXdldVVaa25GZmJoMWxYUVlyUGpKSU9qcHJGUnJXM2NuY0xsejQ?oc=5",
+              "publishedAt": "2026-12-11T04:36:59.000Z"
+            },
+            {
+              "title": "[초점] 금리 4.25%로 올린 워시…'연준 풋'에 선 그어",
+              "source": "자본시장뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBCUVdra1JNZllCQW1EU2c5bVN3RUxrOFM0Qm5YYVJ6OWlmcm53WllKT0pzVUtJUENVcE1UcjJqTk53U2NmalVaVFNOQUNiX2Fmb3JMLVhuMVFCdWV3QmplaFJ4RTFfczg?oc=5",
+              "publishedAt": "2026-12-11T02:43:16.000Z"
+            },
+            {
+              "title": "美 연준, 금리 4.25%로 인상…통화 긴축 기조 강화",
+              "source": "더나은미래",
+              "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9sQlZibFB1U1lJQlFxZGl2SzVrb1Vlc3pZcEVXN0RCb2kySnVxa1VXLXFwR0JMbXJTaWt0RWV2a2hkZnJTY3FFS1FNUXF6XzVJcVE?oc=5",
+              "publishedAt": "2026-12-10T09:22:00.000Z"
+            },
+            {
+              "title": "미 연준, 기준금리 4∼4.25%로 인상...내년에도 두 차례 더 올린다 [스타트 경제]",
+              "source": "YTN",
+              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBVTFNFSzdYbGRFWjNYNXhrZ1lad0hlYVRWNkwwREVkZ2o5TkRVbUdIOThlQjU4SlBKSHFOQ0syeFBsbERyWmVaUWw5d3FhTWtLN2oxdS1zMTIwWmljYlE?oc=5",
+              "publishedAt": "2026-12-09T22:09:00.000Z"
+            }
+          ]
+        },
+        {
+          "id": "rates-7",
+          "headline": "트럼프 “연준이 미국 경제 죽이려 해” 금리 인상에 맹폭",
+          "summary": "트럼프 대통령은 연준의 금리 인상 직후 경제가 튼튼하니 일부러 망가뜨리려 한다며 강하게 비난하고 금리를 내려야 한다고 주장했다.",
+          "sourceCount": 4,
+          "updatedAt": "2026-12-11T03:07:54.000Z",
+          "score": 37.1,
+          "articles": [
+            {
+              "title": "트럼프, 연준 금리인상 맹비난… “강한 미국 경제 죽이려 해” 워시 의장까지 직격",
+              "source": "이로운넷",
+              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE44SjA4UFRqOWdGTEJKS3E2ellzTmVFWDZUOS1kRkJ2NGs1VXE4eEJfeG9iNWd5WEhFZTlaLVRKT1oyVmVwTzl2R1JHQ2k5d3hLMXh3RzRFQlpiLWI1SEdfYzJnekxxUQ?oc=5",
+              "publishedAt": "2026-12-11T03:07:54.000Z"
+            },
+            {
+              "title": "트럼프 “연준이 미국 경제 죽이려 해” 금리 인상에 맹폭",
+              "source": "경향신문",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE44RnR2ZTBaOTAtSGRVdnpQVkJGYS1iRzB3MzN5RHZaYVVuMUc2NEljYVJlRWFsOW1JWVhWd0VGQlBhODh1dWdhYnZ4ZklHd0tsLWxXcWp4R3l1QQ?oc=5",
+              "publishedAt": "2026-12-10T03:42:00.000Z"
+            },
+            {
+              "title": "트럼프, 연준 금리 인상에 \"美 경제 죽이려고 해…인하해야\"(상보)",
+              "source": "연합인포맥스",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5qdWdtY09RbS1LY21xLWtVLXJ3WTVsYnRLNVNROU04LU1malUzTUUwZEtRQllQek1sdXJVODh2VzBEUkFEWHA4ZmJaQmdadWdQejVzQ3c2clZtWExJZkdwUW5vbWhhRUc5VTFqOEdfNDU?oc=5",
+              "publishedAt": "2026-12-09T23:31:00.000Z"
+            },
+            {
+              "title": "美연준, 기준금리 0.25%p 인상…트럼프 “미국 경제 죽이려 한다”",
+              "source": "중앙일보",
+              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9UZDRUWVpGX2o2WERHQS1SRFRNQnN1Vno2Mlc1bms0dTVXT0xlZ1h2Ukp0eDk2WUczeW9XUzJabllaWksybDVFR2lMSktkUWdZVzlCR1NB?oc=5",
+              "publishedAt": "2026-12-09T21:41:10.000Z"
+            }
+          ]
+        },
+        {
+          "id": "rates-8",
           "headline": "연준 긴축에도 미 국채 수익률 하락·달러 혼조",
           "summary": "연준이 금리를 올린 뒤 증시가 급락하자 미 국채 금리가 내려갔다. 달러는 21개월 만의 최고 수준으로 올랐다는 보도가 나왔다.",
           "sourceCount": 4,
           "updatedAt": "2026-12-11T01:03:56.000Z",
-          "score": 39,
+          "score": 36,
           "articles": [
             {
               "title": "인플레이션 우려 속에 미국 국채 수익률이 하락했다.",
@@ -285,12 +375,12 @@ window.NEWS_DATA = {
           ]
         },
         {
-          "id": "rates-6",
+          "id": "rates-9",
           "headline": "트럼프 \"워시, 연준 이사회에 맞설 용기 없어\" 금리 인상 비판",
           "summary": "트럼프 대통령이 기준금리를 인상한 워시 연준 의장을 공개 비판했다. 이사회 결정에 맞서지 못했다며 실망감을 나타냈다고 전해졌다.",
           "sourceCount": 4,
           "updatedAt": "2026-12-11T00:43:32.000Z",
-          "score": 38.8,
+          "score": 35.8,
           "articles": [
             {
               "title": "트럼프, 워시 연준 의장에 '불만' 표출…\"금리 낮출 용기 없어\"",
@@ -319,114 +409,30 @@ window.NEWS_DATA = {
           ]
         },
         {
-          "id": "rates-7",
-          "headline": "이 부총리 \"미 금리인상에도 금융시장 안정적…증안펀드 가동 준비\"",
-          "summary": "연준이 정책금리를 0.25%p 올렸고, 내년에 추가 인상 가능성도 내비쳤다. 경제부총리는 금융시장이 안정적이라며 증시안정펀드를 가동할 준비를 하고 있다고 밝혔다.",
-          "sourceCount": 3,
-          "updatedAt": "2026-12-11T01:38:42.000Z",
-          "score": 29.3,
-          "articles": [
-            {
-              "title": "이형일 부총리 “美 금리인상에도 금융시장 안정…증안펀드 가동 준비”",
-              "source": "thedailyeconomy.kr",
-              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5HWG9sYVhnVmEtbjAtNVE1Q241MGxCV3F1bWNlVVZJeFZLMjZuV3p0SERheGNxTkg2YXpWTWNiOFo2ekR0OFVzX2lTdWM0ejViWWhDT0VhTVlpelV6WDBxUkw0b1M1eGxTVEd5OHJEYmE?oc=5",
-              "publishedAt": "2026-12-11T01:38:42.000Z"
-            },
-            {
-              "title": "미 연준 정책금리 0.25%p 인상...정부 \"금융시장 안정적…증안펀드 가동 준비\"",
-              "source": "데일리경제",
-              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5MWjVXeUtlVlkyOERvVFpqUmlGQjJmRk84eHNsQTh5M0wyeW8tRWp0RDk3c19LRHJPM2ZuUGk3cHEyZmR0M3RLVE4yd1VFSkpsNlFqaXJ1VFBMWndPWmgwQVRiNHdBaEt6RVdJdQ?oc=5",
-              "publishedAt": "2026-12-10T15:11:00.000Z"
-            },
-            {
-              "title": "이 부총리 \"미 금리인상에도 금융시장 안정적…증안펀드 가동 준비\"",
-              "source": "대한민국 정책브리핑",
-              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1nWW1sRzc5aVIxVi1CdTV1ZGtVTEU5RWxuWm00TF9aWWczS0F3SDdtMGVoLVRvcUFpWGtNTmlrV2Y4a1lMc2ZBZkYzNXppOTNFbXpBVmk4aURJTEJ4bVMwODRZY1BEOVhxN0Foeg?oc=5",
-              "publishedAt": "2026-12-10T08:48:27.000Z"
-            }
-          ]
-        },
-        {
-          "id": "rates-8",
-          "headline": "ING \"美 10년물 금리 내년 4.75% 하회할 듯…장기채 매수는 아직\"",
-          "summary": "ING는 미국 10년물 국채 금리가 내년 4.75%보다 낮아질 것으로 내다봤으나 장기채 매수 시점은 아니라고 봤다. 10년물 금리는 5% 아래로 내려왔다는 보도가 나왔다.",
-          "sourceCount": 3,
-          "updatedAt": "2026-12-11T01:28:57.000Z",
-          "score": 29.2,
-          "articles": [
-            {
-              "title": "ING \"美 10년물 금리 내년 4.75% 하회할 듯…장기채 매수는 아직\"",
-              "source": "연합인포맥스",
-              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0wRzZYYWplOUZFbnM1amN6Szl4WUM5SjFUTnBqTlVGVE45NHpyY0xTaXUwT05CTWluYlYwNk9Mc2xFZ0w5MzFSVVFVbHYzTnFvOWZMVHIzNVZ4aU1XTWFXX1FuaXdMVEl4UnRZcnluZ0ZIcXdN0gF0QVVfeXFMTTBHNlhhamU5RkVuczVqY3pLOXhZQzlKMVROcGpOVUZUTjk0enJjTFNpdTBPTkJNaW5iVjA2T0xzbEVnTDkzMVJVUVVsdjNOcW85ZkxUcjM1VnhpTVdNYVdfUW5pd0xUSXhSdFlyeW5nRkhxd00?oc=5",
-              "publishedAt": "2026-12-11T01:28:57.000Z"
-            },
-            {
-              "title": "ING \"美 10년물 금리 내년 4.75% 하회할 듯…장기채 매수는 아직\"",
-              "source": "KB Think",
-              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBIU3U4T2xZX05temxsODlfRVdCcXVYUk5VWkp4MG9JWi0tSkk1UDZHcHVrVkxhRTJSMExEdlV4RTNwckVnbnJOejI0d2lrbHNRT19zUzNMU2tWQ1hZc0JlSlhXV2lCRWlaam1ONlpmejN1QQ?oc=5",
-              "publishedAt": "2026-12-10T23:23:58.000Z"
-            },
-            {
-              "title": "美 국채 10년물 금리 5% 하회…연준 추가 긴축에 인플레 우려 완화",
-              "source": "뉴스1",
-              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94TXVYVGhLdHo3WjREY05SYzc1SFF5dUpUaWRLNVRyNnFCX0w2QXMzLU9sQjdPTnd2Tm04TkFUNUpvWGdEYWNoZXhQNlM2dG1OYm9zamJPeW5ISkxzcTlCSllHSWF0UTg?oc=5",
-              "publishedAt": "2026-12-09T20:13:08.000Z"
-            }
-          ]
-        },
-        {
-          "id": "rates-9",
-          "headline": "美 연준, 금리 4.25%로 인상…통화 긴축 기조 강화",
-          "summary": "미국 연준이 기준금리를 4.25%로 올렸고, 내년 말 전망치는 4.6%로 제시됐다. 홍콩도 기준금리를 4.25%에서 4.50%로 인상했다.",
-          "sourceCount": 3,
-          "updatedAt": "2026-12-11T00:16:27.000Z",
-          "score": 28.6,
-          "articles": [
-            {
-              "title": "미 연준 기준금리 4.25%로 인상…내년 말 4.6% 전망에 긴축 경계",
-              "source": "유스연합",
-              "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBsY2EzRjN2Tl9rYkEzcTNTTUFYTTlFb0JLVjNQUkcxUDh5dlBWYkV5bTE3ZGFobFVMY01WMC14cDVBRVhlbEVrdUFYazhsdVozVzBN?oc=5",
-              "publishedAt": "2026-12-11T00:16:27.000Z"
-            },
-            {
-              "title": "홍콩 기준금리 4.25%→4.50%로 인상…美 연준 결정 반영",
-              "source": "데일리홍콩",
-              "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZm9Ya1ZoNDlTYWo5NlRDNktPd3hld3E3MUk2cWh1T0dmS1FzdzRYdXJTU0RWZ2xXQ1ozdkNmcldHTlYyLThJVFVnTUZwa2I1RzRQamFnaGFzdzFuT3RZRzBxRUlIcmpTOV9UR0Eyd3VrY0R0NC1zTk9wakdiRVFDRTRDYjJZSFBJSGloTHlyU013R2diZkltVzBtUEhHMDlrV1dESElDRUs1TUczTk1aXzFOMTFCM01fWXhyaTduc04tM0Qwdk9BRUNKV2Y?oc=5",
-              "publishedAt": "2026-12-10T20:20:00.000Z"
-            },
-            {
-              "title": "美 연준, 금리 4.25%로 인상…통화 긴축 기조 강화",
-              "source": "더나은미래",
-              "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9sQlZibFB1U1lJQlFxZGl2SzVrb1Vlc3pZcEVXN0RCb2kySnVxa1VXLXFwR0JMbXJTaWt0RWV2a2hkZnJTY3FFS1FNUXF6XzVJcVE?oc=5",
-              "publishedAt": "2026-12-10T09:22:00.000Z"
-            }
-          ]
-        },
-        {
           "id": "rates-10",
-          "headline": "미 연준, 금리 0.25%p 인상… 한미 금리차 1%p로 재확대",
-          "summary": "연준이 금리를 0.25%포인트 올려 4.25%가 되면서 한미 금리차가 1%포인트로 다시 벌어졌다. 한국은행은 가계대출 1208조원 부담 속에 추가 인상 여부를 고민하게 됐다는 보도가 나왔다.",
+          "headline": "금값, 美 연준 내년 추가 금리 인상 예고에 장중 1% 하락",
+          "summary": "연준이 내년 추가 금리 인상을 예고했지만 시장 반응은 비교적 차분했다는 보도가 나왔다. 금값은 장중 1% 하락했고, 긴축의 여파에 대한 우려는 남아 있다.",
           "sourceCount": 3,
-          "updatedAt": "2026-12-10T23:53:19.000Z",
-          "score": 28.4,
+          "updatedAt": "2026-12-11T05:56:06.000Z",
+          "score": 28.5,
           "articles": [
             {
-              "title": "한미 금리차 1%p로 확대…한은, 가계대출 1208조에 추가 인상 부담",
-              "source": "더트래커",
-              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5oTVdmMDUxeU00YVZZSEpCM3EtUVBvVVFPNllCMDVhWWdPeGJ5MXRYZ3lsME5HT2hzNEluSU03SGpPVlRfV3FpSkZOaHFUYXZaUTZHVlBIcTI?oc=5",
-              "publishedAt": "2026-12-10T23:53:19.000Z"
+              "title": "美 연준, 내년 추가 금리 인상 예고에도 시장은 차분…긴축 후폭풍 우려는 여전",
+              "source": "폴리뉴스 Polinews",
+              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE51RkNRQ2U4RllzMmtyRDRlRXFiRWRRNGtiR2FSSW03aGt0Z1RLNmMxbDJ0N1o2WVdsb1owTmR3bmhSSzh5LVNEcEJ6a0pTTjQ2bmF3QUlhalRCb1REV0E3c2NBeGE0ajc0WDJXa1FR?oc=5",
+              "publishedAt": "2026-12-11T05:56:06.000Z"
             },
             {
-              "title": "미 연준, 금리 0.25%p 인상… 한미 금리차 1%p로 재확대",
-              "source": "국제신문",
-              "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWjdvcFNOMDRScEZoTEpsY0F3dU03VURuNGR5OTRHNjZpczlhZHVXMURpYURaN1MtTjNFVWc0LUVQSEdNT1dyUTIzX0NRZ25YNFZVU3FFS29rUXExUFpQcXBDQzA0NUg1ZWZ6dXM3ZDQxX2x1UUwxemZmOWNmdnZ3am9OeUhsWk1IWXZjQjR3?oc=5",
-              "publishedAt": "2026-12-10T08:23:00.000Z"
+              "title": "미 연준, 금리인상에 내년 추가 긴축 예고...코스피 방향성은",
+              "source": "톱데일리",
+              "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5sTDZEUS1zT1EweVZ2TnNyR3JNYWhCMURDdGZZSlVQWVpQaHNtTnVTN3Q0SnpjZ05uWHlZWUd1V0JiaVRicTJKV3BHeTQ5U1FW?oc=5",
+              "publishedAt": "2026-12-10T05:48:00.000Z"
             },
             {
-              "title": "미 연준 금리 4.25%로 인상…한미 금리차 1.00%p 확대",
-              "source": "Dosya Haber",
-              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5uT1lrTHZLTFk0UkZiZld1WGo3M1JvelB5emd1SFdSZzVYY1I5WGI4LWM3SndDN3pWY2dEdmpyNXg2OHh3QUNtdDlVQ2ZueEdkaFdfVk5zclFTckJ5dmpwcXBVWi1XS2p4ZWU1Szl2NVY?oc=5",
-              "publishedAt": "2026-12-09T23:34:00.000Z"
+              "title": "금값, 美 연준 내년 추가 금리 인상 예고에 장중 1% 하락",
+              "source": "더구루",
+              "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9iYWhiM3AwaDdiWkxpMnFzRFRVUzNqWl9vcVV6VFM5c2FQTjJOUDRrV3J3MTRhM29IUGJVQUMxSEdVVmlnYWViWklTU1puWHpXYWJQUEpHci1zc0VpdE5udUl1NA?oc=5",
+              "publishedAt": "2026-12-10T01:35:29.000Z"
             }
           ]
         }
@@ -443,7 +449,7 @@ window.NEWS_DATA = {
           "summary": "한은의 금리 인상에도 11월 장기 국고채 금리는 내렸다. 이 달 채권 발행액은 94조1천억원이었고, 안전자산 선호 속에 개인 순매수가 3조2천억원으로 늘었다.",
           "sourceCount": 6,
           "updatedAt": "2026-12-10T06:12:00.000Z",
-          "score": 49.6,
+          "score": 46.6,
           "articles": [
             {
               "title": "기준금리 인상에도 장기금리 하락…11월 개인 채권 매수↑",
@@ -489,7 +495,7 @@ window.NEWS_DATA = {
           "summary": "기업들이 회사채를 새로 찍기보다 갚는 쪽을 택하면서 11월 은행 기업대출이 11조2천억원 늘어 은행 차입 의존도가 커졌다.",
           "sourceCount": 3,
           "updatedAt": "2026-12-11T01:21:55.000Z",
-          "score": 29.2,
+          "score": 26.2,
           "articles": [
             {
               "title": "기업대출 11월에만 11조원 증가…회사채 갚고 은행서 빌렸다",
@@ -500,7 +506,7 @@ window.NEWS_DATA = {
             {
               "title": "[위클리오늘] 11월 은행 기업대출 11.2조 증가···회사채 순상환에 은행 의존 커져",
               "source": "위클리오늘",
-              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14aXNyZE9VTnR1aF9sQzZtTkFvTWZSNExSb2NPa2FheWEtUzdyMkdkYmtWQ2FDU3Nza2c3ZWNULXd4MzJEbjNfVV90QnktZ0M4eDE1NHAzNHBGMXlFSEU5VmlnZkRVNl9LNDN5VlFR?oc=5",
+              "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE84cmxfTXNReXgzVTVxY1FDYkVNbGJFSExYanExdzRSemlId0xEbzl5UjFkSk9aUzdNVEc0R2JWbnBKc3p5aGZYd2QwSTdZRkZVbWVHQnZoaGZibDdfQVV5N3huc1lxMlZqMUdlckZjUQ?oc=5",
               "publishedAt": "2026-12-10T07:46:29.000Z"
             },
             {
@@ -517,7 +523,7 @@ window.NEWS_DATA = {
           "summary": "11월 국내 채권시장에서 외국인은 1조7천억원어치를 팔았지만 개인은 3조2천억원어치를 사들였고, 개인의 올해 누적 순매수는 이미 작년 전체를 넘었다.",
           "sourceCount": 3,
           "updatedAt": "2026-12-10T07:01:15.000Z",
-          "score": 20,
+          "score": 17,
           "articles": [
             {
               "title": "외국인 1.7조 팔 때 개미는 3.2조 담았다…올해 채권 순매수 작년 추월 [fn마켓워치]",
@@ -545,7 +551,7 @@ window.NEWS_DATA = {
           "summary": "채권시장이 대형 인공지능 기업들에 더 높은 금리를 요구하고 있다는 보도가 나왔다. 엔비디아 주가가 크게 내리면서 이 회사의 회사채 가격도 떨어졌다.",
           "sourceCount": 2,
           "updatedAt": "2026-12-11T02:34:39.000Z",
-          "score": 19.8,
+          "score": 16.8,
           "articles": [
             {
               "title": "AI 빅테크에 '웃돈 더' 요구하는 채권시장…엔비디아 회사채값 하락",
@@ -567,12 +573,12 @@ window.NEWS_DATA = {
           "summary": "금리가 오르고 외국인이 매도하는 상황에서도 개인투자자들이 채권을 3.2조원어치 순매수했다는 보도가 나왔다.",
           "sourceCount": 2,
           "updatedAt": "2026-12-10T14:23:32.000Z",
-          "score": 13.7,
+          "score": 10.7,
           "articles": [
             {
               "title": "17화 금리 올라도 개인, 채권 3.2조 쓸어 담았다",
               "source": "브런치",
-              "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9NVUhZMEZtRXBQVWh6cE1PQTdPcExNRTJkVnJGMHRIRFIzY01LSDU1bVRrQ09VcHdKZGxBYjdkWUpsV2hM?oc=5",
+              "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9CMTBOd0ZTdFpsMWwzTVdEUXNzU0E0ZFBCdW1LbFFwOXoyTXVNRk8zUG1uZmtXNjFYUzhZUE9QY0FGSTdBRVRnYlNmQQ?oc=5",
               "publishedAt": "2026-12-10T14:23:32.000Z"
             },
             {
@@ -585,11 +591,59 @@ window.NEWS_DATA = {
         },
         {
           "id": "credit-6",
+          "headline": "북클로징에도 회사채로 몰린 돈…연초효과 앞당긴 크레딧 강세",
+          "summary": "연말 북클로징 시기에도 회사채 시장에 자금이 몰렸다. 통상 연초에 나타나는 크레딧 강세가 예상보다 일찍 나타났다는 내용이다.",
+          "sourceCount": 1,
+          "updatedAt": "2026-12-11T08:13:02.000Z",
+          "score": 9.6,
+          "articles": [
+            {
+              "title": "북클로징에도 회사채로 몰린 돈…연초효과 앞당긴 크레딧 강세",
+              "source": "마켓인",
+              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9SQ3MxY2o4dFFuTHB3bzctc2QzMFhNUjBqMG9QcWZYd0dCdWxibDF4RUFJYnhRTUpMY3RieDZ3QXp5MDJOcXBhcjcwRXFubE81eHVjLUFtRjVVZTc1SmJHRDZyNExqRk4yS21aS2R0VEpiZw?oc=5",
+              "publishedAt": "2026-12-11T08:13:02.000Z"
+            }
+          ]
+        },
+        {
+          "id": "credit-7",
+          "headline": "[채권-마감] 30년 금리 9.0bp↓…AI 투자 우려에 채권 매력 부각",
+          "summary": "채권 시장 마감 결과 30년물 금리가 9.0bp 하락했다. AI 투자에 대한 우려가 커지면서 채권의 투자 매력이 부각됐다는 분석이 나왔다.",
+          "sourceCount": 1,
+          "updatedAt": "2026-12-11T07:54:16.000Z",
+          "score": 9.4,
+          "articles": [
+            {
+              "title": "[채권-마감] 30년 금리 9.0bp↓…AI 투자 우려에 채권 매력 부각",
+              "source": "KB Think",
+              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5rQklvaVJfdGtaUmstUXlFWFRXMG12cDJzSkV2X0VORGZzRW1kRUl2NGdfSHZjeGxWYUFEQktSRklFSlc2bVVEdHRBaFhkMm4yeVE3Y29PUVktc2M3a3UyWUY3T0cwTlFoZEFoYXJ5QTJrUQ?oc=5",
+              "publishedAt": "2026-12-11T07:54:16.000Z"
+            }
+          ]
+        },
+        {
+          "id": "credit-8",
+          "headline": "[마감] AI 신용위험에 코스피 5% 급락… 5천선 위태",
+          "summary": "AI 관련 신용 위험이 부각되며 코스피가 하루 만에 5% 급락했다. 지수는 5천선 유지가 위태로운 수준까지 내려왔다.",
+          "sourceCount": 1,
+          "updatedAt": "2026-12-11T07:12:00.000Z",
+          "score": 9.1,
+          "articles": [
+            {
+              "title": "[마감] AI 신용위험에 코스피 5% 급락… 5천선 위태",
+              "source": "IT조선",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5lal9OYnN6Z3ZNMG9oUUdCOVFFYmlyOEQ3bVJQdnJJc3Z3X05BUFRCR1o3ejR1MHNwYjhXaEFXZW1vd1ptV05rREpjU0NrMFUyMTQ3bGNnOGN5bnFKS1BMY25mbExGRTNXdktCLWEtbU7SAXRBVV95cUxPRzZvM3ExTl9UNE9fTWFGWjBvczVLWEFrS1k4STZScHRNbUVsOFlneGpubVZzRHpvMzk5RVJwTUc2Z0pHVDdlWF9MTTAtZ0xuaXp4bVJzN3JVZXI1VjlPTk9QLXdZenZiT0hCV1QxNi1IbDFiYg?oc=5",
+              "publishedAt": "2026-12-11T07:12:00.000Z"
+            }
+          ]
+        },
+        {
+          "id": "credit-9",
           "headline": "[마켓인]금리 인상 끝난다는데…회사채 시장 낙관론의 불안한 전제",
           "summary": "회사채 시장에서 금리 인상 종료 기대를 바탕으로 낙관론이 나오고 있지만, 그 전제에 불안 요소가 있다는 분석이 제기됐다.",
           "sourceCount": 2,
           "updatedAt": "2026-12-10T10:57:05.000Z",
-          "score": 12,
+          "score": 9,
           "articles": [
             {
               "title": "[마켓인]금리 인상 끝난다는데…회사채 시장 낙관론의 불안한 전제",
@@ -606,12 +660,12 @@ window.NEWS_DATA = {
           ]
         },
         {
-          "id": "credit-7",
+          "id": "credit-10",
           "headline": "개인 채권 순매수 32.9조…작년 연간 규모 넘어",
           "summary": "올해 개인 투자자의 채권 순매수가 32조9천억원을 넘어 지난해 한 해 기록을 이미 앞질렀다.",
           "sourceCount": 2,
           "updatedAt": "2026-12-10T10:46:44.000Z",
-          "score": 11.9,
+          "score": 8.9,
           "articles": [
             {
               "title": "개인 채권 순매수 32.9조…작년 연간 규모 넘어",
@@ -626,66 +680,6 @@ window.NEWS_DATA = {
               "publishedAt": "2026-12-10T07:10:00.000Z"
             }
           ]
-        },
-        {
-          "id": "credit-8",
-          "headline": "회사채 발행 그대로, 주주환원 늘린 JB금융...계열사 배당의 힘",
-          "summary": "JB금융이 회사채 발행 규모는 유지하면서 주주환원을 확대했다. 계열사에서 들어오는 배당이 뒷받침됐다는 보도가 나왔다.",
-          "sourceCount": 1,
-          "updatedAt": "2026-12-11T02:02:45.000Z",
-          "score": 9.5,
-          "articles": [
-            {
-              "title": "회사채 발행 그대로, 주주환원 늘린 JB금융...계열사 배당의 힘",
-              "source": "팝콘뉴스",
-              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ONy1SekR5SkphWlhXM29vaVlXa1h5OWU3UW9LeWFFUnRDOGlpYTFpMjNVV3poYks0TURmZTRDakk5cWJDUzlZN2l3bGgxWjI5RzE4TS1icHZpaG1sQWdOLXdlcUVxV3hHUEhobzhPQTNFZ9IBckFVX3lxTE5ONy1SekR5SkphWlhXM29vaVlXa1h5OWU3UW9LeWFFUnRDOGlpYTFpMjNVV3poYks0TURmZTRDakk5cWJDUzlZN2l3bGgxWjI5RzE4TS1icHZpaG1sQWdOLXdlcUVxV3hHUEhobzhPQTNFZw?oc=5",
-              "publishedAt": "2026-12-11T02:02:45.000Z"
-            }
-          ]
-        },
-        {
-          "id": "credit-9",
-          "headline": "우리금융지주, 회사채 190,000,000,000원 발행 완료…채무상환·운영자금 조달",
-          "summary": "한국금융지주가 5000억원 규모 회사채를 찍어 자회사 한국투자증권에 자금을 넣기로 했으며, 이달 들어 투입한 금액은 1.15조원에 이른다.",
-          "sourceCount": 2,
-          "updatedAt": "2026-12-10T05:28:33.000Z",
-          "score": 9.2,
-          "articles": [
-            {
-              "title": "우리금융지주, 회사채 190,000,000,000원 발행 완료…채무상환·운영자금 조달",
-              "source": "파이낸스투데이",
-              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9MazZ0SVg1bERUQS00d1N6UlNXbEVkUHU3VDllV2dwZFl1TWdiTnFoUnFyV3E3VGZVRGcyMFpKREdRN3QtZVBSbXg2YWVBek5GNUZzNjVCSzFhTkVtV1dhZ2VhUTJCR3Vmemo0UQ?oc=5",
-              "publishedAt": "2026-12-10T05:28:33.000Z"
-            },
-            {
-              "title": "한투금융지주, 회사채 5000억 발행…한투증권에 자금 밀어준다",
-              "source": "인사이트코리아",
-              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE11ckRUVFNjWVE4ZFh1Tmp0di1Zb2VZTmZHaXM2UmV1bFRpOERaZkxyWUFZMkVEbUxrMTlkejZ4d29XMlZ2anVmR3JtS0l1QVZlckd4ME42ZVBRN3hoSHBHWTVHRDNEVzlkdDVFdExxMGFCQVlNRkxB0gF3QVVfeXFMTXVyRFRUU2NZUThkWHVOanR2LVlvZVlOZkdpczZSZXVsVGk4RFpmTHJZQVkyRURtTGsxOWR6Nnh3b1cyVnZqdWZHcm1LSXVBVmVyR3gwTjZlUFE3eGhIcEdZNUdEM0RXOWR0NUV0THEwYUJBWU1GTEE?oc=5",
-              "publishedAt": "2026-12-09T06:13:10.000Z"
-            }
-          ]
-        },
-        {
-          "id": "credit-10",
-          "headline": "단기로 몰린 돈…18년 만에 여전채·회사채 금리 역전",
-          "summary": "단기 자금이 몰리면서 카드·캐피털사가 발행하는 여전채 금리가 일반 회사채 금리보다 낮아졌다. 이런 역전은 18년 만에 가장 큰 폭이다.",
-          "sourceCount": 2,
-          "updatedAt": "2026-12-10T04:40:00.000Z",
-          "score": 8.8,
-          "articles": [
-            {
-              "title": "단기로 몰린 돈…18년 만에 여전채·회사채 금리 역전",
-              "source": "한국신용신문",
-              "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Bb3pLcm9oWElrLUxRbnJ6STBhU2tvQTBwcVIyMW1zUWdyeV9HRWJmaFRCVDJvb0wxSWZPVS1QUVFvdy1pdDd2NGRhNlVSUXlBOTRxV3RKLUdEbV90OHEtRXkzdWR1UEJadW1j?oc=5",
-              "publishedAt": "2026-12-10T04:40:00.000Z"
-            },
-            {
-              "title": "여전채 금리, 회사채보다 낮아졌다…18년 만에 최대 역전",
-              "source": "재경일보",
-              "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9JdzlGZEZKdUZUSU4zMm9uVmstQWg3ZTdBRnF1NVRDOTE2OFJYMmthVmpkT1I0dTlta1pYV0dCbjB5TUhDZVFLM2RsVQ?oc=5",
-              "publishedAt": "2026-12-10T02:13:11.000Z"
-            }
-          ]
         }
       ]
     },
@@ -696,17 +690,69 @@ window.NEWS_DATA = {
       "stories": [
         {
           "id": "bitcoin-1",
-          "headline": "비트코인 하루새 7%대 폭락… 4만7000달러선 붕괴",
-          "summary": "비트코인이 하루 사이 7% 안팎 하락해 4만6000~4만7000달러대로 내려왔다. 미국 물가 상승과 연준의 금리 인상이 배경으로 꼽혔고 리플·이더리움 등도 함께 약세였다.",
+          "headline": "양자컴퓨터 위협에 비트코인 ETF 보안 비상",
+          "summary": "양자컴퓨터가 비트코인의 암호체계를 위협할 수 있다는 우려가 커졌다. 업비트는 약 12조원어치 비트코인을 옮겼고 코인베이스는 내년 1월까지 지갑을 전환할 계획이며, 취약한 코인을 동결하자는 논쟁도 다시 나왔다.",
           "sourceCount": 5,
-          "updatedAt": "2026-12-11T02:18:10.000Z",
-          "score": 49.6,
+          "updatedAt": "2026-12-11T08:39:34.000Z",
+          "score": 49.8,
           "articles": [
             {
-              "title": "비트코인, 하루 새 7% 급락…4만7000달러선으로 후퇴",
+              "title": "비트코인 암호체계 뚫리나…양자컴퓨터發 보안 위협",
+              "source": "MTN 머니투데이방송",
+              "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1tYjNxS1FtT2RRV2JuTVo1STBpR0UtNWx5UjloS0UzR1JVcE5QZlI3VnFOLU5rX3FwU0w4c0RrYXlyOHd2eFlvcXlOTW5fbTNQNmdrX0Mxb0hFbF94bkJF?oc=5",
+              "publishedAt": "2026-12-11T08:39:34.000Z"
+            },
+            {
+              "title": "업비트, 비트코인 12조원어치 전격 이동… 양자컴퓨터 보안 위협 선제 대응",
+              "source": "현대경제",
+              "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4xQld6bDFKdkdLMmZGM2RIVWN2NFNiTGlNYXFVNUptbWtaV05JdWtGMEFtc1VkZ3ZqT1k2WnpQS1d2M19DeVRVRTQ1T2w4dk9DcU5CdUtZVmJGR0VzVjczbkdZXzhCajRHY3A4?oc=5",
+              "publishedAt": "2026-12-11T01:58:23.000Z"
+            },
+            {
+              "title": "코인베이스, 양자컴퓨터 위협 선제 대응…내년 1월까지 비트코인 지갑 전환",
+              "source": "지디넷코리아",
+              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5JRUJjQ0ptdEpUSXhLcE56OUVMcGpyUWRsalI1UTVpZXVTX1ZmNWs4Qi1nSGo4dG5ScFJya1dyUm1zb0RGQ3JfRlNkdUJVb0pfbDF3aE1n?oc=5",
+              "publishedAt": "2026-12-11T01:28:20.000Z"
+            },
+            {
+              "title": "양자컴퓨터 위협에 비트코인 ETF 보안 비상",
+              "source": "2news.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1kY2ZuTjdiVjlCZFQwaDNuZHNBNnFJVzRTZV8ydC12bXR5TlFBRi1MTEdaME5PQWRwRFU4TlljZjZNdzJXS2NpamRzVE9KNEg0ekJuczYwQkh2U0VxRXI0RWppa1pCSHV6?oc=5",
+              "publishedAt": "2026-12-10T22:27:00.000Z"
+            },
+            {
+              "title": "양자컴퓨터 위협에…취약 비트코인 동결 논쟁 재점화",
+              "source": "CoinDesk",
+              "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZUZQRmI4dmk5VnlQZ3pLQTZhV000R3NkcXQxU0RySnhTZXdVcU1HallQVm1GS25GTW1GRG1YVUY1NzFrSmFnVDc5T0hTV3V3WDk2aktpbTViblpUWFBUQnpXTVVZLTRVQVFSZC1pOVV2V3FnUHFTd2FpQ1JhdFpFb00xdjhTajIxRV83bTE5OUJyMjNVdXFFTElVMnV0bzhpNlYxX0NDZWpPSENWdkF1OXpIYTg0bUppclQ5TkRsNWNDRXZydmV1SnR2LWY?oc=5",
+              "publishedAt": "2026-12-09T11:09:22.000Z"
+            }
+          ]
+        },
+        {
+          "id": "bitcoin-2",
+          "headline": "비트코인, 하루 새 7% 급락…4만6000달러선으로 후퇴",
+          "summary": "비트코인이 하루 만에 약 7% 떨어져 4만6000달러대로 내려왔다. 미국 물가 상승과 양자컴퓨터 위협이 겹쳤고, 시장 심리는 극도의 공포 상태가 이어졌다.",
+          "sourceCount": 5,
+          "updatedAt": "2026-12-11T07:58:02.000Z",
+          "score": 49.5,
+          "articles": [
+            {
+              "title": "비트코인, 하루 새 7% 급락…4만6000달러선으로 후퇴",
               "source": "아시아투데이",
-              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9JaFItcTVRSDRocU1BbS03Zi1NekszaUFva0RCTHIxdUdZR3U0Nk1Pb3ZGdXQzZWd0ellQUEZscVdka3V3MzR1RTlkX3B0N0k4d011NXNXVG5aeDNlSlVYVnFIcnp2YllrR1R6Uw?oc=5",
-              "publishedAt": "2026-12-11T02:18:10.000Z"
+              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1UbW5EOVotZVRfYl9GYkNkd3Axb3hGZ1YycWVoMkNaR0drWnZYM0xJT0M2cW1tRE8weENnN0hieDhUaUt0SlI4OEItTk0xOThyZi1RcFZtdVM2VDY1UEhfc3NxTUhzdi1RYUdpZmZB?oc=5",
+              "publishedAt": "2026-12-11T07:58:02.000Z"
+            },
+            {
+              "title": "[비트코인은 지금] 4만6000달러선 하락…거래량 감소·극도의 공포 지속",
+              "source": "토큰포스트",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE42VUg2ZEJaa2hqaVhWNzNaTVNsNTVKUnd2bGMxR3FZRkNxckxvRGNCMm1aTklYdUNvSXFaaVlrRXdIU0ZFcjA4cGJCR1RROV9LelkzcmhpQmkyV1k5M05ZONIBZkFVX3lxTE8td1RKVDBHcGFLLU1yeFBJWjJwMFYzbU8tdkpyQ2NpY2otNHRLa25UaTN6NDZ6MVk5Mms2Umd1N2hfcUNBWGVRWkdDbGMyRUZXNFFXZEc3OUpIR3dlbVRzcmxhc2hQQQ?oc=5",
+              "publishedAt": "2026-12-11T04:00:56.000Z"
+            },
+            {
+              "title": "비트코인, 4만6000달러 추락에 양자컴퓨터 위협도... 겹악재에 '극도의 공포'",
+              "source": "한양경제",
+              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1hNFIzNTdFYTRqYUZJZHotR0p4NmQzc0FjbHBjX0hSUDh2WFBlQjktbE9udDN3NTlpMTcyb0tibmdQV2g0aGFzU0lMcjI3UTNKYWg0OWRJWk9SWUppdVUyX0pPTHV5TVV6VldEWU9yZnNJZw?oc=5",
+              "publishedAt": "2026-12-11T01:56:52.000Z"
             },
             {
               "title": "美 물가 상승에 비트코인 7% 가까이 급락…4만 6000달러 선 후퇴",
@@ -715,33 +761,67 @@ window.NEWS_DATA = {
               "publishedAt": "2026-12-11T01:28:28.000Z"
             },
             {
-              "title": "비트코인 하루새 7%대 폭락… 4만7000달러선 붕괴",
-              "source": "Chosunbiz",
-              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQ3FkMnE0d3NwZ0I2cm56SHNCU3VJQWl1VFVLbmFhSkwyLUxVb25nMWJMTzd4anRob3RQMWVzbmZRSElFQmJrb2I4SGthQUNqREx3MzlJZU5OTWxNU3NPWTZIcUVOQkNXQ28yZWZ0Znk3WlBxX2trWlRLdlgybHlsX0pmM1JfYVgxX3ZCYk9zdEhISHZM0gGUAUFVX3lxTE5DcWQycTR3c3BnQjZybnpIc0JTdUlBaXVUVUtuYWFKTDItTFVvbmcxYkxPN3hqdGhvdFAxZXNuZlFISUVCYmtvYjhIa2FBQ2pETHczOUllTk5NbE1Tc09ZNkhxRU5CQ1dDbzJlZnRmeTdaUHFfa2taVEt2WDJseWxfSmYzUl9hWDFfdkJiT3N0SEhIdkw?oc=5",
-              "publishedAt": "2026-12-10T23:51:00.000Z"
-            },
-            {
-              "title": "[속보] 비트코인 4만7000달러선 붕괴…리플·이더리움 등 주요 코인 일제히 하락",
-              "source": "CBC뉴스",
-              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBKWDduR0J6NVgzVmYzS203UWlZU2lYUkxRc1ZhTWUyajZGZUNVNlU0TUZJZk5GVmJNeTIxY0tsSTRjWXRPSFU3UFg0NlFGaWNJNzhzMzk0RFZzbDJXOUNqVGJQaVBnOWxt?oc=5",
-              "publishedAt": "2026-12-10T23:08:11.000Z"
-            },
-            {
-              "title": "[코인 시황] 비트코인, 연준 매파적 금리 인상에 4만7000달러선…美 물가지표 주목",
-              "source": "뉴스핌",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1BSmY3a1FveDlfZzN0LUk3VGdmN2N2bk9xeW5OYjB6ZmRmVDVYX05ZYm5KT25wZDdSYmZNc2NIbk4wc05GNGluQ2ZvTUlOZmM0NTJ5S2p1RmF1MDNJ?oc=5",
-              "publishedAt": "2026-12-10T11:03:00.000Z"
+              "title": "[코인뉴스] 비트코인 4만6000달러대…청산 또 터지나",
+              "source": "데일리안",
+              "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQei1MNFl0V2JwV1FLaFJ0TDhfMWRsY0VveVBoVi1rdzg5cHRuMHlpM3lqRll3Qldmc2VueEFMaEoyMmthZlI3bGE2RnpNNWl1UlZ2ZzdhWndjWFBFeEZpcGZTaDlaV2ZuQWsxVmxveXdqaFJfaG1VWjZBeUpBaDcxQmRnVjZQUFZUX0ducnFIWVMxVXphQWJMeEx4SjY0eEhVNGFkeng4NU5PNlNyaFRFeU8xVUpTaS1jSzBLdzdiYXBMMzUzb2FQS3NTNHJ4RXJKQzQ1TkkyVnBOTlB5cUJ5Sl90VjNSMXh3RFNMQ1MzR1ZIU0RVeUVLQTVKd3pxa0syVlpR?oc=5",
+              "publishedAt": "2026-12-11T00:16:00.000Z"
             }
           ]
         },
         {
-          "id": "bitcoin-2",
+          "id": "bitcoin-3",
+          "headline": "미국 비트코인 ETF, 이틀간 6억3201만달러 순유입",
+          "summary": "비트코인 가격이 반등하자 미국 현물 ETF로 자금이 다시 들어와, 최근 이틀 동안 6억3천만달러, 사흘 동안 약 8억달러가 유입됐다.",
+          "sourceCount": 5,
+          "updatedAt": "2026-12-10T07:05:00.000Z",
+          "score": 37,
+          "articles": [
+            {
+              "title": "비트코인 반등에 ETF 흐름 반전…이틀간 6억3200만달러 순유입",
+              "source": "디지털투데이",
+              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5Rc01OSTVqZVR5Wm5sSVU3bmt1Mjl2ZXJldWdZTWFtOWFzRjZYOVAxa1lOODl2eE1RN0F0OUFBWlpYOEVRM3hrQnQ5cEJnTFJQNklnQUUzaDMyUHNPTkRSWlV3NmFUNHVKdWF3d24wVzAtREU?oc=5",
+              "publishedAt": "2026-12-10T07:05:00.000Z"
+            },
+            {
+              "title": "비트코인 ETF, 6320만 달러 유입…세금 일정 영향?",
+              "source": "BeInCrypto",
+              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5zVVNLc1V2RTJQR1E4NDdfa0xROUVYQ3Nxb09abkJIa0pFZzNvT1NHZEptTUppMGZjN21EdVVWYXg1eVNsWkdCbDV3NXRQbnVyaVR1OE9lRDl3R0lWaThnR3J2T0JIZVZNbm80Tg?oc=5",
+              "publishedAt": "2026-12-10T02:28:00.000Z"
+            },
+            {
+              "title": "비트코인 ETF, 10월 이후 처음으로 2회 연속 상승하며 6억 3,200만 달러 유입",
+              "source": "Bitcoin News",
+              "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNclJ6Zml1ME5SNUhnVldGbkFGeUpMcVEzNWdiNkM0MjJGaDRzSWxyZjVvbXZLUFVHZklNZzluRjZNNFBIYkt6UjYwZ1VxWG93QVJiQzFUdFI2UzB6YW9XQnYwR3pDTW5hUFZWTXFUQmxydFhUMDRZVkRweTlUb1h6VDBSby16MEFwcXRtZEtaVi1VTTNoN0U4a2V6ODlnMlQzUG5kUm9XYUJBNUxFb0MtZVR3ZVJLUFlFNmNzZWlVdk9uMEJrU0VodmVB?oc=5",
+              "publishedAt": "2026-12-09T20:40:45.000Z"
+            },
+            {
+              "title": "미국 비트코인 ETF, 이틀간 6억3201만달러 순유입",
+              "source": "블루밍비트",
+              "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBKUnhCenlRT2JaNlJCM0hmTUlxVU9fYUloT3AycGJ0YkRrdXRPcE0za2p2S0ljTmdHdEprQmhaWHBYc184QllqNVJJTE9CVzFk?oc=5",
+              "publishedAt": "2026-12-09T15:55:39.000Z"
+            },
+            {
+              "title": "비트코인 ETF에 이틀 연속 6억 3,201만 달러 복귀…직전 이탈의 절반 수준에 그쳤다",
+              "source": "위키트리",
+              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE02RFRXbUI4Y0NqSV9xbExVdE5TNDhYaV9JN0JBLUcyelFtLUF2Yk1ZeVFqRExtSWV3eTU0clQzRXVnSE5jMWszNDFsRE8xRVJsVVNUYjVR?oc=5",
+              "publishedAt": "2026-12-09T15:02:00.000Z"
+            }
+          ]
+        },
+        {
+          "id": "bitcoin-4",
           "headline": "비트코인, 5만 달러 재돌파…금리 인상 소화[코인브리핑]",
           "summary": "비트코인이 5만 달러 선을 다시 넘어섰다. 금리 인상 충격을 소화하고 ETF 자금이 순유입된 영향이라는 보도가 나왔으나, 하루 만에 다시 밀렸다는 보도도 있었다.",
           "sourceCount": 4,
-          "updatedAt": "2026-12-11T00:48:36.000Z",
-          "score": 38.9,
+          "updatedAt": "2026-12-11T01:03:00.000Z",
+          "score": 36,
           "articles": [
+            {
+              "title": "트럼프, 연준 금리 인상 비판…비트코인 $5만 근접",
+              "source": "BeInCrypto",
+              "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1TdUFjczZISTFXRVM0bS1uaUZnbUgybno5cWVsLWktWllzOFM0cmdPNWdtZ2dlaVVUeVJjbHNWNG01LVRmajRfNkoyekZNY1d5T09vY2lzbmVOd21uNnJvU2pxSHAzVDhweUVqSkN6RQ?oc=5",
+              "publishedAt": "2026-12-11T01:03:00.000Z"
+            },
             {
               "title": "비트코인 5만 달러 재돌파, ETF 순유입·금리 인상 소화",
               "source": "nbn 시사경제",
@@ -759,230 +839,156 @@ window.NEWS_DATA = {
               "source": "파이낸셜뉴스",
               "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5nM1I1ZnJDTE5tOG9Ndnl3Y1RIZ1lCZi00X0xOUHgxQkliVUlFZmRESzVsNVYyV0FUNk5lQnFILUI3WFRIXzhZdXktUXhYZGxVSjF1R3h5a01uQQ?oc=5",
               "publishedAt": "2026-12-09T23:47:36.000Z"
-            },
-            {
-              "title": "비트코인 5만 달러선 회복…美 금리 인상에도 반등 [디센터 시황]",
-              "source": "decenter.kr",
-              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9RUGh3ckZHcWRROXBGUWdoMGd5cUYzS2UtR0RnX2tLQ1JqQVRiRExhR0hQSldIMktqZHpNbGZ0endtTVBCZHhWUXNxYURTeUc1X3NzZVJMME5YV09pa1psc05MZThTUms?oc=5",
-              "publishedAt": "2026-12-09T23:34:58.000Z"
             }
           ]
         },
         {
-          "id": "bitcoin-3",
-          "headline": "미국 비트코인 현물 ETF, 하루새 1억7710만달러 순유입",
-          "summary": "비트코인 가격이 반등하자 미국 현물 ETF로 자금이 다시 들어와, 최근 이틀 동안 6억3천만달러, 사흘 동안 약 8억달러가 유입됐다.",
-          "sourceCount": 4,
-          "updatedAt": "2026-12-10T07:05:00.000Z",
-          "score": 30,
+          "id": "bitcoin-5",
+          "headline": "美 비트코인 현물 ETF, 나흘 만에 순유출…4105만달러 빠져",
+          "summary": "미국 비트코인 현물 ETF에서 자금이 빠져나가며 순유출로 돌아섰다는 보도가 나왔다. 피델리티 FBTC에서 약 4100만 달러가 이탈했고, 다른 집계에서는 하루 약 1억 8천만 달러 가까운 순유입이 보고됐다.",
+          "sourceCount": 3,
+          "updatedAt": "2026-12-11T06:01:10.000Z",
+          "score": 28.5,
           "articles": [
             {
-              "title": "비트코인 반등에 ETF 흐름 반전…이틀간 6억3200만달러 순유입",
-              "source": "디지털투데이",
-              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5Rc01OSTVqZVR5Wm5sSVU3bmt1Mjl2ZXJldWdZTWFtOWFzRjZYOVAxa1lOODl2eE1RN0F0OUFBWlpYOEVRM3hrQnQ5cEJnTFJQNklnQUUzaDMyUHNPTkRSWlV3NmFUNHVKdWF3d24wVzAtREU?oc=5",
-              "publishedAt": "2026-12-10T07:05:00.000Z"
+              "title": "피델리티 FBTC에만 4123만 달러 이탈...비트코인 현물 ETF 순유출 전환",
+              "source": "토큰포스트",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAzT1JjM3JzelNNV1YzbWdoUE5zcDJZd2ZCSE9UV3dzZDJTME5BWTQ4X1Z5bTkwRl95NFN3b29pclJzY0pIUlNKX3Vpd3ZWNmdFVGdCU1BkeXczSnNPRW0wTtIBZkFVX3lxTE85aXdXckZQODN6aDlZX00xTVNpUkRNbHlqZEo3V0ZQVkplamd5dHZOUXFsbkhkTzF0bm4wRXFuYlRvYmJ2MDA5eVNBaGgyblRfWW1hSnVBSmxxNGYxeDhmLXZSTlQzZw?oc=5",
+              "publishedAt": "2026-12-11T06:01:10.000Z"
             },
             {
-              "title": "美 비트코인 현물 ETF, 1억7711만달러 순유입...사흘간 8억달러",
+              "title": "美 비트코인 현물 ETF, 나흘 만에 순유출…4105만달러 빠져",
               "source": "블루밍비트",
-              "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5BRk03bVp6aUtjNGJHS3JJeE1sRy1qb1pOYzhTZnN5MWt0SFdtUHNSMnFHZUNERkF6bWdldXFGMGNmR3o1N2Nyd0lNamNHdEFa?oc=5",
-              "publishedAt": "2026-12-10T05:24:42.000Z"
+              "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE84SHlCSlVvWFh1c1drQjFuUlNJOXZXMWhFYWltcjZBdTJFR3VCY0pfUmdnc1JiWURGSVdWcEozcTZEcEo5OU1yODVMOFZjc0lk?oc=5",
+              "publishedAt": "2026-12-11T05:06:39.000Z"
             },
             {
               "title": "미국 비트코인 현물 ETF, 하루새 1억7710만달러 순유입",
               "source": "디지털애셋",
               "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA3cjJPcmR5VldoZmZFSDdtOUVGeF92NktrVS1OVFFLNE5FSUVocTc1TmpUYS1ISEhNYXRJVWFuZVJjSlRYdmU2NEQwTmVNcUgwZlcwU1I2NVgzMTUycDhfRk9KbVJLbUJaQmw0Rkttc2REQQ?oc=5",
               "publishedAt": "2026-12-10T05:00:00.000Z"
-            },
-            {
-              "title": "비트코인 ETF, 6320만 달러 유입…세금 일정 영향?",
-              "source": "BeInCrypto",
-              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5zVVNLc1V2RTJQR1E4NDdfa0xROUVYQ3Nxb09abkJIa0pFZzNvT1NHZEptTUppMGZjN21EdVVWYXg1eVNsWkdCbDV3NXRQbnVyaVR1OE9lRDl3R0lWaThnR3J2T0JIZVZNbm80Tg?oc=5",
-              "publishedAt": "2026-12-10T02:28:00.000Z"
-            }
-          ]
-        },
-        {
-          "id": "bitcoin-4",
-          "headline": "구글 연구진 \"양자컴퓨터 연결하면 21초 만에 비트코인 암호 해독\"",
-          "summary": "구글 연구진이 아직 만들어지지 않은 양자컴퓨터를 가정해 비트코인 개인키를 21초 만에 풀 수 있는 공격 방법을 제시했다.",
-          "sourceCount": 3,
-          "updatedAt": "2026-12-11T01:32:51.000Z",
-          "score": 29.3,
-          "articles": [
-            {
-              "title": "“양자컴이면 21초 만에 비트코인 암호 뚫린다”…구글 연구진 경고",
-              "source": "헤럴드경제",
-              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5XUFFWNlFHb1FHUHIxUzlrZHk1Wmp0VEdaRmlOUWJ4U2k1QUU0SThpV2VRMm93empRXzcteGlyM3dtOGhaWU1Pak1GaWRpOEdqRDNUSF9R?oc=5",
-              "publishedAt": "2026-12-11T01:32:51.000Z"
-            },
-            {
-              "title": "구글 연구진 \"양자컴퓨터 연결하면 21초 만에 비트코인 암호 해독\"",
-              "source": "뉴스1",
-              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE04Ty1laHVYeDc1bXFsZ2N5VVdscHBzSl9GS2lwcmpuOTlKNmd2S1dCemVHb1gtaFhPZ1JvejdmbU9iX0lrdVNuUF9SQkhNY0R4N1hBWDNYS0RuRWR3ZEV2SnBCekJfQQ?oc=5",
-              "publishedAt": "2026-12-10T01:46:40.000Z"
-            },
-            {
-              "title": "구글 연구진, 아직 개발되지 않은 양자컴퓨터 가정…BTC 키 21초 만에 뚫는 공격 모델 제시",
-              "source": "CoinDesk",
-              "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOTGFzVkl3YjI3Zk91VFkxTUlWN0g3TFBKbGt1WXVXSnUxUlZRRFNabW1QQ2R1U1huektsTUlnMERKeUt3MmZFMDdEWVY3QWlpVXhLb1BZN0dlSUlLemVHa1ZYdUZwa2UwUVpjN1ZJNWR3UlIyeWRRc3gtRjYwU2pQQjJBX3A3QXVhRXY5RE9hdEluYUxZTWhOOGRUMUhxU3RCcGxpcTlsWWw2LUtudWtGSTFHNUJ3TERvNDNBRk1RQ2ZUdGhUaDF3LWdlLW9PeUFjVEkwb1M4MjM3T1NXenRjSQ?oc=5",
-              "publishedAt": "2026-12-09T13:13:39.000Z"
-            }
-          ]
-        },
-        {
-          "id": "bitcoin-5",
-          "headline": "비트코인 5% 급락…투자자, 미국 인플레이션 지표 주목",
-          "summary": "비트코인이 미국 인플레이션 지표 발표를 앞두고 5% 안팎 하락해 6382만원대로 내려왔다. 투자자들은 물가 지표를 주시하고 있다.",
-          "sourceCount": 3,
-          "updatedAt": "2026-12-11T01:03:00.000Z",
-          "score": 29,
-          "articles": [
-            {
-              "title": "비트코인·금, 미국 인플레 지표에 급등…곧 하락",
-              "source": "BeInCrypto",
-              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05ZlFScEhlUUQzT2xKR3JyTFF2dVdjc0F2azFoN2FaUDNpaS1ja3YtaHhVS1BBT2tscWJmYnBvWkY1SDNQcEhxTkhraFV1Nk9PVEl2eEFibHJsZHZmU2lHajVBbEVFRHB0eUZCbw?oc=5",
-              "publishedAt": "2026-12-11T01:03:00.000Z"
-            },
-            {
-              "title": "비트코인 5% 급락…투자자, 미국 인플레이션 지표 주목",
-              "source": "IDNFinancials",
-              "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxNN3lGZDdELXlaLU85N0RsQ3VJdlJGTXdtT2l5bXpVU21aVGxZbFk3X3BzVXc4a25SaFlYWUtUQU1wMzFfT3p2NVBhWmlZM0RuVG0wYTU1aTQyTC04Wk81dnE3X3dIcHMzYmZNYUpqeVJxTHU1VlZaVE11d3NjSFNlTW92YnJhcjJQcy00NS1LNmFsQ1psM081VEJ3UWdRUjhmc1M1MFV0OFBfVEYwbXZTX3dtZFZ0UlNwU1NFV1VqS2pIWWZrX2dpSU1lUXBCMHN1VTdES3p5Q19tc0ViZXdWOWlJbXhXNHpuYThuX3JSdThEWkVNWGdvZ3VFb3BrMFRSUERCYlNxdkliQW5PNWNCQVV3a2NsXzJQd2hjZjk2TjR3TnJsNHJRSk9sdUhrN0RQckVtamxFdkxIU3U5R2RuTllQeDBNZjdjNmVwMUdSMUIwZE1aekh2WExZVjM?oc=5",
-              "publishedAt": "2026-12-11T00:40:00.000Z"
-            },
-            {
-              "title": "비트코인 6382만 원대 하락, 미국 인플레이션 우려 지속",
-              "source": "비즈니스포스트",
-              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBrWGk4NzlEZU1aQURrMlRZd3NYcDFrZXJ0NDVkSFZZZmM0RTctbEI3b3hndGFNaFYyR21OU3hpOEdTTEVsaW9XWnhfbEw5dDFhbkg2T1F3NjQ4eDFSWVdZc1p0WGp5ekF4bzdKd2ZuRzRGczA?oc=5",
-              "publishedAt": "2026-12-10T23:52:50.000Z"
             }
           ]
         },
         {
           "id": "bitcoin-6",
-          "headline": "[08:23 가상자산] 美 긴축 우려에 레버리지 부담 가중…비트코인 6400만원대로 하락",
-          "summary": "비트코인이 국내 시장에서 6400만원 아래로 내려왔다. 미국 증시 하락과 긴축 우려, 레버리지 부담이 원인으로 거론됐다.",
+          "headline": "\"비트코인(BTC)·이더리움(ETH) 3배 베팅\"...美 레버리지 ETF 상장 임박",
+          "summary": "비트코인과 이더리움을 3배로 추종하는 미국 레버리지 ETF의 상장이 임박했다는 보도가 나왔다. 비트코인 3배 ETF는 상장 30분 만에 8% 넘게 떨어졌다.",
           "sourceCount": 3,
-          "updatedAt": "2026-12-11T00:47:37.000Z",
-          "score": 28.9,
+          "updatedAt": "2026-12-11T05:57:05.000Z",
+          "score": 28.5,
           "articles": [
             {
-              "title": "비트코인 6400만원선 다시 붕괴…미 증시 급락·긴축 우려",
-              "source": "국민일보",
-              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE51NzRtWUxPYjdMWVpyV1pYdVVjWFdQZDN6OS1CdDJtWnhCTVhMNUsxRXVTT2tuVF9uVHlnUFRoV2tKRWJEbEJjRWJRTlQ3OUI3dS1hd0NqcXk?oc=5",
-              "publishedAt": "2026-12-11T00:47:37.000Z"
+              "title": "코인 폭락장에 ‘3배 베팅’...美 비트코인·이더리움 레버리지 ETF 출시",
+              "source": "decenter.kr",
+              "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5NdzVBdndBTjlJUHNwY19zX3FaSVpPYUE0YW5SaGFOb01oRV9CTnRfOTdxWnBBZE0zSmxFRXgzTGpXSGllZFdkRHRXX05QYXVOMmc?oc=5",
+              "publishedAt": "2026-12-11T05:57:05.000Z"
             },
             {
-              "title": "美 긴축 부담에 비트코인 다시 약세…6400만원대 하락",
-              "source": "뉴시스",
-              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBqODUzS19zb2g3NlVhUkt2dFpoNXJHVFlwcEhKdl93LTVCdkxvTEVzV3BjajVpQTh6aE84ejlYQUthMTVhYjdNczJ5N0h5TmtJMnhFa1N6Vy0zR3pVeHowctIBeEFVX3lxTE9kRmFpUy1PZ2gwZWRnNTZ0QU1VdjZvMllIZjV6anFtX3huUzlCZ3dpcTZEbzZDbWlLRUNid3dKcVZhQi1kQlNWMkdxQ2xYbFhyTU9hbTJ6QXJ3RkhieV85QjhpU0N0RjNOcWJ6d0N3VG9wQ3NUSWNwaw?oc=5",
-              "publishedAt": "2026-12-10T23:40:52.000Z"
+              "title": "비트코인·이더리움 선물에 3배 베팅…美 ETF 2종 상장 예고",
+              "source": "디지털투데이",
+              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBmV0pZdzdRQlZoR256djdoLWZRbHJJM2dEdWdrRUZ6MGxMX19CV0M0ZWhmV3hmbmtoU19EM2lrSGpZNjVqQWxBa0hVNnRrZWpDZHRuYkQ3Y3hQZGZKTHBzMlFnTTYteWQ0UThuS0tSUU5STDA?oc=5",
+              "publishedAt": "2026-12-11T01:28:03.000Z"
             },
             {
-              "title": "[08:23 가상자산] 美 긴축 우려에 레버리지 부담 가중…비트코인 6400만원대로 하락",
-              "source": "신아일보",
-              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE14UTVZQU41X3lVQ3BuYmIxRUZTN2JyS1FBVkZRdHJSV0NKRkh0Xy1RUDFwYlZsWU1FajZDUHh5VGRHZkpNNzN6THBOS2N6XzFrdTd5NWxTNHhCSHdTZ2RYNEFRQ1hhMkNxeTl2N0s0aDg?oc=5",
-              "publishedAt": "2026-12-10T23:38:03.000Z"
+              "title": "\"비트코인(BTC)·이더리움(ETH) 3배 베팅\"...美 레버리지 ETF 상장 임박",
+              "source": "코인리더스",
+              "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE10Q1hjNkIzTEtZVWlCTkpkVTRZWjBjOFlxV1QzY0k2eTdiMHZITG8zVmFIZDd2dEp1bGJmOWsyM2cxWDdZYUlOMG9B?oc=5",
+              "publishedAt": "2026-12-10T21:00:00.000Z"
             }
           ]
         },
         {
           "id": "bitcoin-7",
-          "headline": "비트코인 5만 달러 회복에 가상자산주 급등…구글 양자컴퓨팅 우려 완화 영향",
-          "summary": "구글 연구팀이 양자컴퓨터 암호 해독 우려가 지나치다는 입장을 내놓은 뒤 비트코인이 5만달러를 회복했고, 국내외 가상자산 관련 주식도 크게 올랐다.",
-          "sourceCount": 4,
-          "updatedAt": "2026-12-09T23:49:00.000Z",
-          "score": 26.4,
+          "headline": "비트코인 ETF, 사흘간 8억달러 순유입…피델리티가 95% 차지",
+          "summary": "비트코인 ETF는 사흘간 큰 폭의 순유입을 보인 뒤 약 4082만 달러 순유출로 바뀌었다. 유입분의 대부분은 피델리티가 차지했고, 비트코인·이더리움 ETF 합산 순유입은 1.8억 달러로 보도됐다.",
+          "sourceCount": 3,
+          "updatedAt": "2026-12-11T06:07:35.000Z",
+          "score": 28.5,
           "articles": [
             {
-              "title": "비트코인, 양자컴퓨터 암호 해독 우려 완화에 5만달러 회복",
-              "source": "Chosunbiz",
-              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRk5EcFIybTRRbWd1TFllRWc0ZDRVbmZUWEQzeTRaUlhXcUNqMy1acW93S2w1NGxJMDF0RUZ0NUVaOGJ1Y1NJRHdoNVFzdVl5bFNSSGE2ZjJqRGhUelZISkVieWZIa0J6UVQ5TENoaVBRdDFrRTIwRkg5REw3bXg5MtIBlAFBVV95cUxNVGFXVmtMS1V4NGFpNE5TcUpLenNDbjh0Y1dKdmpPTHdZWWZCSWR0bWYzeEdlT1FIVzlTMjJ4T0VSVmpMazZDSUk4aE9BUFJiamR2ZFVwb3VUUmw4MWdUcnoxMEJOWHhZeFFEbTVxbDRSMUdOMlN0YUhFSVh0UUt6Y2FjTkt1Vm9tdUNUcHBFMTRkZmMy?oc=5",
-              "publishedAt": "2026-12-09T23:49:00.000Z"
+              "title": "비트코인 ETF, 사흘 유입 뒤 4082만달러 순유출",
+              "source": "토큰포스트",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9iY3IwcVl0VUg5Tk1SZllzTGVvTzlqT01Ed3NPUmtleFBCZy0xRWtWWXB6Q0N1WnQweVR3cDRieE9na3Zkd19Mc0g4Mm5PRTFBS0JqOTNyV0tNbzU5NFBietIBZkFVX3lxTE90M09WcDBpYUlReERkMWxoSzBSOVhmT3VpQy1tbUdZNWFucHMwRm1mMUpCeTdHdERmNDVpSHNrLTVCc3BkQ3pfWGVKa2RGYzdUNVBIN0d1Q3pYVzh6T0htZG9LaTUxZw?oc=5",
+              "publishedAt": "2026-12-11T06:07:35.000Z"
             },
             {
-              "title": "비트코인 5만 달러 회복에 가상자산주 급등…구글 양자컴퓨팅 우려 완화 영향",
-              "source": "연합인포맥스",
-              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5zX2lEYUdHVjJZWE45eVgxYWJlX0JkME1EdWxuOHo4VXpMUVBlSjF3TV82ejNJcGtidWVyVEtpd24xbUltSjRhTG5UMW1EaFZUdHBRQ3lmOFBUdTdkMklieWlPN05NYTBQY0FYc2k2cjJBUVBy0gF0QVVfeXFMTnNfaURhR0dWMllYTjl5WDFhYmVfQmQwTUR1bG44ejhVekxRUGVKMXdNXzZ6M0lwa2J1ZXJUS2l3bjFtSW1KNGFMblQxbURoVlR0cFFDeWY4UFR1N2QySWJ5aU83Tk1hMFBjQVhzaTZyMkFRUHI?oc=5",
-              "publishedAt": "2026-12-09T23:27:21.000Z"
+              "title": "비트코인 ETF, 사흘간 8억달러 순유입…피델리티가 95% 차지",
+              "source": "디지털투데이",
+              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5UYUdaMVRwWTl4dk1CWjA1YXhKMDhoUXpBSlg2bDctb3dBRnNSN2k0SF9aZlBEMjR1azE3RFltNjdRdXR0amZZWlJCNkxRd09BRkJFZm1kdXZBWE5xUm82Smx6NVpQV09keGNOTEVBYXlmNWs?oc=5",
+              "publishedAt": "2026-12-11T05:53:58.000Z"
             },
             {
-              "title": "비트코인 5만 달러 회복에 가상자산주 급등…구글 양자컴퓨팅 우려 완화 영향",
-              "source": "KB Think",
-              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5KTDc4eU1kQktkOWJFZkRRcGNGaEN1NC00cWNmbUVISWw0WEcyNl82ZXVWU0puRm5YQ3JldnFDMmxhM0wzWV93T0k0XzJtb2tKVURkOExiWkVDQzFPQmhOWmJxdS12Ul9qZkhLYXk1bVFpZw?oc=5",
-              "publishedAt": "2026-12-09T23:21:35.000Z"
-            },
-            {
-              "title": "비트코인 5만달러 회복...구글 AI팀 \"암호해독 우려 과도\"",
-              "source": "오피니언뉴스",
-              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB5Mlc1c0JOWFpGMjdpQ084TjAyMm5fd3JqVW5lQWhrXzNLVVBWSnNYWjJ5NEM3anF0TkxMUWtoUjBfN3ZsbGFHNG9SbVNjUnA0NWpBc0VoZVhTekR4RXdLUEdJNWFteFpOUktzN3lQdjhMQQ?oc=5",
-              "publishedAt": "2026-12-09T23:02:58.000Z"
+              "title": "비트코인·이더리움 ETF에 1.8억달러 순유입⋯피델리티·블랙록 ‘쌍끌이’",
+              "source": "블록미디어",
+              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5DMmFRZFpzSG9wNml2a3lKaTkzemJ0RWJzdmJKZjFOY2FiRjZSRTNUeDhGR0FlUS1ram9YcGVpSEJVdW9WeENjb0UydzJIUFlPQU5rQlhYMXE?oc=5",
+              "publishedAt": "2026-12-10T07:35:00.000Z"
             }
           ]
         },
         {
           "id": "bitcoin-8",
-          "headline": "비트코인 30% 급락에도…스트래티지·스트라이브 \"양자 공포 과도\"",
-          "summary": "비트코인이 30% 하락한 가운데 스트래티지와 스트라이브 경영진은 양자컴퓨터가 비트코인을 위협한다는 우려가 지나치다는 입장을 밝혔다.",
+          "headline": "[코인시황] 美 물가 부담에 코인시장 다시 약세…비트코인 6200만원대",
+          "summary": "미국의 물가 부담과 추가 긴축 우려로 가상자산 시장이 다시 약세를 보였다. 비트코인은 6200만~6400만원대로 내려앉았다.",
           "sourceCount": 2,
-          "updatedAt": "2026-12-11T02:50:00.000Z",
-          "score": 19.9,
+          "updatedAt": "2026-12-11T07:08:00.000Z",
+          "score": 19.1,
           "articles": [
             {
-              "title": "비트코인 30% 급락에도…스트래티지·스트라이브 \"양자 공포 과도\"",
-              "source": "디지털투데이",
-              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5kTjFoRGkyd0NyV0pCSkRXNFJFSjlFenRMdHYxNmtva2xyWFpheWdFSVFXdkJ3ZE5XMDVVM3F0aFdra0dwa0RqNkhfb1c3UW1XUG4wSTBOd1ZQQTQxT2twekZmdDJIX0NxbDlMQmExcGFyQ0U?oc=5",
-              "publishedAt": "2026-12-11T02:50:00.000Z"
+              "title": "[코인시황] 美 물가 부담에 코인시장 다시 약세…비트코인 6200만원대",
+              "source": "뉴스웍스",
+              "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54azROYy15RnZiNDhUSzBvZlFPWF9qbzN5R2Nnb05hU1FvSFNNTE5BY0VLNXBUdEt5QlFNbXFyQ1NhSUZVNEJRUTcySm1tSjN2cUFNWUhTZFNUUG9zRWlkaDlXRzZmRS1NLWVTRWNxUdIBc0FVX3lxTE9icjNxcXJGbktiTWN2U0dQU2xrOHJkR0ptaGxfeFZ4MlEwSmp1SW9OUkFrN2dkT1dhSmNrODA5WWZzN3V5Mi1Ca1duYnd0elVySTQ4aTZENjBfd3lNd05HTHFXSXFJQ3AxOGlFSTRnMFdUaXM?oc=5",
+              "publishedAt": "2026-12-11T07:08:00.000Z"
             },
             {
-              "title": "스트래티지·스트라이브 경영진 \"비트코인 양자컴퓨터 위협 과장됐다\"",
-              "source": "코인리더스",
-              "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBrSUlWWS0za2lMeEJncWJiVV9ENDlyU3pQM2ZMdXZZME9GNkV0VUFEbGQ5X2lYQVRaejRuekpwOXA0N1hCYUZVdXlR?oc=5",
-              "publishedAt": "2026-12-10T22:40:00.000Z"
+              "title": "美 추가 긴축 부담에 6400만원대 내려앉은 비트코인",
+              "source": "뉴시스",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE80XzhDT1BuNjBjdWtaSm54VElKd2I3T3lqMjg5azZWX3FESUNmWXhtTzNhU3JKNXNBZlpNWW1JdUVPX2lJODAtT1o4a3MteDNJdGhXdklpalRqel9ER0lkMw?oc=5",
+              "publishedAt": "2026-12-11T02:50:20.000Z"
             }
           ]
         },
         {
           "id": "bitcoin-9",
-          "headline": "양자 공격 대비하는 거래소들…코인베이스, 비트코인 전량 새 지갑 주소로",
-          "summary": "양자컴퓨터 위협 우려가 커지자 거래소들이 대비에 나섰다. 코인베이스는 보유 비트코인 전량을 새 지갑 주소로 옮긴 것으로 전해졌다.",
+          "headline": "[저녁 뉴스브리핑] 골드만삭스, 비트코인 ETF 출시 계획 철회 外",
+          "summary": "골드만삭스가 비트코인 인컴 ETF를 내놓으려던 계획을 철회했다.",
           "sourceCount": 2,
-          "updatedAt": "2026-12-11T02:41:24.000Z",
-          "score": 19.8,
+          "updatedAt": "2026-12-11T07:02:46.000Z",
+          "score": 19,
           "articles": [
             {
-              "title": "양자 공격 대비하는 거래소들…코인베이스, 비트코인 전량 새 지갑 주소로",
-              "source": "뉴스1",
-              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1kVWcyb3JoRUlJVjRtenlkNFE1bWk0cVJLUkRlYnlFU2FfTFl0ekNGTW5RUHBfeXhEZ3owaHBaVXpLdHVoSUNRYXRHanlSQ25tTG1FOFk0QjZfVmh6dE90cUN0RkZFUQ?oc=5",
-              "publishedAt": "2026-12-11T02:41:24.000Z"
+              "title": "[저녁 뉴스브리핑] 골드만삭스, 비트코인 ETF 출시 계획 철회 外",
+              "source": "토큰포스트",
+              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ZV0lxckhoTUp5RHcwS3hsZzV3VTgzLVBGWlRxZXZHR3Z0RF8xaVZiTTRqYXF0U1FwMVVRUFR5b2xtWXRMd2ZoS2t6cURNeEs3ZUliVTJLZEvSAV5BVV95cUxOemZwWElKblozdGtFNkFyamltTHFtbHZ1RHBmMkVVLTJfcHc0X0xiNXdDYWt6ekRxdmRQNkFKN2tyU0hXTU91LU12aDBUcFZCNWt1Q0JpbS0tYUpqSlln?oc=5",
+              "publishedAt": "2026-12-11T07:02:46.000Z"
             },
             {
-              "title": "비트코인 덮친 양자컴퓨터 공포, 거래소들은 어떻게 대비하나",
-              "source": "바이라인네트워크",
-              "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4zOWxLWWlTZE9sOWlTdTlPeC1QVllvdkpMYkdzSjlGSkRES1VFNEFubHhzQ2lSalk5MV85cjlXSnA2LXlsSVVrRHI0RDJxUGM?oc=5",
-              "publishedAt": "2026-12-09T15:43:52.000Z"
+              "title": "골드만삭스, 비트코인 인컴 ETF 출시 계획 철회",
+              "source": "블루밍비트",
+              "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE42Vk5uMzVqRVUwcmIzVWdRbFMtVDJVQWJKeVlyMjltdFY5MWF5NmdKYUd3WkJCNm0xZjJEclV2Q2d3aUxUUW5JNDh1a19YVXVL?oc=5",
+              "publishedAt": "2026-12-11T06:23:08.000Z"
             }
           ]
         },
         {
           "id": "bitcoin-10",
-          "headline": "Institutions shed Bitcoin and Ethereum amid market slump and quantum fears",
-          "summary": "시장 부진과 양자컴퓨팅 우려 속에 기관들이 비트코인과 이더리움 보유를 줄였다는 보도가 나왔다. 비트코인이 5만 달러 아래로 내려가면서 라이엇 플랫폼스는 5%, 마라는 7% 하락했다.",
+          "headline": "비트코인 반등에도 불안 여전…ETF 자금·양자보안 변수",
+          "summary": "비트코인이 반등했지만 가상자산 시장의 불안은 가시지 않았다. ETF 자금 흐름과 양자컴퓨터 관련 보안 문제가 변수로 꼽혔다.",
           "sourceCount": 2,
-          "updatedAt": "2026-12-11T02:33:50.000Z",
-          "score": 19.8,
+          "updatedAt": "2026-12-11T06:50:08.000Z",
+          "score": 18.9,
           "articles": [
             {
-              "title": "Institutions shed Bitcoin and Ethereum amid market slump and quantum fears",
-              "source": "tmgm.com",
-              "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZWZyNjhid0c3MkEtU3JBTEQ4eDd1eUJpSWJ3bXI4cTBlNS1jMzlZRnQ1US04VG5uR3NELU1ScUZycjdUZ1gwQ05XdmIwTzJkMk5JWEkxMDFyOVFyanEzQkU3cUdVYXVtV0FrcUdvTUNyRnBZMzhrUXRRcEVtZkZMYzh5dHdXU244RW1mZW5BNHZYbnpRWkR4b1E0eWtBOTcydEpNMXR2QVZZbmp3T292Qmt4N2ZpYmRYN3Y1MzJfVFZXWUI2WkVyRzdmaUJ3dDF6N19IRVJhcw?oc=5",
-              "publishedAt": "2026-12-11T02:33:50.000Z"
+              "title": "비트코인 반등에도 불안 여전…ETF 자금·양자보안 변수",
+              "source": "뉴스토마토",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBBempTRll0a3FSNERtZlFDRVpqWENMbjV2SllvTnM0Skt3alFib29sX0FnV2paTG9oVnBuZFV6alBUMmZ2MDhqSndfNGo2LV9la0QzSVA5Y2c5RDM4VzhuWA?oc=5",
+              "publishedAt": "2026-12-11T06:50:08.000Z"
             },
             {
-              "title": "Riot Platforms Falls 5%, MARA Down 7% as Bitcoin Slips Below $50,000 After Hawkish Fed",
-              "source": "TIKR.com",
-              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVXZ5aGFpc05laGdPSGFlblNya2tDRXdsNjVfcEpjaVhvRFBMRlJHMTh4dzdyOUVaLXFTSjlSWXBvMVVJWkNGVHB2YkRIVHFRM1pRcFZucVJFLVRkSzdJejYtYjE1V1M2a0tsX3lobXRWc2R5ZzVLaEg2R19lNUhSU3hiQ2pDTmlhS3ZPdko2WHFOdlRHNVVLSmRyZno5WU1HdnI1M0xPUEttSmtGSkd3?oc=5",
-              "publishedAt": "2026-12-10T21:39:48.000Z"
+              "title": "비트코인·도지코인 시세 전망...비트코인 반등에도 코인시장 불안감 여전",
+              "source": "크리스천투데이",
+              "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE96cFE1aDh5dkRwUFRVTTVZYzZvNTdyYlF5Y25idXZwSjdYWldOcWk3V0QxM3JoSmUxSVVtVTBCNnBhSWRMVDEtNDVCcHpjbmUySVdqT3ZXTQ?oc=5",
+              "publishedAt": "2026-12-10T02:55:37.000Z"
             }
           ]
         }
@@ -997,9 +1003,9 @@ window.NEWS_DATA = {
           "id": "crypto-1",
           "headline": "빗썸, 필리핀 중앙은행·세계은행에 ‘자금세탁방지’ 운영 사례 공유",
           "summary": "필리핀 중앙은행과 세계은행 관계자들이 빗썸을 찾아 가상자산 자금세탁 감시와 고객 확인 업무를 어떻게 하는지 배워 갔다.",
-          "sourceCount": 18,
+          "sourceCount": 17,
           "updatedAt": "2026-12-10T17:28:00.000Z",
-          "score": 175.2,
+          "score": 162.2,
           "articles": [
             {
               "title": "빗썸, 필리핀 중앙은행·세계은행과 '자금세탁방지' 운영 경험 공유…가상자산 규제 협력 강화",
@@ -1014,6 +1020,12 @@ window.NEWS_DATA = {
               "publishedAt": "2026-12-10T06:22:11.000Z"
             },
             {
+              "title": "빗썸 방문한 필리핀 중앙은행·세계은행…자금세탁방지 운영 사례 공유",
+              "source": "파이낸셜뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9tbmQzZDhZQ1UxUFFQNWZEaEU5Z0U0TjZrdmFCTG5PYzJWQ09lSUVHX1lySnJja2pLOTBXemJkTEVkb2dTelQxWFBtNWFaWnJwdFBFbTctc3EwQQ?oc=5",
+              "publishedAt": "2026-12-10T05:11:18.000Z"
+            },
+            {
               "title": "빗썸, 필리핀 중앙은행에 자금세탁 탐지·고객확인 운영 사례 공유",
               "source": "인사이트코리아",
               "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBzT1lfVG5aX3RoMmpoeENybHZWV2ZGcGJPZ2tkM0ZUYTFkbFAzb2dJdmJIbzl6Vlg3SXlmWmtYNFlGODVYQm5xcElHNzhLRGFUcmJPNTdKMGxCN2V5X3pMR1lZbVpXY1Z5U0g0VE93UjhmUThULXRB0gF3QVVfeXFMUHNPWV9UblpfdGgyamh4Q3JsdlZXZkZwYk9na2QzRlRhMWRsUDNvZ0l2YkhvOXpWWDdJeWZaa1g0WUY4NVhCbnFwSUc3OEtEYVRyYk81N0owbEI3ZXlfekxHWVltWldjVnlTSDRUT3dSOGZROFQtdEE?oc=5",
@@ -1024,12 +1036,6 @@ window.NEWS_DATA = {
               "source": "매일일보",
               "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5aRElieGZCWFJCZTN3anhaS1QtOFZxY0VWc1pQR2RraGlSZVJrc0dod2ZOcHpmcWt5QUhwdkNVdzlHaXpOOXpLREt5QmNzZ0hRWjMwN29XanZ5LWNYOVBkUU52Rk8?oc=5",
               "publishedAt": "2026-12-10T01:48:19.000Z"
-            },
-            {
-              "title": "빗썸, 가상자산 자금세탁방지 사례 공유…필리핀 중앙은행·세계은행 방문",
-              "source": "키즈맘",
-              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBQRnFmcjVRVTNVd09nTU4xdVR6dThrU202MzhhS0MtZ0xTclNrbmFPSnc1WEo1QmdJWHFXTk5PT3l0NEFLNXRYd0FQZzdpOWRiLXdOUTFsRGpITkxGU2dyMG1hWUhQbDN4?oc=5",
-              "publishedAt": "2026-12-10T00:45:19.000Z"
             },
             {
               "title": "빗썸, 필리핀 중앙은행·세계은행 방문단 맞아…내부통제 사례 소개",
@@ -1092,12 +1098,6 @@ window.NEWS_DATA = {
               "publishedAt": "2026-12-09T23:51:46.000Z"
             },
             {
-              "title": "“한국 대표 거래소 빗썸서 규제 노하우 배운다”…필리핀 중앙은행·세계은행 방문",
-              "source": "뉴스로드",
-              "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1VUXZqdFhxVEpYZUpUV2FicWJobWxELTF4TkdYMzNhclk5cElNanl3M2RaZXNWbGloYjE0WjR6RENZLXhmTjFkN2hBR1RPeUp5QU9nMUNVM1kzanBmOHc5bmk5NWlTekV0ZXRF0gFvQVVfeXFMUDN0aGoyblJHZUEtUG1CVnlxTXBUNWhmV1RuM3lhZ1dTVTlwMTNjLXRpUEpES05RSUFxcmlFYXFUNXZadHRDNnlHZ3VRYUE2Z0JPckV4WUIzM0Vvc0RDbTFnMHJsTnhtZTFkRzBPUFRB?oc=5",
-              "publishedAt": "2026-12-09T23:46:28.000Z"
-            },
-            {
               "title": "빗썸 찾은 필리핀 중앙은행ㆍ세계은행⋯자금세탁방지 운영 사례 공유",
               "source": "이투데이",
               "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBTWWRHYWZ2dk1kUFpHb3E2WjB1NzRXLUFqSk1vWTJjMXR2ekFHM0ZOU3NqcldQRUk2U2thc0MwZi1ydWRZUk1uTXp4em1weHVUMmlWdA?oc=5",
@@ -1116,9 +1116,15 @@ window.NEWS_DATA = {
           "headline": "KG파이낸셜, USDC 발행사 서클 파트너 합류…스테이블코인 결제사업 추진",
           "summary": "KG파이낸셜이 달러 스테이블코인 USDC를 발행하는 서클의 협력사 네트워크에 가입해, 국경을 넘는 결제·정산 사업을 키우기로 했다.",
           "sourceCount": 11,
-          "updatedAt": "2026-12-10T12:46:06.000Z",
-          "score": 102.9,
+          "updatedAt": "2026-12-11T01:31:21.000Z",
+          "score": 106.2,
           "articles": [
+            {
+              "title": "KG파이낸셜, 서클 USDC 생태계 합류",
+              "source": "비온미디어",
+              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5TOFZwV054MlRfZUh0MjREUGczRU1IM1BINzhjUmxhR3VCeWNoRjVSQ2pJdXVlbm1hSE5Pa25GNG5iMlNtUGVyOG9jeURqM0JvdXIwNGhCcUM4UTNTeFRrUDFxeE5tbVnSAWtBVV95cUxNSENZUGVZRnVJZV9pdjNRZEVsMi1hTzMzV2p5T1RUTG92RGp4a1BLeFphOUxtWk9CZ0FCM2RYMFgxaERjSkJ3UEg5aTRza01Jd04yMlhPSFJVaU5ZNVFZalFMZzZjX3pyWlYtTQ?oc=5",
+              "publishedAt": "2026-12-11T01:31:21.000Z"
+            },
             {
               "title": "KG파이낸셜, 스테이블코인 기반 국내 결제 서비스 추진…'서클' 파트너로",
               "source": "노컷뉴스",
@@ -1156,12 +1162,6 @@ window.NEWS_DATA = {
               "publishedAt": "2026-12-10T02:30:00.000Z"
             },
             {
-              "title": "휴대폰 결제에 USDC 붙인다…KG파이낸셜, 서클 얼라이언스 합류",
-              "source": "베타뉴스",
-              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1tMzZiZ1Nld25TMWtMbm9VMjF2YmZXc3BNRll2SnNKU0xXMkYtaDloTk9WM2gtR1FESk9mV1NET0V6dUNjREFQbzNpRFMwZWp1NXFtelNGYkViN04tUU5mR2JnYmQ?oc=5",
-              "publishedAt": "2026-12-10T01:39:07.000Z"
-            },
-            {
               "title": "KG파이낸셜, USDC 발행사 서클 파트너 합류…스테이블코인 결제사업 추진",
               "source": "FETV",
               "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5STUtVYzhUZVhPOER3X0Y1WnU3VjVFT2U3OEZRaEdrWjNuSDlIXy1QLXJCWVBreUt4NmthOUJYcVFPSDc4OGtkdXVlV1pfQWwwSEViUDRFaTBrbVU4QUFzVGVncl9hUTZW?oc=5",
@@ -1189,11 +1189,69 @@ window.NEWS_DATA = {
         },
         {
           "id": "crypto-3",
+          "headline": "문페이, 메타마스크에 스테이블코인 수취 인프라…美·브라질서 은행이체로 급여 받는다",
+          "summary": "결제 기업 문페이가 메타마스크에 가상계좌 기반 인프라를 제공한다. 미국과 브라질 사용자는 은행이체로 현지 통화를 보내 스테이블코인으로 자동 전환해 받을 수 있고, 급여 수령에도 쓸 수 있다.",
+          "sourceCount": 8,
+          "updatedAt": "2026-12-11T07:41:00.000Z",
+          "score": 79.3,
+          "articles": [
+            {
+              "title": "문페이, 메타마스크에 가상계좌 인프라 공급⋯스테이블코인 실사용 확대",
+              "source": "이투데이",
+              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9NWHdrMDlGdXZvWDIwczR2b2JuMThXaDd3ZG1RU3plQlhmaEx3ek9IanB0eHBReDlmT0R1aktmdDQ1VVVkckNfSUJCOEFTdXlWaHpwVg?oc=5",
+              "publishedAt": "2026-12-11T07:41:00.000Z"
+            },
+            {
+              "title": "문페이·메타마스크, 미국·브라질서 은행이체로 스테이블코인 받는다",
+              "source": "동아일보",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5PcnpIa1FXV21SZWZIS0QxZFV6VWdjOFRDMVJpRW91NmZWV2RVUE16OVMzbWNmTjNabmFrNTZEY2t4VkhOanhIWHdYZHV0VkQ0SEQzYjlHWXV0T1pCMFU3c2xNRi1XNVI3U3JYZUJ3VFNXZmdYWWc?oc=5",
+              "publishedAt": "2026-12-11T06:43:55.000Z"
+            },
+            {
+              "title": "문페이·메타마스크, 현지 통화 수취 및 스테이블코인 자동 전환 서비스 출시",
+              "source": "비욘드포스트",
+              "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBKUjc1WEVpa2lCT3lpYTVqMm1udEhWQ3hGa1dQWkUxTEg3ZTZCZFNjclRfcVFlazV4bEdEUS1TZV8xaW8tMExyOERHVkh4Q1luYlF5MFhNNnRsZmJKc1lpeWx0d21mRElCQ1FZTEw4NTBCZ2wya1htalRGWFA?oc=5",
+              "publishedAt": "2026-12-11T06:11:08.000Z"
+            },
+            {
+              "title": "문페이, 메타마스크에 스테이블코인 수취 인프라 제공",
+              "source": "토큰포스트",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Qc1RlSTVjaFRfbmV4Q3ZhWGxEVnFMRTBhMV9YM3pyUHgtRzR0dlRKajVVXzVvclZqZ2xBNVRPVDJHdFNSaDd5Ti02Z3RUNHpwUHg3NXlUQmFJdFlyY3p6UtIBYEFVX3lxTE5Qc1RlSTVjaFRfbmV4Q3ZhWGxEVnFMRTBhMV9YM3pyUHgtRzR0dlRKajVVXzVvclZqZ2xBNVRPVDJHdFNSaDd5Ti02Z3RUNHpwUHg3NXlUQmFJdFlyY3p6Ug?oc=5",
+              "publishedAt": "2026-12-11T06:07:28.000Z"
+            },
+            {
+              "title": "월급도 스테이블코인으로 받는다…문페이·메타마스크, 美·브라질서 서비스",
+              "source": "전자신문",
+              "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBxTXlNWGMwdTk5RXd3bDJsT3FqcWhWaDlFeW5mQ1FOSTIyRFhRRjcxdVhvYWxkdFE1a1ItMlN0djBoZzhpZE1IRExHQ091UQ?oc=5",
+              "publishedAt": "2026-12-11T05:39:19.000Z"
+            },
+            {
+              "title": "문페이, 메타마스크에 스테이블코인 인프라 제공…美·브라질서 급여·거래대금 수령",
+              "source": "이데일리",
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVTBibk1TREtDbWtiUXVMbXo5bGNkdWdjUXZhNVNFUGJ0WklJSjRkdEhoYlE1UFc4RFk5Rmh3NjZaVGJwSmlRUHhSdnZrOFNGSEZMazBJSHhSc0Q3OVlHSklrRmkxZ1dIM2dyc2tMb0s1Wk1DdG16a2VpN05DWkFSXw?oc=5",
+              "publishedAt": "2026-12-11T05:33:11.000Z"
+            },
+            {
+              "title": "문페이, 메타마스크에 스테이블코인 수취 인프라…美·브라질서 은행이체로 급여 받는다",
+              "source": "블록체인투데이",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE52Tmd1ZGF3T01zc3g5cklBUGItTjNHdW5haFZMQUZPS2JVeE5QMzhxX2tVcHFRWWZ5Y3pJaEhvVVFSLUpSNUhJNkdkaTJhS2IzdFkxSFh4ZnEwLUYwOThaWXk4NU9qa1h4OHM5bndXUnk?oc=5",
+              "publishedAt": "2026-12-11T05:17:36.000Z"
+            },
+            {
+              "title": "문페이, 메타마스크에 은행이체망 연결…스테이블코인 수취 지원",
+              "source": "지디넷코리아",
+              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9uS1d0V1hqMDZVNDV1cTN6RUFCcThMWDBJR0xVUm9icWRkd3lrQ191a2NGN0lkUXp6TGZWUGg5QldVdkRjY2tLX0dOQ1lmQm8xdkdvejBn?oc=5",
+              "publishedAt": "2026-12-11T05:13:27.000Z"
+            }
+          ]
+        },
+        {
+          "id": "crypto-4",
           "headline": "\"가상자산 거래소 지분 제한, 대주주 상장 개입 유인 키울 수도\"",
           "summary": "가상자산 거래소 대주주 지분을 20%로 묶는 규제가 오히려 대주주의 무리한 상장 개입을 부추길 수 있고, 지분을 줄여도 실제 지배력은 그대로라는 지적이 나왔다.",
           "sourceCount": 7,
           "updatedAt": "2026-12-11T02:39:12.000Z",
-          "score": 69.8,
+          "score": 66.8,
           "articles": [
             {
               "title": "코인거래소 20% 지분 제한에 '부당 상장' 우려",
@@ -1240,19 +1298,105 @@ window.NEWS_DATA = {
           ]
         },
         {
-          "id": "crypto-4",
-          "headline": "람다256, 금융기관용 디지털자산 이상거래탐지 플랫폼 출시",
-          "summary": "람다256이 금융기관용 자금세탁 감시 서비스 'CLAIR FRAML'을 내놨다. 가상자산 지갑의 위험도와 의심거래를 찾아내고 당국 보고서 작성까지 돕는다.",
-          "sourceCount": 7,
-          "updatedAt": "2026-12-10T09:51:12.000Z",
-          "score": 61.4,
+          "id": "crypto-5",
+          "headline": "美 이더리움 현물 ETF, 1904만달러 순유입",
+          "summary": "미국 이더리움 현물 ETF의 자금 흐름이 날짜별로 엇갈려 보도됐다. 610만~1904만 달러 순유입이 나온 날이 있었고 3930만 달러 순유출 기록도 있었으며, 비트코인 ETF는 546억원 규모 순유출로 돌아섰다.",
+          "sourceCount": 6,
+          "updatedAt": "2026-12-11T06:04:44.000Z",
+          "score": 58.5,
           "articles": [
             {
-              "title": "람다256, 금융기관용 디지털 자산 FDS·AML 플랫폼 'CLAIR FRAML' 선보여",
-              "source": "디지털경제뉴스",
-              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ra1ZmZHhObzlsYUZYQ2dHbVRzWHV4WkxRdXIzSlhneWtWT0JsZDVaVllHemw3RVl2SnVDRTVGVWN1Z0dUUUZhRG9LQkJuTUoycEpCcHFoX013eU1mUlJiTkhvMGVLWC1tYnc?oc=5",
-              "publishedAt": "2026-12-10T09:51:12.000Z"
+              "title": "美 이더리움 현물 ETF, 1904만달러 순유입",
+              "source": "블루밍비트",
+              "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1jSlJVOTFES3dESVI1cWVuUndyLU1HbGE2MTA1dWZIdjduR0U1dXcwUndoUHdTdXFJYlRIMldrSFIyV3VlQkV6cjJ0S0p2M2pS?oc=5",
+              "publishedAt": "2026-12-11T06:04:44.000Z"
             },
+            {
+              "title": "[ETF 플로우] 비트코인(BTC) ETF 546억 순유출 전환…이더리움(ETH)은 이틀째 유입",
+              "source": "코인리더스",
+              "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9Qdk1LeTFGQVVyQ2Z5OFBvVUhEUmwwOEFrV05nM1RoZnJuNTlkbF95QTBwWmhkcEZVbHZ1Ui0yb2MzMFRwd1FjdXFB?oc=5",
+              "publishedAt": "2026-12-11T06:01:32.000Z"
+            },
+            {
+              "title": "하루 1904만 달러 뭉칫돈...이더리움 현물 ETF 2거래일 연속 유입",
+              "source": "토큰포스트",
+              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE40VXFaSGlQbkY4eERJQkVpbi1MMkc3bmdBSk81bndaZENOc09fR3B4eGd3Yjh2OTBuZTZMY0pwY2xIeVEydk5ZY0xVb2cwRndObzNKMUZUUnZod3RhdnNoNFR0QjZzd9IBZkFVX3lxTE40VXFaSGlQbkY4eERJQkVpbi1MMkc3bmdBSk81bndaZENOc09fR3B4eGd3Yjh2OTBuZTZMY0pwY2xIeVEydk5ZY0xVb2cwRndObzNKMUZUUnZod3RhdnNoNFR0QjZzdw?oc=5",
+              "publishedAt": "2026-12-11T06:01:06.000Z"
+            },
+            {
+              "title": "미국 비트코인 현물 ETF, 546억원 규모 순유출",
+              "source": "이코노미블록",
+              "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5kXzkySTNlVFloM080NmtTa1B1U1dkZHUwZXJuMk1wUWJMcmZvMnR3bGlWajZsQ3pSNnU0LXJLZUZUOGFDRGxQVndDM2s?oc=5",
+              "publishedAt": "2026-12-11T05:08:00.000Z"
+            },
+            {
+              "title": "美 이더리움 현물 ETF, 3거래일 연속 순유출…3930만달러 이탈",
+              "source": "TradingView",
+              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE52NDdtMVBnRXhvY0h5bHdzMEgzUDVteWU0TVNOaHRVM0VoYmR0VWJsVjB0UlgyRzlHUE5lQ0J2T3N4a3puTW5MM1o5V3otRGRBUGstMjR2dUtZNTI1a0lsNkU3RXBJaU1MZE1SOQ?oc=5",
+              "publishedAt": "2026-12-10T09:08:47.000Z"
+            },
+            {
+              "title": "미국 이더리움 현물 ETF, 하루새 610만달러 순유입… 한달 만에 최대",
+              "source": "디지털애셋",
+              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE90ZUJwRXZzd3FzYkZjX0FGUG9vbXBzMWh0Ung2bmlNRGp0dW1BSTc3clNZUTQxNlFQS0dnVEd3QlNkd19yb1JlNDZVMU9aZ3JaMVB1Mk1ETGxrR0tLYnF2MWFTRzV6d29vWUFZaHVkVHA4dw?oc=5",
+              "publishedAt": "2026-12-10T05:01:00.000Z"
+            }
+          ]
+        },
+        {
+          "id": "crypto-6",
+          "headline": "미 FDIC, 스테이블코인 최종 규칙 승인…보유자 예금보험 제외",
+          "summary": "미국 FDIC가 스테이블코인 관련 최종 규칙을 승인했다. 스테이블코인 보유자는 예금보험 보호 대상에서 빠지며, OCC에 이어 주요 감독기관의 규제 정비가 거의 마무리됐다.",
+          "sourceCount": 6,
+          "updatedAt": "2026-12-10T22:00:00.000Z",
+          "score": 54.5,
+          "articles": [
+            {
+              "title": "FDIC, GENIUS 법 최종 규칙 확정… 스테이블코인 보유자는 예금보험 대상 아니라고 밝혀",
+              "source": "CoinMarketCap",
+              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVWRwWnRXTUQtMDhJOGlBWTB6OUFrZy1jNDV2UHdUajBqVFhWcFBlSnRUUUgzSFE2VUJ4UUVsQWlYaEg4NWo4LVU1ZWV2WWlzUm5XWEpyZzhFZjhhN25xYTJhY1NydGRObE1pX1MyTkpJSW1rdzN3blIydkxIQ3NNQWRubXAxOFJkNVJ3QVpUWGMxSHljQkNhZE1BTQ?oc=5",
+              "publishedAt": "2026-12-10T22:00:00.000Z"
+            },
+            {
+              "title": "FDIC, 주립은행 스테이블코인 발행 허용…준비금 예금보험 제외",
+              "source": "OneBullEx",
+              "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZVJpcVpDckZlekgtdGlHZVZLd2trTnJKcG00VEJPbU5UYTFBUVdoZF8zMkF6eGpHaGdBaHhoZTk1ZTRRRmJoejZCREsxMHRfWXVEblFiVWU4d2MzbVdpM2lLWTduTTBnTjhLa295dFc0cXgyNU1CYTRHSEZqUGdiMVdCcE9qdzZ6T0ltdEEtOTZhWjJxZzdmZTZ2TDE5OXA3Q0N1NjUzNDZ5SmU5dzF0SDJCd0VibVEyV3BSWlI4bm1nYjNGZW5QWkhXSlIyWFlkQlAya3JsdkNwQQ?oc=5",
+              "publishedAt": "2026-12-10T19:43:32.000Z"
+            },
+            {
+              "title": "FDIC, 스테이블코인 규정 확정…보유자 예금보험 제외",
+              "source": "토큰포스트",
+              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5YbnctYWl3bWNPRDU1c3h3b0dSOGJJbkg2UzVmLXFTbEFOMlZOeUxSWFdFM1VUOE1CZXNDTVFtZlpZUXVLZThXakREZjlPODU4ejJ6emFtcFdGeXZVN1HSAV5BVV95cUxOWG53LWFpd21jT0Q1NXN4d29HUjhiSW5INlM1Zi1xU2xBTjJWTnlMUlhXRTNVVDhNQmVzQ01RbWZaWVF1S2U4V2pERGY5Tzg1OHoyenphbXBXRnl2VTdR?oc=5",
+              "publishedAt": "2026-12-10T19:08:37.000Z"
+            },
+            {
+              "title": "미 FDIC, 스테이블코인 최종 규칙 승인…보유자 예금보험 제외",
+              "source": "블루밍비트",
+              "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE52SUJfLXRESkJYNDB3SjVaLXR0a2xscDZjMUVwVkttVURtQ2kxNlJyenJUdWdRLUpjM1o3RWI4bmVsZHF5ZElfY08zbm9JNVFF?oc=5",
+              "publishedAt": "2026-12-10T17:01:43.000Z"
+            },
+            {
+              "title": "미 FDIC, 지니어스법 시행규칙 승인…대다수 감독기관 스테이블코인 규제 채비 완료",
+              "source": "CoinDesk",
+              "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMzZ5Z1R3elU0OWRsd3lxblZ4V0tMLUNJZ1JUQzA0Zk1UY29pWkFUaTM0a0Fib2NYcjdfcjFwcW1kSEE1b2RPc1hMZDJ5d29SaE44QUYzN1hnRXdITWdoX1JGOHp3Mkl1dF8zUzZ3TFhNVlBHa1BRUkQtQWxIeWJqMHV4R3FlSzNvNlhwMTRVdnh4eFZ6WmFZUnNqRXN0VXlWbjFMeU5qdmpES21lWDl4Z2ttckdmZXE3SkpnWE1iaER2b0hLT1NuSHh3?oc=5",
+              "publishedAt": "2026-12-10T16:25:10.000Z"
+            },
+            {
+              "title": "미 FDIC, 은행 자회사 스테이블코인 발행 규칙 최종안 10일 심의",
+              "source": "제민일보",
+              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBUSkJ4aG5odjNzb2N3c29QdGliM2lsMFdNUVpXOTlzQ2o2M2JEbmxidkl6cWd3dkFMYVlwU2EwTXM3Q1B2Z2xMblJQdGd2MjhuR3VKZVJJTXNIRzhQbU9qOFZla0pSUQ?oc=5",
+              "publishedAt": "2026-12-10T08:28:01.000Z"
+            }
+          ]
+        },
+        {
+          "id": "crypto-7",
+          "headline": "람다256, 금융기관용 디지털자산 이상거래탐지 플랫폼 출시",
+          "summary": "람다256이 금융기관용 자금세탁 감시 서비스 'CLAIR FRAML'을 내놨다. 가상자산 지갑의 위험도와 의심거래를 찾아내고 당국 보고서 작성까지 돕는다.",
+          "sourceCount": 6,
+          "updatedAt": "2026-12-10T06:51:00.000Z",
+          "score": 46.9,
+          "articles": [
             {
               "title": "람다256, 금융기관용 가상자산 온체인 컴플라이언스 플랫폼 출시",
               "source": "이투데이",
@@ -1292,53 +1436,19 @@ window.NEWS_DATA = {
           ]
         },
         {
-          "id": "crypto-5",
-          "headline": "미 FDIC, 스테이블코인 최종 규칙 승인…보유자 예금보험 제외",
-          "summary": "미국 FDIC가 스테이블코인 관련 최종 규칙을 승인했다. 스테이블코인 보유자는 예금보험 보호 대상에서 빠지며, OCC에 이어 주요 감독기관의 규제 정비가 거의 마무리됐다.",
-          "sourceCount": 5,
-          "updatedAt": "2026-12-11T00:31:00.000Z",
-          "score": 48.7,
-          "articles": [
-            {
-              "title": "미 FDIC, 스테이블코인 발행사 규정 승인…연준만 남아",
-              "source": "이코노미블록",
-              "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE91QW1fTG0wOUZoUG9kMXIyUmM5STdibGdmNEhTcExNZlZKdXBVUFVkM0ZNTUZaYk5hbXFyNWx1Ulk0TVk2QnlPbE1OVGw?oc=5",
-              "publishedAt": "2026-12-11T00:31:00.000Z"
-            },
-            {
-              "title": "FDIC, GENIUS 법 최종 규칙 확정… 스테이블코인 보유자는 예금보험 대상 아니라고 밝혀",
-              "source": "CoinMarketCap",
-              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVWRwWnRXTUQtMDhJOGlBWTB6OUFrZy1jNDV2UHdUajBqVFhWcFBlSnRUUUgzSFE2VUJ4UUVsQWlYaEg4NWo4LVU1ZWV2WWlzUm5XWEpyZzhFZjhhN25xYTJhY1NydGRObE1pX1MyTkpJSW1rdzN3blIydkxIQ3NNQWRubXAxOFJkNVJ3QVpUWGMxSHljQkNhZE1BTQ?oc=5",
-              "publishedAt": "2026-12-10T22:00:00.000Z"
-            },
-            {
-              "title": "미 FDIC, 스테이블코인 최종 규칙 승인…보유자 예금보험 제외",
-              "source": "블루밍비트",
-              "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE52SUJfLXRESkJYNDB3SjVaLXR0a2xscDZjMUVwVkttVURtQ2kxNlJyenJUdWdRLUpjM1o3RWI4bmVsZHF5ZElfY08zbm9JNVFF?oc=5",
-              "publishedAt": "2026-12-10T17:01:43.000Z"
-            },
-            {
-              "title": "미 FDIC, 지니어스법 시행규칙 승인…대다수 감독기관 스테이블코인 규제 채비 완료",
-              "source": "CoinDesk",
-              "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMzZ5Z1R3elU0OWRsd3lxblZ4V0tMLUNJZ1JUQzA0Zk1UY29pWkFUaTM0a0Fib2NYcjdfcjFwcW1kSEE1b2RPc1hMZDJ5d29SaE44QUYzN1hnRXdITWdoX1JGOHp3Mkl1dF8zUzZ3TFhNVlBHa1BRUkQtQWxIeWJqMHV4R3FlSzNvNlhwMTRVdnh4eFZ6WmFZUnNqRXN0VXlWbjFMeU5qdmpES21lWDl4Z2ttckdmZXE3SkpnWE1iaER2b0hLT1NuSHh3?oc=5",
-              "publishedAt": "2026-12-10T16:25:10.000Z"
-            },
-            {
-              "title": "미 FDIC, 은행 자회사 스테이블코인 발행 규칙 최종안 10일 심의",
-              "source": "제민일보",
-              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBUSkJ4aG5odjNzb2N3c29QdGliM2lsMFdNUVpXOTlzQ2o2M2JEbmxidkl6cWd3dkFMYVlwU2EwTXM3Q1B2Z2xMblJQdGd2MjhuR3VKZVJJTXNIRzhQbU9qOFZla0pSUQ?oc=5",
-              "publishedAt": "2026-12-10T08:28:01.000Z"
-            }
-          ]
-        },
-        {
-          "id": "crypto-6",
+          "id": "crypto-8",
           "headline": "비트코인 5만달러 돌파",
-          "summary": "비트코인이 6% 가까이 오르며 5만달러 선을 넘었고, 이 가격대를 지킬 수 있을지에 시장의 관심이 쏠린다.",
+          "summary": "비트코인이 5만 달러 선을 오르내렸다. 5만 달러를 다시 넘었다는 보도와 이 선이 무너졌다는 보도가 함께 나왔고, 하락세가 최장 10주 이어질 수 있다는 언급도 있었다.",
           "sourceCount": 4,
-          "updatedAt": "2026-12-11T00:48:36.000Z",
-          "score": 38.9,
+          "updatedAt": "2026-12-11T08:14:51.000Z",
+          "score": 39.6,
           "articles": [
+            {
+              "title": "비트코인 5만 달러선 내주고 약세…관련주도 동반 약세",
+              "source": "CBC뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5aVHdFODAyazhrd0pEazFJRWZzSVpuZlZNeFlYSXhRNm5iMkhiUUQ5MnNxcS1NQWt0ajNWV2FOWkRES1QxdVJkUjNNWUhpQWw1SXVPZnQycjhZMWlCZmtSaVFHZ2pqLXNU?oc=5",
+              "publishedAt": "2026-12-11T08:14:51.000Z"
+            },
             {
               "title": "비트코인 5만 달러 재돌파, ETF 순유입·금리 인상 소화",
               "source": "nbn 시사경제",
@@ -1346,16 +1456,10 @@ window.NEWS_DATA = {
               "publishedAt": "2026-12-11T00:48:36.000Z"
             },
             {
-              "title": "[아주경제 코이너스 브리핑] 비트코인 6% 가까이 반등…5만달러 회복",
-              "source": "아주경제",
-              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wN1hkNkhsRFdFVVdZVlkzUkdaQWJOQ3hfamNXUWxaRlZGcmE5VFpyUEhqelJJR1BGZnE1LWVpMlpvUnphMWJIcFM1SVZVSDFZUWk5MXJyVjk3d9IBWEFVX3lxTFBFVGV3MFgwZjVaX2t1emtrUTUzNnhuYW5MZHpnMHJyUFpRTGdiZl95ZFdZTjZZSEZVdTlnWUpBNHFFUC1jdkxvTWNNVlhnME1KbE5RcnlSdTg?oc=5",
-              "publishedAt": "2026-12-09T23:14:41.000Z"
-            },
-            {
-              "title": "[속보] 비트코인(BTC) 반등에 5만달러선 탈환…리플·이더리움도 강세",
-              "source": "CBC뉴스",
-              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBrUFgwLS1SNGg4ZkR6VHlUWW1kMm03WlhfSWp1Z1N1YThrNnNVQzQ1aUNrdkJzaXF1bWN4MWRZcDQwOFM4Mm9UcGhwQ1RIb0RXUVBPTkJwOGpwN0VocE54THpkWkg2QVVv?oc=5",
-              "publishedAt": "2026-12-09T21:38:34.000Z"
+              "title": "[코인뉴스] 비트코인 5만달러 붕괴…최장 10주 하락 눈앞",
+              "source": "자본시장뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1WMDk1NWtsd0VwTlRRVHdCcDNSSEk0b1dWZDllX1Etc1lvTGRFSG5zMEQ1TUxMeWlwSUJnNmVXR1p4R1kzemNTWENIY3lzSjdGSmM5cHZxUE13cGJPR1J1WXV3XzFfYXc?oc=5",
+              "publishedAt": "2026-12-10T23:30:00.000Z"
             },
             {
               "title": "비트코인 5만달러 돌파",
@@ -1366,98 +1470,36 @@ window.NEWS_DATA = {
           ]
         },
         {
-          "id": "crypto-7",
-          "headline": "美 긴축 부담에 비트코인 다시 약세…6400만원대 하락",
-          "summary": "비트코인이 국내 시장에서 6400만원 아래로 떨어졌고 해외 가격도 7% 가까이 내렸다. 미국의 긴축 부담이 원인이라는 보도가 나왔으며, 이후 반등해 6400만원대를 회복했다는 보도도 있었다.",
-          "sourceCount": 4,
-          "updatedAt": "2026-12-10T23:49:41.000Z",
-          "score": 38.4,
-          "articles": [
-            {
-              "title": "[코인시황] 비트코인, 국내서 6400만원 밑돌아…글로벌 가격도 7% 가까이 하락",
-              "source": "블록미디어",
-              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5zeEljTG9TTU5KYVZaLVhSbHJOZHZjY2FyX0hoT3oxWFQzWkNIX01OWDVYSVd3NmVhc2pJbVVPRnphcG1nSnByalp3Mm9JelVTdktINXFLamc?oc=5",
-              "publishedAt": "2026-12-10T23:49:41.000Z"
-            },
-            {
-              "title": "美 긴축 부담에 비트코인 다시 약세…6400만원대 하락",
-              "source": "뉴시스",
-              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBqODUzS19zb2g3NlVhUkt2dFpoNXJHVFlwcEhKdl93LTVCdkxvTEVzV3BjajVpQTh6aE84ejlYQUthMTVhYjdNczJ5N0h5TmtJMnhFa1N6Vy0zR3pVeHowctIBeEFVX3lxTE9kRmFpUy1PZ2gwZWRnNTZ0QU1VdjZvMllIZjV6anFtX3huUzlCZ3dpcTZEbzZDbWlLRUNid3dKcVZhQi1kQlNWMkdxQ2xYbFhyTU9hbTJ6QXJ3RkhieV85QjhpU0N0RjNOcWJ6d0N3VG9wQ3NUSWNwaw?oc=5",
-              "publishedAt": "2026-12-10T23:40:52.000Z"
-            },
-            {
-              "title": "[08:23 가상자산] 美 긴축 우려에 레버리지 부담 가중…비트코인 6400만원대로 하락",
-              "source": "신아일보",
-              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE14UTVZQU41X3lVQ3BuYmIxRUZTN2JyS1FBVkZRdHJSV0NKRkh0Xy1RUDFwYlZsWU1FajZDUHh5VGRHZkpNNzN6THBOS2N6XzFrdTd5NWxTNHhCSHdTZ2RYNEFRQ1hhMkNxeTl2N0s0aDg?oc=5",
-              "publishedAt": "2026-12-10T23:38:03.000Z"
-            },
-            {
-              "title": "[코인시황] 美 금리 인상에도 코인시장 반등…비트코인 6400만원대 회복",
-              "source": "뉴스웍스",
-              "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ERWJQMUIwSFNTbF9sS1JzWTVNc1FUdHJybExUeDAzSVRqY2I4TzEzaWU4NmxIZURoYTNDLWdTU3BKS0dWRkRDOXNpVDVQTFlGeVp5Qm9tUTZRWlAydWlxdjZFNy1CMUVnTER6ekF3TdIBc0FVX3lxTFBvdEpBTnphdElNZ1Etc1pEWTVBOWhsTVVMajVCYm5LQ1RFVjI2S0tWV3ZNRzdSbmtDelhfM1JmMVRJaDBIaEZXZWFIVzhiZTBOUmczV3Y3UEVlcHY0UHhYY1hjd2xzZmU3ZUl5ZTM2WjNPdGs?oc=5",
-              "publishedAt": "2026-12-10T06:16:54.000Z"
-            }
-          ]
-        },
-        {
-          "id": "crypto-8",
-          "headline": "비트코인 하루새 7%대 폭락… 4만7000달러선 붕괴",
-          "summary": "비트코인이 약 6% 급락해 4만7000달러대로 내려왔다. 미국의 긴축과 고물가 부담이 배경으로 거론됐고, 아서 헤이즈는 4만1000달러 부근이 바닥일 수 있다고 말했다.",
-          "sourceCount": 4,
-          "updatedAt": "2026-12-10T23:51:00.000Z",
-          "score": 38.4,
-          "articles": [
-            {
-              "title": "비트코인 하루새 7%대 폭락… 4만7000달러선 붕괴",
-              "source": "Chosunbiz",
-              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQ3FkMnE0d3NwZ0I2cm56SHNCU3VJQWl1VFVLbmFhSkwyLUxVb25nMWJMTzd4anRob3RQMWVzbmZRSElFQmJrb2I4SGthQUNqREx3MzlJZU5OTWxNU3NPWTZIcUVOQkNXQ28yZWZ0Znk3WlBxX2trWlRLdlgybHlsX0pmM1JfYVgxX3ZCYk9zdEhISHZM0gGUAUFVX3lxTE5DcWQycTR3c3BnQjZybnpIc0JTdUlBaXVUVUtuYWFKTDItTFVvbmcxYkxPN3hqdGhvdFAxZXNuZlFISUVCYmtvYjhIa2FBQ2pETHczOUllTk5NbE1Tc09ZNkhxRU5CQ1dDbzJlZnRmeTdaUHFfa2taVEt2WDJseWxfSmYzUl9hWDFfdkJiT3N0SEhIdkw?oc=5",
-              "publishedAt": "2026-12-10T23:51:00.000Z"
-            },
-            {
-              "title": "[속보] 비트코인 4만7000달러선 붕괴…리플·이더리움 등 주요 코인 일제히 하락",
-              "source": "CBC뉴스",
-              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBKWDduR0J6NVgzVmYzS203UWlZU2lYUkxRc1ZhTWUyajZGZUNVNlU0TUZJZk5GVmJNeTIxY0tsSTRjWXRPSFU3UFg0NlFGaWNJNzhzMzk0RFZzbDJXOUNqVGJQaVBnOWxt?oc=5",
-              "publishedAt": "2026-12-10T23:08:11.000Z"
-            },
-            {
-              "title": "비트코인 6% 급락, 4만7000달러대",
-              "source": "이투데이",
-              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9SRm1wdDRWYTlFX0lYb2JnbmNUc0xTN1VoYWl6ekl6eGR6SzcyRDdTeFI2ajZpZXBwdnpMSEVYb3I1cDRZb2FBMXI4dkpmdGVXazZ1Vg?oc=5",
-              "publishedAt": "2026-12-10T21:39:00.000Z"
-            },
-            {
-              "title": "[뉴욕 코인시황/마감] 미 긴축·고물가 부담에 비트코인 4만7000달러선 후퇴",
-              "source": "블록미디어",
-              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9lYmtQdHFNb1BjTmR0bFBZNlJObWxvOUdnYjdwRkVxWk5kWUpvaEhHenFhc1BiSGxaR1Q4TkdaTFhjQ2hrZE9CRWhvLWd5SENSQlNhdWxGN0c?oc=5",
-              "publishedAt": "2026-12-10T20:48:19.000Z"
-            }
-          ]
-        },
-        {
           "id": "crypto-9",
           "headline": "가상자산 과세, 2029년으로 네 번째 유예…손실 이월공제 3년 허용",
-          "summary": "가상자산 소득에 대한 과세가 또 미뤄져 2029년부터 시행된다. 네 번째 연기로, 손실은 3년간 이월해 공제받을 수 있고 거래 내역 제출은 내년부터 시작된다.",
-          "sourceCount": 3,
-          "updatedAt": "2026-12-11T01:40:53.000Z",
-          "score": 29.3,
+          "summary": "가상자산 과세 시행이 2029년으로 네 번째 미뤄졌다. 250만원을 넘는 수익에 22%를 매기는 구조이며, 투자 손실은 3년간 이월공제할 수 있게 됐다.",
+          "sourceCount": 4,
+          "updatedAt": "2026-12-11T07:40:53.000Z",
+          "score": 39.3,
           "articles": [
             {
               "title": "가상자산 과세, 2029년으로 네 번째 유예…손실 이월공제 3년 허용",
               "source": "매일경제",
               "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9KSVpFTXRtVnlzSmNQZTJRQkRLakhibk5kRWF3RTE4c2tVZ1NQbk9mRWlCaFY2ZEdCZ2NaNmZpN01mOU0wUmZoMlhKQy1NSkIyTTJN?oc=5",
-              "publishedAt": "2026-12-11T01:40:53.000Z"
+              "publishedAt": "2026-12-11T07:40:53.000Z"
+            },
+            {
+              "title": "가상자산 과세 2029년으로 연기, 250만원 넘는 수익에 22%…손실 3년 이월공제 새로 생겼다",
+              "source": "경제시그널",
+              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5IdUhpQTI2QlBnbnBPcEdvYi01NVk2VjhnRk9UQjJQaUNiSEtqaGk4M1VwRHhISFN0TEhnVlkwNDh6S29IWlZFZFYzSzdvMDZlMS00a3pGREgxeW1UM05xOVJrc0pTUVZtSHk3XzAtX2ZGWTg?oc=5",
+              "publishedAt": "2026-12-11T01:00:00.000Z"
+            },
+            {
+              "title": "가상자산 과세 네 번째 미뤄졌다…2029년 시행·투자 손실 3년간 이월공제 허용",
+              "source": "더브리프뉴스",
+              "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5xekVyUk5VbFNhaWxNVUhqMGRvVEhHM0lZb1hIcmlmZEQ5WktsYVBQV2xDVWVaWmRYMXptYnhWSDZUZEt2d3FLaGQ5QlI2ZEpzZ3ZRbUQyZnVXbmRGbXVJN2tteFZ0YkYxWFVV0gFvQVVfeXFMUGVuYVhNMDg2azVVXzF5NEJ6d2pzUUFHYl9XSGhuVkFOa1dyaFdlTFMwLWxYemZJV2M3eHlzdzIwY1JoRTEzZk5TeEsyMkNNNFFWSTU2SVVZbHlpVGltbTZEX0RuVUNXN1RTUnRuR2tr?oc=5",
+              "publishedAt": "2026-12-10T23:30:00.000Z"
             },
             {
               "title": "가상자산 소득 과세 2029년으로 4번째 유예…내년 1월 1일부터 상속·증여세 ‘일괄조회’ 가동",
               "source": "메가경제",
               "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB5SmRualltUl9LZW9fR3VfR1dDOFpIVTdXMExTM3lNWC0xcVp1V2RTem9WTVN6WW5ZejZ1blp6MFFSWXg5Y1hoZlVNdkNHOWI1Ri1xbUJtNkg4YVNfLXpKb3FtNDFURjJaYlhRUzlYbF9fUdIBckFVX3lxTFB5SmRualltUl9LZW9fR3VfR1dDOFpIVTdXMExTM3lNWC0xcVp1V2RTem9WTVN6WW5ZejZ1blp6MFFSWXg5Y1hoZlVNdkNHOWI1Ri1xbUJtNkg4YVNfLXpKb3FtNDFURjJaYlhRUzlYbF9fUQ?oc=5",
               "publishedAt": "2026-12-10T22:18:43.000Z"
-            },
-            {
-              "title": "[정책 해설] 가상자산 과세 2029년 유예…거래정보 제출은 내년 시작",
-              "source": "코인리더스",
-              "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBMWkc5N2ZkY2Z2RTdkMkd5bEhmZktPUG5pX0pnT3NLamFjSU9TbEo1RG43MlZYdF9sRkM2X3hpTmU3WkkxYXhndWJB?oc=5",
-              "publishedAt": "2026-12-09T08:01:32.000Z"
             }
           ]
         },
@@ -1465,10 +1507,16 @@ window.NEWS_DATA = {
           "id": "crypto-10",
           "headline": "\"비트코인(BTC)·이더리움(ETH) 3배 베팅\"...美 레버리지 ETF 상장 임박",
           "summary": "비트코인과 이더리움을 3배로 추종하는 미국 레버리지 ETF의 상장이 임박했다는 보도가 나왔다. 비트코인 3배 ETF는 상장 30분 만에 8% 넘게 떨어졌다.",
-          "sourceCount": 3,
-          "updatedAt": "2026-12-11T01:28:03.000Z",
-          "score": 29.2,
+          "sourceCount": 4,
+          "updatedAt": "2026-12-11T05:57:05.000Z",
+          "score": 38.5,
           "articles": [
+            {
+              "title": "코인 폭락장에 ‘3배 베팅’...美 비트코인·이더리움 레버리지 ETF 출시",
+              "source": "decenter.kr",
+              "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5NdzVBdndBTjlJUHNwY19zX3FaSVpPYUE0YW5SaGFOb01oRV9CTnRfOTdxWnBBZE0zSmxFRXgzTGpXSGllZFdkRHRXX05QYXVOMmc?oc=5",
+              "publishedAt": "2026-12-11T05:57:05.000Z"
+            },
             {
               "title": "비트코인·이더리움 선물에 3배 베팅…美 ETF 2종 상장 예고",
               "source": "디지털투데이",
@@ -1498,16 +1546,218 @@ window.NEWS_DATA = {
       "stories": [
         {
           "id": "seoul-realestate-1",
+          "headline": "현대건설, 잠실 장미아파트 재건축 수주전 출사표",
+          "summary": "현대건설이 5129가구 규모의 서울 잠실 장미아파트 재건축 사업 수주에 나선다. 내년 도시정비사업 가운데 가장 큰 사업으로 꼽힌다.",
+          "sourceCount": 29,
+          "updatedAt": "2026-12-11T08:46:22.000Z",
+          "score": 289.9,
+          "articles": [
+            {
+              "title": "현대건설, 5129가구 잠실 장미 재건축 수주 도전…한강변 랜드마크 선점 나서",
+              "source": "에너지경제신문",
+              "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5qOGlZRjdOMlRaTndBQTZvdjhmUVROVlJOZGttRXlPMm8zS01ORU5ieXFNLTgwZWZmMlM1ZkJfOXZqcEVIeEt4T25WOGhSQjFCaUF6dGVTcnRaY05TVjZiaFd1UQ?oc=5",
+              "publishedAt": "2026-12-11T08:46:22.000Z"
+            },
+            {
+              "title": "현대건설, 5000가구 규모 잠실 장미아파트 수주 출사표",
+              "source": "위키리크스한국",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1XREFjcENvX19CclluRXFCYUJsQ1FhQUg3blItbkZqT3A2d25YS0lJZVhaOFNxbWRaNWZfVlkxX21xd1JFZGVocHE4S3VYZnA5cHNWbXlvWTlPX2Nka0dLcU5BaG4xVVFESWlkMDBTWlk?oc=5",
+              "publishedAt": "2026-12-11T07:02:26.000Z"
+            },
+            {
+              "title": "현대건설, 잠실 장미아파트 재건축 수주전 참여 본격 시동",
+              "source": "비즈트리뷴",
+              "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1LcEFIVEg5YWMyVHlYMlZXa21ZY1JYb05TdWdjdHJJYnRjUFp1ZGVjU0Z0bGMxNEY3OXRReTI5dGs5LUpGZkJySU0wc21yVjhwNlA4bjVJU1pSeFE4YjJXbHZSQkNwZjhEZW5hMGd1Yw?oc=5",
+              "publishedAt": "2026-12-11T06:56:26.000Z"
+            },
+            {
+              "title": "현대건설, 잠실 장미아파트 재건축 수주 시동…한강변 랜드마크 경쟁",
+              "source": "이코노미사이언스",
+              "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE02OEtqcEk0LUwyZThUejN1Tk90ZURKQjE2akV2dG5oalZ3VFNibkRKSFpXcUNDOEktVzFyMmRoOGNCNUxRaXV6R1RMNGdKa2Z3dmdIczlIbjBFYzFGOEM0amQ3ZGIwd3FuUmpMb2tjZw?oc=5",
+              "publishedAt": "2026-12-11T06:52:14.000Z"
+            },
+            {
+              "title": "현대건설, 5129가구 잠실 장미아파트 재건축 수주 정조준",
+              "source": "더팩트",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE45RnFSUXdSZ0FrQ2swZGEyWk1tOW5fVXpxWm1IUXAzaFJvam54cVZmX21jLU0xMjJOUm4tLXdOTVpILVlmVDdraldGcGNRUjRmVmJoLWdoSTZnd9IBVEFVX3lxTE1GQXRJVjhPbi1pVzU5M2hoeUJWSDFNc0VGMjRoM0FTLVFRNjJybURWWHgzcFhWczlGS09ud3BXc21QR0NCS25sY1BCWWYyVXJlNnRhVw?oc=5",
+              "publishedAt": "2026-12-11T06:30:39.000Z"
+            },
+            {
+              "title": "현대건설, 잠실 장미아파트 재건축 수주 행보 본격화",
+              "source": "핀포인트뉴스",
+              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5rM3JEVmFwZ0pYVlQzYjZrRUFKNUNDVTdNWTAyWTFBb1czbDFEV094OHNRdWxFbjBJcGNobGtFSXlhU2lFc2QzdVNDOEplNGhHNDY0RUMtZ2h1ZTY2TGd4bFhfSXc0dFR6RDY0dTdLdDNpWWtKT2Uw0gF3QVVfeXFMTmszckRWYXBnSlhWVDNiNmtFQUo1Q0NVN01ZMDJZMUFvVzNsMURXT3g4c1F1bEVuMElwY2hsa0VJeWFTaUVzZDN1U0M4SmU0aEc0NjRFQy1naHVlNjZMZ3hsWF9JdzR0VHpENjR1N0t0M2lZa0pPZTA?oc=5",
+              "publishedAt": "2026-12-11T06:09:17.000Z"
+            },
+            {
+              "title": "현대건설, 잠실 장미아파트 재건축 수주전 참여",
+              "source": "서울경제",
+              "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1qZnc3R0U0VEdWV3J0VnQ5MVJSU0NFZzZhQWs5bHQ3ZENwY05qdmVNZllYUlY4NEhjM3BTX1JLOXBFc2tGOFEzRWdKLUF6eS1scVHSAVNBVV95cUxOdGJLcWZWaDUtVklDV2IzZXQ0X3B1bVlsenRvYWxKUzZJX0daWENGUVhWcUNjeFFOT2lYV0xBRDIteG1pRS1EM0tiS3NZc1l5blRHYw?oc=5",
+              "publishedAt": "2026-12-11T06:04:11.000Z"
+            },
+            {
+              "title": "현대건설, 5129가구 잠실 장미아파트 재건축 수주 출사표",
+              "source": "더구루",
+              "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5HRExoU3hCZ0JMeEJ2SXNORU41elpwTzVsa0kxSXBVaUFyVEU4Ymg5U0RyaVprNTlYU0xkRDZvYWNzTnV4T1h0TUhOUU1yLW9HSWNob2lhQ2dqUlFfQ0dfanE0Zw?oc=5",
+              "publishedAt": "2026-12-11T05:56:21.000Z"
+            },
+            {
+              "title": "'한강변 대어' 잠실 장미, 재건축 시공사 찾는다…현대건설도 출사표",
+              "source": "한국경제",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1NRG1sNmxXNlg3a01XOFpmbGwyMmpSSFdRaDdNRWlyMXE5aUpLTzVRT3E5ajZSYXV0dUlqWldoYUFnXzNzdFJSU3dqMmJZdXlMT2gyWFU3WlJ4dw?oc=5",
+              "publishedAt": "2026-12-11T05:52:41.000Z"
+            },
+            {
+              "title": "현대건설, 잠실 장미아파트 재건축 수주전 출사표",
+              "source": "포인트데일리",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA3eGpfVHlNVWNDZ3Zxczh2aHZiRHJXbG9yX0h5TUtiRk9FRk9pY19GOElPaUdBeGZIUlJxdldiSE0wS3pxSEVtUG1PTTJ3SG43WWtpMGVYdVBWTUJmNUxiYU05MzR1ODQ5c05jYmZ1YUbSAXRBVV95cUxNVXZyeWVILWhiaXN5aVR0OUpyVWFjS3NfTUk5czYxZS1mNlNOLXpoZ3NwRW9HMW9CanZnbmlfNWlYb1d5LTFNVnpjblQybjNvTjZQT1plLXJ0NnBiaDVsZGtZRWQzSkZBUWljVUtzeEFNT1ZUVQ?oc=5",
+              "publishedAt": "2026-12-11T04:56:21.000Z"
+            },
+            {
+              "title": "잠실 장미아파트, 시공사 선정 돌입…현대건설 수주 출사표",
+              "source": "디벨로퍼뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE00TndBSEpoa2Z3UGlHaEFaeHVSVjNtQk9mN05HbXRuS1B2UUtoWG9uUGVRT0xYMEpPX2ZoN1J4UUdQd0lKMmlVV2xRcDdLTTRwOXUyalRwc2UwUzRjRHNRMEdENHE5c0Ew?oc=5",
+              "publishedAt": "2026-12-11T04:39:38.000Z"
+            },
+            {
+              "title": "현대건설, 3조원대 잠실 장미 재건축 출사표",
+              "source": "아시아투데이",
+              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5KWU45SnlMcDZfWC0yakJmZlJqdE8zRlNQQWdUVnRKTzc5aHZ5MmZaVFk3djZ1ck9QZTRvUG9FVmJnMExTYkhYLWdJaExqN2kzOTFWazZDS2xyblNGbE5iRGRPZkhwU2tXTHRFREdn?oc=5",
+              "publishedAt": "2026-12-11T04:33:46.000Z"
+            },
+            {
+              "title": "현대건설, 잠실 장미아파트 재건축 수주전 출사표",
+              "source": "머니투데이",
+              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1MaU1YTkJFNnFZWDMwa29GT3NLY3VUbkJLU2tsRUF6NXhZMjZYZE1zTXRJZHJjbEdrLU9WeXJCeUJVVEpyckI2OUxRWUYyMW1tYkhkam5QQU4zOXRNMWJ5Umd5M2h2VVdRakHSAW9BVV95cUxPSlpmTFc0d0h5eFMtNE5WWkdJUFU0WkZ4M3RHSk5HU3gxWXlaSlN4SGVXSHFua3pBQUVSUEdSMWRHb2Z2UzNyUTVMcUdNUHl0UXZjY3hIOXlyUTA1NGFySUxzNWg4cmRRMjdYXzdYVDA?oc=5",
+              "publishedAt": "2026-12-11T04:33:33.000Z"
+            },
+            {
+              "title": "현대건설, 잠실 장미 재건축 수주 채비",
+              "source": "한스경제",
+              "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5XbXhkVHdjRXJXUmhWbDNCNHBqYzNYdVc3aU9RdF9YS0xfSmJGUF9DeFhmcXZlOTNFUEh5SEZ2dVV1NXpzNW5rc3N3cjRsUW1wN3hWa1UybUhmVk91bmh2MTE5WkZZTGlDS25YVDJsUdIBb0FVX3lxTE5XbXhkVHdjRXJXUmhWbDNCNHBqYzNYdVc3aU9RdF9YS0xfSmJGUF9DeFhmcXZlOTNFUEh5SEZ2dVV1NXpzNW5rc3N3cjRsUW1wN3hWa1UybUhmVk91bmh2MTE5WkZZTGlDS25YVDJsUQ?oc=5",
+              "publishedAt": "2026-12-11T04:32:31.000Z"
+            },
+            {
+              "title": "현대건설, 3조원대 잠실 장미아파트 재건축 수주전 출사표",
+              "source": "아주경제",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5xZ2V3NG0tNFVSLWlRS3E3UDRqYlMzbkdadUFEcW1QQ2VPeWZRNzh3WnZCM3cwMEtlb282cXlncXpIb2ZlNmxrNHhRdzctSmFSVkJpNENsR2owd9IBWEFVX3lxTE9LbVJGVEJZWVk5MG80czBvSHdzU3I5YzFUMmtPQWwtdDR6eW5KcTl0SUZUUmQ3QlVBMjNWSDRORUlRY0F4WnVKR3dadENBTVhOQ2tUVko1WGg?oc=5",
+              "publishedAt": "2026-12-11T04:26:34.000Z"
+            },
+            {
+              "title": "현대건설, 내년 최대어 ‘잠실 장미’ 재건축 수주전 나선다",
+              "source": "이데일리",
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSHNLaURwNUNfWS1xZVBhRFJORnl5MUc1NFJjdGVjY0dXMkxWQmZUR0F6X2JxYUljckVfUmZlY3czSHB1ZTdxMm1td2ZUY2U5N0s3Y0pvU2NVWFJQM0FqcmZta09qZWxjSVRjaDUzSjBHQm1TT3NlZVVaUFVkX2lWSg?oc=5",
+              "publishedAt": "2026-12-11T04:14:18.000Z"
+            },
+            {
+              "title": "현대건설, 잠실 장미아파트 재건축 수주전 돌입…5129가구 규모",
+              "source": "서울타임즈뉴스",
+              "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9DaWxzYVpuVVFDNkZIWVhzUTd2QVFUZENqeEVSLWJGUXlya0Q2REl2akVVYV9wazR5OG84SjhpaGhrQVBDZGRnYmxGQllxbElJTkFMNEZDQ0VuYWNNZ0JlT1FKWm0yYnlBWnFj?oc=5",
+              "publishedAt": "2026-12-11T04:03:24.000Z"
+            },
+            {
+              "title": "현대건설, 잠실 장미 재건축 공략…임직원 100명 출근길 인사",
+              "source": "뉴시스",
+              "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA3VEFCLUo3ejR6cl9VQUhBbHJkWWRaOTY0N1RWZ2V6ZEk3UXczTV8tQW5Dckk3Qk9wRGd6cExyald4c3p1VVJVVjJyT3FRNUtvdlVsWk90TFhsLUlVOEFNUko1UDh3dHRVcEczWnlyWEdUU0JYX1BGZtIBeEFVX3lxTFA3VEFCLUo3ejR6cl9VQUhBbHJkWWRaOTY0N1RWZ2V6ZEk3UXczTV8tQW5Dckk3Qk9wRGd6cExyald4c3p1VVJVVjJyT3FRNUtvdlVsWk90TFhsLUlVOEFNUko1UDh3dHRVcEczWnlyWEdUU0JYX1BGZg?oc=5",
+              "publishedAt": "2026-12-11T03:59:37.000Z"
+            },
+            {
+              "title": "현대건설, 3조원대 잠실 장미아파트 재건축 수주전 출사표",
+              "source": "한양경제",
+              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBCRTlILURmV2RfU3RiZ0x2Q2RiVm5oQmc2MmhNNXdFNzY1SHBWMHJsbVBodjJHRWttZTB3ZFJDX09GOXVSams2aDVmcDRuTnpGRnlBREh2N0VmTFpYN1BoX0dhNzkzVWxHTUJDckhTZHkxdw?oc=5",
+              "publishedAt": "2026-12-11T03:48:14.000Z"
+            },
+            {
+              "title": "현대건설, \"잠실 장미아파트 재건축사업에 사활 걸었다\"",
+              "source": "건설이코노미뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE14a1BVMGNlWWZoWWF1b0VfOWlUUnU5NjhZWXVQTVRJbGlZWkV3VmJJQjNVcGg1dlphbjNiRWJ1V3hIYWg0ZE1QUWp5UV9ydy02NFduc3BwV1ZZZTdyUXdkYV9YM25Wdw?oc=5",
+              "publishedAt": "2026-12-11T03:27:30.000Z"
+            },
+            {
+              "title": "현대건설, 잠실 장미아파트 재건축 수주 행보 본격화",
+              "source": "디스커버리뉴스(DISCOVERYNEWS)",
+              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5iYldnUW04SDFQZ2NLVkVlV3VCMnNSR1VyVklrQnY5ZjlxUzU4cUNuYWI1UmV1cVozX2p3TThwVXNyU2ZsSG5xdmpkWGxUNU1DNnAydzd5emEwcUpFTkpsWGJtSG9rako4WjlwSkV2NmJYUQ?oc=5",
+              "publishedAt": "2026-12-11T03:22:57.000Z"
+            },
+            {
+              "title": "현대건설, 잠실 장미 재건축 ‘정조준’…5000가구 수주전 시동",
+              "source": "조세금융신문",
+              "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1oUzRYcHZ0R0prNW1paU1xZGRMa21OUjBveHEtZ2tla0VKMWRXQmotR0d2dTY4WGRMcHJRMnpZY0QzM290UzBhNnFuaG1sNFkxcFNrSkUyRk9KUzAwbTktanhKMA?oc=5",
+              "publishedAt": "2026-12-11T02:55:48.000Z"
+            },
+            {
+              "title": "현대건설, 5천가구 잠실 장미아파트 재건축 수주전 출사표",
+              "source": "재경일보",
+              "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBfN3VTZVBhUmd4a0JpWmY5ZzlROUVoZ2tiUl8ydS1zNDBHVWp5V1ZwazFNamZNQU8xMkt0R3FZWlJuNEREV1NLdmNudw?oc=5",
+              "publishedAt": "2026-12-11T02:55:35.000Z"
+            },
+            {
+              "title": "현대건설, 내년 도시정비 최대어 잠실 장미아파트 재건축 참여",
+              "source": "매일경제 마켓",
+              "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBEbk9aajc5cU9GSC1KSGY5czNoNjd6YTlSTmNaSkVrZXJSd1RBdGdWcjRSUkhqQVJ4U1NDSVV6S2RqVkI5Z1BJTVc1TkpJbU1RZUE?oc=5",
+              "publishedAt": "2026-12-11T02:46:14.000Z"
+            },
+            {
+              "title": "현대건설, 잠실 장미아파트 재건축 수주 시동…5129가구 규모",
+              "source": "인더뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1IQW1aXzNJTHhoQ2dTU0lEUWFidjkzeGxIVVJsSURlTENwN0NWWmstWV9kZ2F5dFFqR25qMk5vd29VNnZVdFZTRnFLVmlBUkpGQXpXLXUtLTJnU2w3SGJXV0NySUU?oc=5",
+              "publishedAt": "2026-12-11T02:31:37.000Z"
+            },
+            {
+              "title": "현대건설, 5129가구 규모 잠실 장미아파트 재건축 수주 나선다",
+              "source": "비욘드포스트",
+              "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9TdWE4cEFKTS1xc0prbnV4WXlTT29iWXozMjF1WXc3Y2RrdnFpZGEtbjV5X2FraFBKVEE2VmY1OGZYa3Z5NHVHWEZfUVdZQVpLeVNPWjltNVFiUDVnbDQ0bGdpZHlJSTJHcEhYVmJTYTBSdGkyWlJucWw5RHM?oc=5",
+              "publishedAt": "2026-12-11T02:29:00.000Z"
+            },
+            {
+              "title": "현대건설, 잠실 장미아파트 재건축 수주전 시동",
+              "source": "넥스트데일리",
+              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9VTFdNbXIxUlBteFBfdEhVdTFMUTdrRzluT25EZ0stWElPYzV3NDhxMHZrcVNfTkFaaGxQOUtNbGI4eU9HVDhjenluU3BlVTBCVTZSalNEeGN6bVdKY1VQMjRJck5XSXZ6LWoyZTY0ZXJDOTDSAXNBVV95cUxPVUxXTW1yMVJQbXhQX3RIVXUxTFE3a0c5bk9uRGdLLVhJT2M1dzQ4cTB2a3FTX05BWmhsUDlLTWxiOHlPR1Q4Y3p5blNwZVUwQlU2UmpTRHhjem1XSmNVUDI0SXJOV0l2ei1qMmU2NGVyQzkw?oc=5",
+              "publishedAt": "2026-12-11T02:25:21.000Z"
+            },
+            {
+              "title": "“잠실 장미아파트 재건축 잡는다”…현대건설, 5129가구 수주전 출사표",
+              "source": "디지털데일리",
+              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE54UEFyUXoxODdqcm9OR3VHMFpkWFl0ZW5XT2dEYVdLdEFiYWNLMDJ4bUZBalhLQjJVWWpQc3ZOWEFFVjFhZ2gwOEpHYlB5RmczQlVUYU9id0tYM2kyVzBVUkd3Nko?oc=5",
+              "publishedAt": "2026-12-11T02:24:11.000Z"
+            },
+            {
+              "title": "현대건설, 잠실 장미아파트 재건축 수주전 출사표",
+              "source": "뉴스드림",
+              "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5CZGU1MDFnOUxhVVNLdmpXNnptOEdoNzUwN0dsZWNIbTFJd09JdUhCbkxSWUFYWHNRaWhJeGo3ekpETm41cm5yTEgzT0NrckZkN0VUc3p2Rmx1c0p4U25UeXhZTkhLREdyS2tJ0gFuQVVfeXFMTk9TLVJaUERFSUZ4VlVhR1Jtc18yVWg2OHV6TExsR2JibW1MdFd3OWVlcVFMbVY3UWRuWFpvNllUTVJ3RUl0WHFoR01GNko2U0JFdlNjNFhFQk1wU3phdjg4d3hwVGh0VXByakg0VlE?oc=5",
+              "publishedAt": "2026-12-11T02:14:43.000Z"
+            }
+          ]
+        },
+        {
+          "id": "seoul-realestate-2",
           "headline": "서울 아파트값 2주 연속 하락…낙폭 커져",
           "summary": "서울 아파트값이 2주 연속 내렸고 주간 하락폭은 0.05%로 커졌다. 송파(-0.58%)와 강남(-0.38%) 등 강남3구의 내림세가 두드러졌다.",
-          "sourceCount": 33,
-          "updatedAt": "2026-12-11T01:32:33.000Z",
-          "score": 329.3,
+          "sourceCount": 28,
+          "updatedAt": "2026-12-11T03:30:00.000Z",
+          "score": 277.2,
           "articles": [
+            {
+              "title": "서울 아파트값 0.05% 하락…분당·과천도 내림세 전환",
+              "source": "자본시장뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4za1d3a09Wd3Z5aFlFb0REMENBT2xIS3I3Y3pfY240ZXFuTndXaklsalpGc3VtZEd2c3JmVEtweGVzNi1QLVJBSU5mcWQ5djEtaVNCTXA5SzZBQk42X0NxYU5hR05NRlE?oc=5",
+              "publishedAt": "2026-12-11T03:30:00.000Z"
+            },
+            {
+              "title": "'최장 상승' 끝낸 서울 집값, 2주 연속 하락…강남·한강벨트 낙폭 확대",
+              "source": "머니투데이",
+              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAwM29PZ1VJNUlKNnJiYVY4NnloYlczZnBZb2xhMHlVX0l1d1pJM0pQMUthSkp4dUVmMVhTcFdHVVNTaHR3c0R2U0t5N0VEbjU3c2s3eDlGc1RFdlAxTU5HNDhTVGRFSS00WUHSAW9BVV95cUxNN3dIYkhLc2Jhb0dLV0hScjBHZjVNeWtjTHJIVWRPR1ZEc3NYaXJlZWpHcE9BaG9YRzNvYUtwaE5sWk81RmZoM0hfWHpVeTBVejNVQmRGR3M0RU5kRzd6alRxNHp0T2dVYlB6X3dCdm8?oc=5",
+              "publishedAt": "2026-12-11T03:12:05.000Z"
+            },
+            {
+              "title": "서울 아파트값 2주 연속 하락…분당·과천도 떨어져",
+              "source": "SBS Biz",
+              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ST2x4akVqYXljdjY1dUV4b1hqV1NIQ0ZwTTZra3U5LWlSN19QaGVSTmtULVl1M1Bsa0otTXRWRWtQRFY3Q1R0Nmx6TjlBLTJQS2JlMk1vckXSAVhBVV95cUxNUk9seGpFamF5Y3Y2NXVFeG9YaldTSENGcE02a2t1OS1pUjdfUGhlUk5rVC1ZdTNQbGtKLU10VkVrUERWN0NUdDZsek45QS0yUEtiZTJNb3JF?oc=5",
+              "publishedAt": "2026-12-11T02:12:00.000Z"
+            },
             {
               "title": "서울 아파트값 0.05%↓…낙폭 키우며 2주 연속 하락",
               "source": "SBS 뉴스",
-              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbFU2OEtnUEdmUjNtVHlZcmNvckphbi1vUlNmT0lmMWw2ZUlNMjBXdEhJWWF5akR2aGdBcWZ0QmZ5U2p1NXoteWNBQVlwd285QU15dko4S2hBd1Qwb1Z2RUdPMmJkM1RpU05MUHVrcFpUd2hZVTNERjBxbzFRT0pMekcySVhHamhoMXZxa3dHNNIBZkFVX3lxTFBHSDFxR3Y1bFIwUGY3YmdMdE9uNlpMQlkxeHpLU2lMenZXSkpFTDMtRUNoWUJ1NF8wb1BkWU13WE11ZV96Y1hfWTNUZkJQbWtoTm82d2JFclFvai1LYnJUMGE0R3Y4Zw?oc=5",
+              "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5admlySVZSOUY0X0gtWnpjZUJ5d2hVUWFLYjlVUTItbjdXd05pMzVZR1NUX3djMy04d2ROblAwTzZsNDFlOS1BZ3hSajJqZHVhbW50elB5STZFdXdoUFgtcXFZam5ocXJoMHZZ0gFmQVVfeXFMUEdIMXFHdjVsUjBQZjdiZ0x0T242WkxCWTF4ektTaUx6dldKSkVMMy1FQ2hZQnU0XzBvUGRZTXdYTXVlX3pjWF9ZM1RmQlBta2hObzZ3YkVyUW9qLUticlQwYTRHdjhn?oc=5",
               "publishedAt": "2026-12-11T01:32:33.000Z"
             },
             {
@@ -1517,16 +1767,10 @@ window.NEWS_DATA = {
               "publishedAt": "2026-12-11T00:46:05.000Z"
             },
             {
-              "title": "서울 아파트값 0.05% 하락…분당·과천도 내림세",
-              "source": "재경일보",
-              "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE05MUE3MlEwOUhoZmNiRHdWbFRLZ3lneVduZXhIUS03YVpNaTVMSDZkZTkzQ3ItOW9WTEZIWUFXWmd0TGpQQmdEWUVEdw?oc=5",
-              "publishedAt": "2026-12-10T15:57:00.000Z"
-            },
-            {
-              "title": "'최장 상승' 끝낸 서울 집값, 2주 연속 하락…강남·한강벨트 낙폭 확대",
-              "source": "머니투데이",
-              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAwM29PZ1VJNUlKNnJiYVY4NnloYlczZnBZb2xhMHlVX0l1d1pJM0pQMUthSkp4dUVmMVhTcFdHVVNTaHR3c0R2U0t5N0VEbjU3c2s3eDlGc1RFdlAxTU5HNDhTVGRFSS00WUHSAW9BVV95cUxNN3dIYkhLc2Jhb0dLV0hScjBHZjVNeWtjTHJIVWRPR1ZEc3NYaXJlZWpHcE9BaG9YRzNvYUtwaE5sWk81RmZoM0hfWHpVeTBVejNVQmRGR3M0RU5kRzd6alRxNHp0T2dVYlB6X3dCdm8?oc=5",
-              "publishedAt": "2026-12-10T15:32:01.000Z"
+              "title": "서울 아파트값 2주 연속 하락… 전셋값은 오름 폭 커져",
+              "source": "조선일보",
+              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSUthUWJtUFoxYi1ZNkxTSUtjR2pZUC10bGstYlNQejZWUkpaaVdkYUR4dFg2TUMzeVF2cllqR05oaG52RHBjcHRlNjYxSnFhTF9ENXRGVFc4MWR2dHVEUzdJVGVBTmFlWDdianVnZzFhSDIxeTZnMmtxbHFockkyUVhtTDFCOVVM?oc=5",
+              "publishedAt": "2026-12-10T15:31:00.000Z"
             },
             {
               "title": "서울 아파트값 2주 연속 하락…분당·과천도 0.02% 내렸다",
@@ -1551,12 +1795,6 @@ window.NEWS_DATA = {
               "source": "신아일보",
               "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB2WW11bTlFTFBKQmJWanoyNW9EeUVlN096YTkwbFVlNTlyNTlBZGx3RzdzZTJkb21XcnZBY3ZkTV9KOUREWWdXb2FTTzE5TE1LNUxmRVlCM1pVRFlIc1BYWS1xUVd4M3VsRXBTbTh5TVA?oc=5",
               "publishedAt": "2026-12-10T07:46:26.000Z"
-            },
-            {
-              "title": "서울 아파트값 2주째 하락…낙폭 0.05%로 확대",
-              "source": "파이낸스투데이",
-              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9CYXB6M1hLb2hSNWFESlB2a1N6bnhFaXhaeENCR2d1MUtKdFJYckNNdnN0MWNqemsxT2U1dG1WZ0o3bWJYM0p1SVFBYzRraFpxOFZLQ3pTVXl5VTUwZWhPc2pQYWp6ZWM?oc=5",
-              "publishedAt": "2026-12-10T07:17:42.000Z"
             },
             {
               "title": "서울 아파트값 2주 연속 하락…강남3구 하락세 뚜렷",
@@ -1595,22 +1833,10 @@ window.NEWS_DATA = {
               "publishedAt": "2026-12-10T05:57:36.000Z"
             },
             {
-              "title": "서울 아파트값 2주 연속 하락…전셋값 상승폭은 확대",
-              "source": "시선뉴스",
-              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0wMkxuT3JRRkFwTGd0TG9JSFBPbElzNWRuSl9CZGJhay1fRnJDUjhvRnJETU1DeDZMVWJVeFktd0JVUERWYTBtZ1lacGU0VmR0ZjNmbFhkRUJiVVMyX2N0QmNJTmN0TWhXbTF0bmhn0gFyQVVfeXFMTS01MmV3eFhITkNObW1Zdy1fY3NvMWtyYVhjV19zWmNnaHVMT014clA4MWJzYkRxZnZTTFJYYWdnUFo0Z3RqTDdySEFRTGJOdHJEUlItaHliWDlpb3BVby1SamxFbTFWN3NkLWMxeDhjMUVn?oc=5",
-              "publishedAt": "2026-12-10T05:53:20.000Z"
-            },
-            {
               "title": "서울 아파트값 2주째 하락세...외곽 주춤도 뚜렷",
               "source": "YTN",
               "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5tZlMtQTRfTmRFMmlzM2FNLWpiNnAzTjcxVXdaV0dnUEJScEY1Z0RwMWVzemxQcm0taXJ3MHlqdE0xSVdWVU5SdVB1aF9kVHh2MDVUY29lV2Z5X0tmVUE?oc=5",
               "publishedAt": "2026-12-10T05:30:00.000Z"
-            },
-            {
-              "title": "서울 아파트값 2주 연속 하락…강남3구 이어 한강벨트·외곽도 상승세 둔화",
-              "source": "핀포인트뉴스",
-              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA1V1JyRXJhSVBMbkQxazFkOS1YZ0g5ZFJJcXZOSWl1d0xTYVVDc2tyOVA1MjhhTGVnQ2NuTXY2NDFucW5keU5DNl80V093Rk9JNUdHbzM3V3Vlai1QdVVhR0ZFNGJISEhDSkNidHYtZjRvbTjSAXdBVV95cUxQdXpYR0Z3eUU4SWRxYU8tZW1janNBNXI0NFR3d1dJWHJsVFJDUzZpRnRsQmM1NTVoSjdaNFNIVlBCTjdQc202a2NhYnBNdGpnU0wtdkloZ2d4V1llWkxPOWNXdUQ2aU9KT0lEUDhnU0JjZHd2Sm5FWQ?oc=5",
-              "publishedAt": "2026-12-10T05:28:19.000Z"
             },
             {
               "title": "서울 아파트값 2주 연속 하락…과천-분당도 내림세 전환",
@@ -1631,22 +1857,10 @@ window.NEWS_DATA = {
               "publishedAt": "2026-12-10T05:13:28.000Z"
             },
             {
-              "title": "서울 아파트값 2주 연속 하락...낙폭 커지고 외곽·경기 오름세도 꺾여",
-              "source": "조선일보",
-              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQW1zM0FKVTY4Sk5UTEVENXYtd0ZaLXllcGdjRVBObTJ2MFByVDQydXduWXJKM1RvT0U5ZnVHMmJiaVJJNmpqZHdOdk0tWGZLRGFSZ204TVJua0htREV4bzdpZjdVMWhwYWVYT0RkMXlMWWJXTkxpdDRRYllVZW8xQUc3ZC1jbENU?oc=5",
-              "publishedAt": "2026-12-10T05:07:42.000Z"
-            },
-            {
               "title": "2주 연속 하락한 서울 아파트값…강북 상승 폭 둔화",
               "source": "연합인포맥스",
               "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBEZ0cwMXYtUUpWTGVOY1poZ2swOW5DZDZ1Q0hHU001SzM5QlBtWm41NEFkSnhianpxSXR0WmJ5MHF5ODNrVEFFbVA1WFJVYnFXdnBadHlvRkNodThQckRsQXpaVHgzQ01OaHZXYUFMRVY1YlBZ?oc=5",
               "publishedAt": "2026-12-10T05:05:27.000Z"
-            },
-            {
-              "title": "서울 아파트값 2주 연속 하락, 낙폭 5배로… 분당·과천도 떨어져",
-              "source": "Chosunbiz",
-              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNjFEalRiQzRqNU9HVG1lZTR4ZUZCdXVPZDZjUEgxbjJtLUtwXzJXVWxPdjB6czNzZFdnU0t3Um1TMFFFQXpyb0UzOTdiMk1zMk1OSFNpVENXTnhjdFlZS0lFcThBZERsN0UzTTV0OE9HbjJjM09BSlkwVmxYUW8tOU9LZmhUVkdDMWpUNkctb1BPZl9YMl9IS9IBrAFBVV95cUxQMlNmSmRZUk40SXlEVGgxcUJGQ3RmOGhCNk1faWp4ZURxUWVLVWRyN3k3Z2Z5V1hWT3c0MFdXTnZUUTJsMWZIbHVObk50ZWFtUFdvYndEUC1RbGxJLVNuc1RDUmYxZUxsZnJlcDFWbmhXRmlwa0d3d2JCS0E4T05sZlVTY2VqQ1d3TEdYdXk0QjFvdy1XOXNpLU9TeGhVZEpKTmdRQlJ6ZTNaU0hZ?oc=5",
-              "publishedAt": "2026-12-10T05:02:38.000Z"
             },
             {
               "title": "서울 아파트 매매가격 0.05%↓…낙폭 키우며 2주째 하락",
@@ -1679,12 +1893,6 @@ window.NEWS_DATA = {
               "publishedAt": "2026-12-10T05:00:00.000Z"
             },
             {
-              "title": "과천·분당마저 꺾였다…서울 아파트값 2주 연속 하락 [부동산360]",
-              "source": "헤럴드경제",
-              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBlV1JHdWROM3RuNlUtdUVKU0NjNUdqY05QbGhPbnlORkFjWDl3TGQtRFFUMDQ5WHlNZTNtWGFCcXJEYVFkYklCcXRjWWRNd0gybEZlYURB?oc=5",
-              "publishedAt": "2026-12-10T05:00:00.000Z"
-            },
-            {
               "title": "서울 아파트값 2주 연속 하락…강남 3구 낙폭 확대",
               "source": "BBS",
               "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE95V2UxczJvWUVqckFOSWl3OHh3Z1hLamhWb2N4eTNwaHVlY3lQaGh2R21jUGJtV0VZUE8wT3V2RDF5ZnNwVGFQWUY4b2g5TC1yeF9XVm1vdy1Hd1dfLWxkZXVhTXNiVnZVS3U4?oc=5",
@@ -1695,27 +1903,27 @@ window.NEWS_DATA = {
               "source": "아시아경제",
               "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5iODBNY1BuZnExczVNZG82cW83WG0xc05ISkc5R2tkZHBBakpxc2ViYlA5VGRIZ2l3ZVBhZnVwLVVJR2J0aEJCbE1zdGE5VlU4ZjRqWVpra0VUUnZ4OUFEQg?oc=5",
               "publishedAt": "2026-12-10T05:00:00.000Z"
-            },
-            {
-              "title": "서울 아파트값 2주 연속 하락…송파구 0.58% 떨어져 낙폭 확대",
-              "source": "아주경제",
-              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xOHFwUGVhTGVFRUVNRHJCazFESXZKWTNkM0h5NWFET01jcUtuUnZuekpBNGVOZ0NnY2dFY282clVuTjVvTGY2REhUWFB5cU5DQnRfbm1XNnlwUdIBWEFVX3lxTE5GZTVLb2Jid05YWUtBSVQ1eVdfSU4yQ1MtWEMtZEJPSVpPTnRrcEFkWkZpQ2pvY2RQMzAyc0d2QnJsOW83aW5BeXQ3SDBFc1M1dXNid3paRnk?oc=5",
-              "publishedAt": "2026-12-10T05:00:00.000Z"
             }
           ]
         },
         {
-          "id": "seoul-realestate-2",
+          "id": "seoul-realestate-3",
           "headline": "서울 아파트값 2주째 하락… 강남발 약세 한강벨트로 확산",
-          "summary": "강남3구에서 시작된 서울 아파트값 약세가 마포·성동 등 한강 주변 지역으로 번지고 있으며, 외곽 지역도 오름세가 둔해졌다.",
-          "sourceCount": 12,
-          "updatedAt": "2026-12-11T01:33:43.000Z",
-          "score": 119.3,
+          "summary": "서울 아파트값이 2주 연속 내려 변동률이 약 0.05% 하락으로 집계됐다. 강남3구에서 시작된 약세가 한강벨트와 경기 분당·과천으로 번지는 모습이다.",
+          "sourceCount": 10,
+          "updatedAt": "2026-12-11T04:17:44.000Z",
+          "score": 97.6,
           "articles": [
+            {
+              "title": "서울 아파트값 2주째 하락…강남·한강벨트 약세에 경기 분당·과천도 내림세",
+              "source": "센머니",
+              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4xajlhcXpYbnNueDJ4V3FUUkZ3YVZoZWIzV1NtengxSEhhS0hFV041Tm9SeXlZeGRZTVdzYnhxelZkcDVPTF9lWDZCcWcyamZMMmgtNXBSUS0zZW1NcUdvOUhCQ185NDhuLWtfXw?oc=5",
+              "publishedAt": "2026-12-11T04:17:44.000Z"
+            },
             {
               "title": "서울 아파트값 2주째 하락…강남발 약세 한강벨트로",
               "source": "중소기업신문",
-              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBINDlIaFp1OUMtT083cHAyRHZTOUtUaHY2R1k2RHphV3lIc2ZrZDFQWWw1dnZVbHdqWG9XSVZFbWw4N0U1ZkZHUFBnSXA5RXIyRkJTeU5uSHY1cEhDTUo1RjN5Q1FqV3B4ODhZaQ?oc=5",
+              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE84LVljTzluSEg2Skp3X056amxoSFE0N25NeXFvUktVMGdPSnlvZmJTdmpoZVdmYTB2MDZsaUw4c0lUNVFUc2FZSkdWTno4WlRvZF9nVS1pcExIcUxpeFdFTXRvR29GbS1sZjZ4NGpR?oc=5",
               "publishedAt": "2026-12-11T01:33:43.000Z"
             },
             {
@@ -1729,12 +1937,6 @@ window.NEWS_DATA = {
               "source": "서울파이낸스",
               "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFS3ByV0xkeDlYMEI4QXloOXNMU2MxT0hRN3BxY2t4VkNqbzliZXQ5OXNjSTlnaTFuTDRzVHU1aHdvYUJBbXdIYXJGVXhJUDhHeGpnRHVKUjJmZVV0UEFPUk1aeld1bUNaSVE?oc=5",
               "publishedAt": "2026-12-10T23:56:24.000Z"
-            },
-            {
-              "title": "서울 아파트값 2주째 하락…′강남·한강벨트′ 약세에 경기 인기지역도 하락 전환",
-              "source": "데일리매거진",
-              "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1BM3RsejBuNTB0S0FPamtEemZRMnBUYW1rWlJIdm1kNEJsQ1Q4cGVncFV1eHB6YmhjQnd2WUkzaHlvcE5VanlVS1hLdm9pMEdjRWdvYk84M1pqM2c4UW92RmhBVWZzNGI0MFBseWg5Q2pWVllJRWlIMkhNdw?oc=5",
-              "publishedAt": "2026-12-10T23:17:41.000Z"
             },
             {
               "title": "서울 아파트값 2주째 하락… 강남발 약세 한강벨트로 확산",
@@ -1755,12 +1957,6 @@ window.NEWS_DATA = {
               "publishedAt": "2026-12-10T06:47:40.000Z"
             },
             {
-              "title": "[이재명과 부동산] 이형일 부총리 \"강남 아파트값 하락세 한강벨트로 확산\"[전문]",
-              "source": "데일리브리프",
-              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1tV0NZZC1KTDhxZy1IYmtJR1FvbXZNcVlYMXRWc0wyZmxMbjFxSk9sNjh0RmZaSUNBd1didXhwaEZGQ0NpSFF2UjBLc2RTUFJkdHNid05tRjVhblIzUTF2SEtjN3dPZmdUSHQxb2lB?oc=5",
-              "publishedAt": "2026-12-10T06:06:25.000Z"
-            },
-            {
               "title": "서울 아파트값 2주째 하락…한강벨트도 약세",
               "source": "한스경제",
               "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1UNVdyVExWRVdUdVlCT3JIOHRuRzczbTBVVjc3b25ZXzFuQ0RaWUdGWDJWbG1DZkFFRDUteVdPWE45Wm1idWl5OE15RFVLcFhlOTZjbFlpcW0ta2Rab25vQjh0di1DUElsR3pN0gFvQVVfeXFMUFZmQnp6UHNsOUVZeV9wcGUzaDNiRU1rcUpmVnNHakxKa0tCZFdGd0txcHlDeUxUZ3pNTGFvSERmbnhOREd6NVBDNHFSZUVRYVdHNkJBZVo5Um1WN3VWRG5lVGJjZm5UTldJd3BNaTkw?oc=5",
@@ -1777,22 +1973,16 @@ window.NEWS_DATA = {
               "source": "ppss.kr",
               "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1mdmlWYjNhZ2ZZY3VwUmNORU14eVZCNUthN2lTOVdIZVlYY05ZQzZsWTRnYk90a3I3QjNOcHpvcDlYLXFfTzNOcjR4ZG1LYWppM3czbDF5Sm43RmRzdzNFbko5dHU?oc=5",
               "publishedAt": "2026-12-10T05:20:00.000Z"
-            },
-            {
-              "title": "서울 아파트값 2주 연속 하락…강남3구 이어 한강벨트·경기 인기 지역도 약세",
-              "source": "세계비즈",
-              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wbUJQX1UtS1Z4Z2pfMU1rc2JvZm5BWjJ4S2czYmZ3SGxEOFFCM3ZxbmhSczhuaUtRV1pfX3RXbWplUGNMUFJSZzl1d1p3NHpNNGl2X3Jzamhndw?oc=5",
-              "publishedAt": "2026-12-10T05:10:07.000Z"
             }
           ]
         },
         {
-          "id": "seoul-realestate-3",
+          "id": "seoul-realestate-4",
           "headline": "고가주택·고액 주담대 문턱 높인다…위험가중치 최대 4배",
           "summary": "내년부터 25억원 넘는 집이나 LTV 40% 초과 주택담보대출에 은행이 쌓아야 할 자본 기준이 최대 네 배로 높아져, 고가주택 대출이 더 어려워진다.",
           "sourceCount": 10,
           "updatedAt": "2026-12-10T09:57:10.000Z",
-          "score": 91.5,
+          "score": 88.5,
           "articles": [
             {
               "title": "[심층분석] 고가주택, 고액대출, 다주택자…내년 주담대 더 까다로워진다",
@@ -1813,16 +2003,16 @@ window.NEWS_DATA = {
               "publishedAt": "2026-12-10T06:31:00.000Z"
             },
             {
+              "title": "내년부터 고위험 주담대 규제 강화…고가주택 대출 위험가중치 최대 4배",
+              "source": "직썰",
+              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBNU3pXS3Rud0JTRlFtU2tmZHJ1bEZac3ljZ0VpeUVQZk5uNXJUcWNzQUlLUW5BTFNwUGxlSE5YUlBaaTVyU000djlFMzF1S3laNXEzUXJGU2ZOckRUMWd6cVlfZjR3R19h0gFsQVVfeXFMTkxEdmk0Ykd0aUVIVVhqUER3b3NSVUpQNlJ2Tm02WFVxclVoaE1zYzJMZkJXV2V2bmlDWU12SHZpT3FNZ0NqdkpYalZpUUNCLUVYeGJpZzlzNmVBSnlmTFpjX0w3VzBZQW0zZlpT?oc=5",
+              "publishedAt": "2026-12-10T06:23:02.000Z"
+            },
+            {
               "title": "25억 초과 주택·LTV 40% 넘으면 주담대 위험가중치 4배",
               "source": "부산파이낸셜뉴스",
               "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LUllFUDZOMExqbmRFNGM5bkdRVl9WYlYtcXB2TjZKa0xpOElMa3dtZkxJWnp5bWdLVFZpaEJNYnZGQjNJemo2MUc3aHRHTWd5Szh4QndkQmFOME9r?oc=5",
               "publishedAt": "2026-12-10T05:53:00.000Z"
-            },
-            {
-              "title": "내년부터 고가주택·고액 주담대 받기 더 어려워진다...은행 위험가중치 최대 4배↑",
-              "source": "생생비즈플러스",
-              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBwVmtESS1ablpDTmtLUVFmd3Z3NXdRc0ViY1BraGZzUWZPYzV0UTMyYjc4cGl0aWxOdVZvUndZUUg3VVdsak1kS0pFdHZXUkRobTVLclNZbVVpM1dyX2hhWVVUYkM1cnJEMlluOQ?oc=5",
-              "publishedAt": "2026-12-10T05:31:31.000Z"
             },
             {
               "title": "고가주택·고액 주담대 더 깐깐해진다…위험가중치 최대 4배",
@@ -1857,12 +2047,12 @@ window.NEWS_DATA = {
           ]
         },
         {
-          "id": "seoul-realestate-4",
+          "id": "seoul-realestate-5",
           "headline": "[메트로 PM뉴스] 서울 아파트값 2주째 하락…전셋값은 96주 연속 상승 외",
           "summary": "서울 아파트 매매가격은 2주 연속 하락했지만 전셋값은 96주 연속 올랐다. 민간 통계에서는 서울 아파트값도 96주째 상승으로 집계됐다.",
-          "sourceCount": 8,
+          "sourceCount": 7,
           "updatedAt": "2026-12-11T01:19:53.000Z",
-          "score": 79.2,
+          "score": 66.2,
           "articles": [
             {
               "title": "서울 아파트값 2주째 내렸는데...전셋값은 96주째 올라",
@@ -1889,12 +2079,6 @@ window.NEWS_DATA = {
               "publishedAt": "2026-12-10T21:49:35.000Z"
             },
             {
-              "title": "서울 아파트값, 민간 통계에선 96주 연속 상승",
-              "source": "뉴시스",
-              "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5BbWpub1lIRzhZMHpyVEt0MHE1R1VRRDRXaGd6UTBNbVhSV3dTc0t5RXRqd3A4eWFveUJTT2d4Z3JWMnZnR2tRSzlSOC1xT3RRT3NpMmtiUHJUUWpudEVFYUtlOHJKSHR4ZDFOd0hVcUMzMXMxUmJOMdIBeEFVX3lxTE5BbWpub1lIRzhZMHpyVEt0MHE1R1VRRDRXaGd6UTBNbVhSV3dTc0t5RXRqd3A4eWFveUJTT2d4Z3JWMnZnR2tRSzlSOC1xT3RRT3NpMmtiUHJUUWpudEVFYUtlOHJKSHR4ZDFOd0hVcUMzMXMxUmJOMQ?oc=5",
-              "publishedAt": "2026-12-10T21:18:24.000Z"
-            },
-            {
               "title": "\"내년이 더 걱정\"…서울 전셋값 96주 연속 상승",
               "source": "MTN 머니투데이방송",
               "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4ydnF0YmVCeUZPRE5NLUJCZFVCcVNqdl94RlREYUNfeFdJNzNKbEkyWTFoSUZSTFF5RWhDTmpQTGR3VDhlaVRfVUg5SU4yU0JNVjFBVXZsb1ZzNGQ2Wmdj?oc=5",
@@ -1915,110 +2099,36 @@ window.NEWS_DATA = {
           ]
         },
         {
-          "id": "seoul-realestate-5",
-          "headline": "현대건설, 5129가구 규모 잠실 장미아파트 재건축 수주 나서",
-          "summary": "현대건설이 5129가구 규모의 서울 잠실 장미아파트 재건축 사업 수주에 나선다. 내년 도시정비사업 가운데 가장 큰 사업으로 꼽힌다.",
-          "sourceCount": 6,
-          "updatedAt": "2026-12-11T02:55:48.000Z",
-          "score": 59.9,
-          "articles": [
-            {
-              "title": "현대건설, 잠실 장미 재건축 ‘정조준’…5000가구 수주전 시동",
-              "source": "조세금융신문",
-              "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1oUzRYcHZ0R0prNW1paU1xZGRMa21OUjBveHEtZ2tla0VKMWRXQmotR0d2dTY4WGRMcHJRMnpZY0QzM290UzBhNnFuaG1sNFkxcFNrSkUyRk9KUzAwbTktanhKMA?oc=5",
-              "publishedAt": "2026-12-11T02:55:48.000Z"
-            },
-            {
-              "title": "현대건설, 내년 도시정비 최대어 잠실 장미아파트 재건축 참여",
-              "source": "연합뉴스",
-              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DWlkxREY3dFVCWnVlanJHN1E2bkcwX1l3MVlvMk16NTVUSVZEUGVFYmhFWHQ4VG9zb21uWjk0TlBiUFFGRVVTWmY0VWZxbndKdUk4NHdrSDRfMXfSAWBBVV95cUxNWW5hYjdKQ3I3UHVBTHAxZWhwdnJBc19LMUNGdFFjQmtBc255MXU0THlvOHE1NDFGQm5oTXVjbzBBTmFIZnRNV0VfNW1OdkhpdlJCUm9TaU5LaDJsbEpiYW0?oc=5",
-              "publishedAt": "2026-12-11T02:46:14.000Z"
-            },
-            {
-              "title": "현대건설, 잠실 장미아파트 재건축 수주 시동…5129가구 규모",
-              "source": "인더뉴스",
-              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1IQW1aXzNJTHhoQ2dTU0lEUWFidjkzeGxIVVJsSURlTENwN0NWWmstWV9kZ2F5dFFqR25qMk5vd29VNnZVdFZTRnFLVmlBUkpGQXpXLXUtLTJnU2w3SGJXV0NySUU?oc=5",
-              "publishedAt": "2026-12-11T02:31:37.000Z"
-            },
-            {
-              "title": "현대건설, 5129가구 규모 잠실 장미아파트 재건축 수주 나선다",
-              "source": "비욘드포스트",
-              "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9TdWE4cEFKTS1xc0prbnV4WXlTT29iWXozMjF1WXc3Y2RrdnFpZGEtbjV5X2FraFBKVEE2VmY1OGZYa3Z5NHVHWEZfUVdZQVpLeVNPWjltNVFiUDVnbDQ0bGdpZHlJSTJHcEhYVmJTYTBSdGkyWlJucWw5RHM?oc=5",
-              "publishedAt": "2026-12-11T02:29:00.000Z"
-            },
-            {
-              "title": "“잠실 장미아파트 재건축 잡는다”…현대건설, 5129가구 수주전 출사표",
-              "source": "디지털데일리",
-              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE54UEFyUXoxODdqcm9OR3VHMFpkWFl0ZW5XT2dEYVdLdEFiYWNLMDJ4bUZBalhLQjJVWWpQc3ZOWEFFVjFhZ2gwOEpHYlB5RmczQlVUYU9id0tYM2kyVzBVUkd3Nko?oc=5",
-              "publishedAt": "2026-12-11T02:24:11.000Z"
-            },
-            {
-              "title": "현대건설, 5129가구 규모 잠실 장미아파트 재건축 수주 나서",
-              "source": "Chosunbiz",
-              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNb2xNbVpKQ3ZtSkkwajZlWXZmLTJKOW5SNWJVbFhxX3J1NWp1UGpweUJZX2hXN3BRUUJGQTZ0NE5lOXR5SVdzZVJ1S3YwQy1sLUNjQVJyWElMUDJmTlBucmk4eXZra0h0STRTTnFrd0VyVlRfZllQbm5kejlLNlBUUUNIaG94LTQ4eDM1WFV4QWt3NkN2cHZTd9IBrAFBVV95cUxPVDBfazdPRmxZUVNYdU9lb1ZWck1KSEpsVmpwVEtxVVR1bFNfQnRDSXMxRGpfNEFNQjBIRVh1T1ZGa3V5Z1dCVXRfQ1hBd29XdmpvRUV1NnhOcFdVRnhQUDVraUJ5SEFzZHVKS2ZJY2lyTzlHYXpLd3J1MEp5cEpvOVhFWEdoOUlHUGpBSHQtcXY1OU9xYVhfcmN4dDltRzVlVXEyWVhDTHB6b0pS?oc=5",
-              "publishedAt": "2026-12-11T02:17:00.000Z"
-            }
-          ]
-        },
-        {
           "id": "seoul-realestate-6",
-          "headline": "李대통령 \"정비사업 몰리면 전월세 불안...재건축·재개발 시기 조정 필요\"",
-          "summary": "대통령이 재건축·재개발이 한꺼번에 진행되면 전월세 불안이 커진다며 시기를 나눠 추진하라고 주문했다. 국토교통부는 서울시 등과 협의해 이주 수요를 조정하겠다고 밝혔다.",
-          "sourceCount": 5,
-          "updatedAt": "2026-12-10T06:48:40.000Z",
-          "score": 39.9,
+          "headline": "서울 아파트 낙폭 5배 확대…분당·과천도 하락 전환",
+          "summary": "서울 아파트값 하락폭이 직전보다 5배 정도로 커졌고, 분당과 과천도 하락으로 돌아섰다. 정부는 하향 안정 지표가 강화되고 있다는 입장을 밝혔다.",
+          "sourceCount": 6,
+          "updatedAt": "2026-12-10T19:30:00.000Z",
+          "score": 53.2,
           "articles": [
             {
-              "title": "李 “정비사업 몰리면 전월세난 심화” 지적에 국토부 “서울시와 협의해 이주 수요 조정할 것” [부동산360]",
-              "source": "헤럴드경제",
-              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5HZzV3V1M3RkJNdjF3dnJOakZpbEEtRmlNUnE2dFhvNFVCOWRTNW1rMnM1bnFQZGpwMk9hMktvc3BiUWFURE9vZmhMYkJuZGtSZUdCY2Rn?oc=5",
-              "publishedAt": "2026-12-10T06:48:40.000Z"
-            },
-            {
-              "title": "국토부 \"재건축·재개발 이주 시기 몰리면 지자체와 협의해 조정\"",
-              "source": "뉴시스",
-              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1WZTFaZ21VZjRjamNidlVwMGg0UFJQQUdTcGZlTFJ3VURrclg3LUM1SlNLcG9SV3lGbVVKc1RwQmhXMUxjdndXemhVSWZTWGZsVElfbG1KOTJ3dkZtN3d2ZtIBeEFVX3lxTFBoaHRBUURfR2tDY2pyTFExYU5sRU1mYXd4eEdlcjFwblRQYUpsd2FEckJPVjc3OHdZcG1GcmFPdFBrX2VIbnA0SUxmd282LW54TlJ0aXA4WHFDLVZEWXNya2VzdGM1aWJ6QndzdjkyMTItVjlnd0ZxYg?oc=5",
-              "publishedAt": "2026-12-10T06:20:31.000Z"
-            },
-            {
-              "title": "李 대통령 “재개발·재건축 몰리면 집값 불안”…시기 조정 주문",
-              "source": "애드뉴스인천",
-              "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5QSmgyQU52WW93WFA3ZnozZ2VkOGFxV0NQcG5uOXAtZHVnNllEaV9sUXREUzU3dHRsME1XTndKakZEalZjNnRiU2Uzam9qYnVCUXZGRkdSem1ZLThhMnQ4bUM4eG83a205UnRN?oc=5",
-              "publishedAt": "2026-12-10T00:25:00.000Z"
-            },
-            {
-              "title": "李대통령 \"정비사업 몰리면 전월세 불안...재건축·재개발 시기 조정 필요\"",
-              "source": "중앙이코노미뉴스",
-              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5samxSRWJWazNKaTNaQWM2bExNZnN1dnVINUZid1RLb0RMNmg3Z0VZM0NsZll5dURyQXpKOE9wLXdKTlhSNlZKZzZfQ0hfeGl5LTVTUURJZ3BjOW9rdmUwRTRJNnUyWDJibzBVZkNsN2tYQQ?oc=5",
-              "publishedAt": "2026-12-09T14:13:22.000Z"
-            },
-            {
-              "title": "李 “재건축-재개발 몰리면 전월세 문제 생겨… 순차 정비를”",
+              "title": "李 “강남 등 집값 하락세 확산”… 분당-과천도 꺾여",
               "source": "동아일보",
-              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE41Vi1lMHIxd2I3UC1PMkVVaVFsU041S3JPTEZHNUJjOTRhWkpNSExYdnM1eFhOZHc1bm5JbUx6eFIzSzZ3WDczZ0RnNEplQ05uRlR5Y1huQldpdGx2WDFOZlJlbzdJbWJ6bHd6bm1kZXNhS2ZaZTRF0gFmQVVfeXFMTm4yalFscDVlLXJUQS1Sc05wbWVSRmlfREJtNmZIVFV1bWZ3QUdZTzdJbGFoWFk1LXhvcjJDLVVsSHhKQk1laHZzYXdWRXoyWjBMd09FQ1VGb3VxZUtnWlpPS0x5dHNB?oc=5",
-              "publishedAt": "2026-12-09T11:00:00.000Z"
-            }
-          ]
-        },
-        {
-          "id": "seoul-realestate-7",
-          "headline": "서울 집값 낙폭 확대 과천·분당도 꺾였다",
-          "summary": "서울 아파트값 하락폭이 커졌고, 분당과 과천도 하락세로 돌아섰다.",
-          "sourceCount": 4,
-          "updatedAt": "2026-12-11T02:15:51.000Z",
-          "score": 39.6,
-          "articles": [
-            {
-              "title": "\"강남3구 이어 과천·분당도 꺾였다\" 수도권 집값 조정 확산",
-              "source": "프라임경제",
-              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE15Z2NPZW1YUU5oSjZQTW1KYlBGWjRMMElqeU1QcWg5TWVZVFFxNGxsX25ET0s4aGhjeTFSbFZMNFR1UXA3Zkp5VDkxUklHekM5U1dkR3pTQnVkXzdOZy1yNjdBak1pUQ?oc=5",
-              "publishedAt": "2026-12-11T02:15:51.000Z"
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9HbUVaLUZVUENfMHdnaVRqUTBJT0lYNlc1SlVFSU9PaTBtUUJjOTZGbTA1azhwdTh5WTVudkhSaWVGVEdORmFNUVh6RWZBMHBjUkFnRFN4cVN0azRLRmRHeElSRElHcGMxd2JaQzFBS1lMTUNNekHSAWZBVV95cUxOVGd5NFJib3hjRTJTLUc3bXBtZ2ZIS1ktWDEtRkFWOU5oN1gyTFJyc3d3dDc5c01IbzBkcXgwcUNORDJJVXU3QVlTNnRBekx1VmVZN2htN0xBbTYyRlF0cm1YbnhzUVE?oc=5",
+              "publishedAt": "2026-12-10T19:30:00.000Z"
             },
             {
-              "title": "서울 집값 낙폭 확대 과천·분당도 꺾였다",
-              "source": "세계일보",
-              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBZV1prZUU3b3NySEg1Q1lNT0NrODB6NTAyRXozeTlUdzdscWJGMW4yVFI0eG53elltUFo5WUFpZlBTbFBEaU5RamtJQ1NmMDdiMXlxUjNKOGrSAVRBVV95cUxNajFLaEJLQ3JiOG5aelh2MndkdTRDSk9NdFVOUUc0dlBlelh3TUVCSnBUdGdWaXBVMk84bzZaVG9EZDNSWGdZQVhweGdXWnB2enVMMmg?oc=5",
-              "publishedAt": "2026-12-10T08:51:00.000Z"
+              "title": "서울 아파트 낙폭 5배 확대…분당·과천도 하락 전환",
+              "source": "Dosya Haber",
+              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5WRzJfeTZ5LVRMTXJZT2YxMklEaFd1OTd3Y21rWmJPYzhlNkVQUHRGSHE4eTJSbW5zVWNQWjljRFVVYlBpT2ZGTmhRLXZQRndoN19XUVpIbFFKdDIwNjFYU3ZXVWE?oc=5",
+              "publishedAt": "2026-12-10T13:18:02.000Z"
+            },
+            {
+              "title": "서울 집값 낙폭 더 커지고…‘준강남’ 분당·과천도 하락 전환",
+              "source": "서울경제",
+              "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE82ZnJqeXdxMldhcE9SckhuXzg3ZTltRnZGNWVxS09mODJOSTJ0NFYyWVdkYUJXQzh5UHRJTDlfY1NJOFZIVnVXT05GVTkzb29TcEHSAVNBVV95cUxONzRUVm55Rktvb0ZyY0NEenZxVWtER3J4azVVRDFQNVNxSFhxQ3oyZXNXWGRQZEx1QjZIR0lERE5wLTlnbGlCaTd5ekNycmlaQkk4Zw?oc=5",
+              "publishedAt": "2026-12-10T09:00:49.000Z"
+            },
+            {
+              "title": "서울 아파트값 낙폭 확대, 분당·과천도 하락⋯정부 “하향 안정 지표 강화”",
+              "source": "국민일보",
+              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5wd0VESHBBYTEwVG5hM1d3NkNMZmVITjQtMFgyS1VicURZMllUQWQ5YkpxMDNKcFctdmtoLUdrRFB0aDZxdFhvUkZuajA0WnNtNWRMcEJTang?oc=5",
+              "publishedAt": "2026-12-10T08:26:44.000Z"
             },
             {
               "title": "서울 집값 하락폭 5배…분당·과천도 꺾였다",
@@ -2027,94 +2137,134 @@ window.NEWS_DATA = {
               "publishedAt": "2026-12-10T08:07:58.000Z"
             },
             {
-              "title": "서울 이어 분당 아파트도 꺾였다‥서울 외곽 상승세도 '뚝'",
-              "source": "MBC 뉴스",
-              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0tenhfcEtQWXJGQ2NyZkFRWTFJbjFhNG1XbHlEUTRUWExFYXBVSUV1UWZ1RU50OUtRU3NBR2pvaUg2TnlTeFdFVl8xNnA0NTNLSUVpcTlHcEd2bWFGdGhkQjZXWHRqY0NTVzZZQ3F1ZjU0amZ30gF0QVVfeXFMTVk0ZmRsbVZQaThFX29TWmgwdjJldFkySXA2b0VFQ24yNFVraDEzUHJzb2JUYUtpNXdjSFBTQmNtQ2lXc0pYY3ZqYkpUVEE5TkhhZTQ5bmJIMUtWRUxMSGo2Z0kxZXZURWpBdkNUNVFFNnNoU2Q?oc=5",
-              "publishedAt": "2026-12-10T05:00:03.000Z"
+              "title": "서울 아파트값 낙폭 5배로 커졌다…버티던 분당·과천마저 하락",
+              "source": "주간조선",
+              "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5UWWdvWUl6N2drcjFCeGNLc3EyTE5VUWlCVGxhRmRtS29YSV9PRm0xaWk4aURvZkRzMTIyQmg2NTJrSmxqV2NxS2FfdlB3MEpQUlhzaVlyLXVrOXZGNEVzUGNzMjQyYlRjUnlV?oc=5",
+              "publishedAt": "2026-12-10T07:53:06.000Z"
+            }
+          ]
+        },
+        {
+          "id": "seoul-realestate-7",
+          "headline": "서울 아파트값, 민간 통계에선 96주 연속 상승",
+          "summary": "민간 통계에서는 서울 아파트값이 96주 연속 올랐지만 오름폭은 다소 줄었다. 강남구 매매값은 약 3년 10개월 사이 가장 큰 하락폭을 보였고, 전세는 96주째 상승했다.",
+          "sourceCount": 4,
+          "updatedAt": "2026-12-11T04:25:42.000Z",
+          "score": 37.7,
+          "articles": [
+            {
+              "title": "서울 아파트값 민간 통계에선 96주째 상승…강남구는 3년10개월 만에 최대 하락",
+              "source": "와이드경제",
+              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1MMmhQQjZ0UExPXzR6UFAwMmRyRVI5TG0xR0NTMXFydjRNYmRIR3Nfdk15M3g0d3FmcWJzY2JsOUxhSU9id00wUk9NRVlUNlR2MlF2OEM1bEZLNEJZdDlqU3BmckFvRmRWaE5iSA?oc=5",
+              "publishedAt": "2026-12-11T04:25:42.000Z"
+            },
+            {
+              "title": "서울 아파트값 96주째 상승…오름세는 다소 둔화",
+              "source": "스페셜경제",
+              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE45NGNaT2FRb3N6RnRKYzhfaTRxekdPQTNVTVByaldTOGJpUGcwYnk5YkFtTi1DU2dRdy0yM25WZlBwT0hpaUNTTzdFdTR6eW1PNGZjV1FpQ01iVjZNdGRKcjBlci1uZ3lGaG9XMw?oc=5",
+              "publishedAt": "2026-12-11T01:52:10.000Z"
+            },
+            {
+              "title": "서울 아파트값, 민간 통계에선 96주 연속 상승",
+              "source": "뉴시스",
+              "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5BbWpub1lIRzhZMHpyVEt0MHE1R1VRRDRXaGd6UTBNbVhSV3dTc0t5RXRqd3A4eWFveUJTT2d4Z3JWMnZnR2tRSzlSOC1xT3RRT3NpMmtiUHJUUWpudEVFYUtlOHJKSHR4ZDFOd0hVcUMzMXMxUmJOMdIBeEFVX3lxTE5BbWpub1lIRzhZMHpyVEt0MHE1R1VRRDRXaGd6UTBNbVhSV3dTc0t5RXRqd3A4eWFveUJTT2d4Z3JWMnZnR2tRSzlSOC1xT3RRT3NpMmtiUHJUUWpudEVFYUtlOHJKSHR4ZDFOd0hVcUMzMXMxUmJOMQ?oc=5",
+              "publishedAt": "2026-12-10T21:18:24.000Z"
+            },
+            {
+              "title": "서울 아파트 시장 '찬바람'...전세는 96주째 상승 행진",
+              "source": "YTN",
+              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1lalFzYWowLURYOUlvdWhnS2xuZmt2QTJ5MHdhazZhbXRJcmpBVEQ3d1NvcXhTdHYwQ2pkMTFWbmpWMVI3M0p0TjNNVlRSTG5GMnkyeW4xRng0N3ZMb2c?oc=5",
+              "publishedAt": "2026-12-10T15:37:00.000Z"
             }
           ]
         },
         {
           "id": "seoul-realestate-8",
-          "headline": "헷갈리네 서울 집값...내린거야? 오르는 거야?",
-          "summary": "서울 아파트값이 내리는지 오르는지 방향이 엇갈려 보인다는 보도가 나왔다. 일부 지역에서는 1년 사이 2억원 넘게 오른 곳도 있다.",
-          "sourceCount": 3,
-          "updatedAt": "2026-12-11T01:44:00.000Z",
-          "score": 29.4,
+          "headline": "한국부동산원, 전국 아파트 매매 0.02%·전세 0.07% 상승…서울 매매는 0.05% 하락",
+          "summary": "한국부동산원 조사에서 전국 아파트값은 0.02% 올랐고 서울은 0.05% 내렸다. 송파는 0.58%, 강남은 0.38% 하락했으며 전셋값은 0.07% 올랐다.",
+          "sourceCount": 4,
+          "updatedAt": "2026-12-10T13:49:40.000Z",
+          "score": 30.4,
           "articles": [
             {
-              "title": "헷갈리네 서울 집값...내린거야? 오르는 거야?",
-              "source": "SBS Biz",
-              "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8zLXFYZDNUT3hTa0Q4cWllbjBWVGpsX1REb0pUcVBzM1NSTFZMWEE4VldZa2ZWQk9PWVB0NWptZjdLOHlfMGFPUTFiMURvbmtBRXNr0gFYQVVfeXFMTWpVMkVLWXdZenVXQ2d5TzJ6UVV4amdiM0kwdFlnQVYtRFJvMC1Fajd3dWFFVEtQYzhQUzN0aUlHUkhNcmE1U0VjQkwzenZNcWNyb2doYk1Rag?oc=5",
-              "publishedAt": "2026-12-11T01:44:00.000Z"
+              "title": "한국부동산원, 전국 아파트 매매 0.02%·전세 0.07% 상승…서울 매매는 0.05% 하락",
+              "source": "국제뉴스",
+              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9lVjV5ZjhMVmhCRDlwdS11NW9aT29pVFA4UDJvelNwT2tWaVlsWWpJOU52dTVmc3h6UG1QM0RDanNHYk5DWllYdUp1SjE0RDhNSkp1cjI4ZFNJdjNkSl9lZWRnUG5tc01VenJRZURn?oc=5",
+              "publishedAt": "2026-12-10T13:49:40.000Z"
             },
             {
-              "title": "[알쓸부잡]서울 아파트값, 내린거야 계속 오르는 거야?",
-              "source": "비즈워치",
-              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zOVNwdXkyVnpUS2JDR1dKaEhiVHdsOWlVdFFkRmQ3OXQ3a2FWUENuVnZmRlVfQ2puVkZCNERlN1d1V2txc3VvdlAtUkVvWE4wNW5qYWYxYVc5bi1TQnY3SjJRWmZDUGxuRmgwOWFQSzM?oc=5",
-              "publishedAt": "2026-12-10T21:36:03.000Z"
+              "title": "전국 아파트값 0.02% 상승… 서울은 0.05% 하락, 전셋값은 0.07% 올라",
+              "source": "포인트데일리",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1fcG5pTDVXbjg2QXljSTRCeDl1Mmw3UzA5R1h1Y05NdXFWTVRwUnB5Rm53UkpCRVduSVF4YVJGRHB5cEVhb3hqT3lQTmtiR2pnVkNuWUptOTU5OGphTWt5SE1tbXNrcTZfZHhVSHlEM3fSAXRBVV95cUxPaHNwQWY0TWtBYlhrM2tIeXMzWXViVFdxbFlYR2VxUU1HVjFKcEtXUTF0TFk0WWw4LWpRUUM4S3BjS2VtUTl4TEF5SUtfWjlvNG1FNE53YXRWWUJLb2Zma2k2VjQ0QkVBb255SXJnTThLR1BZZQ?oc=5",
+              "publishedAt": "2026-12-10T10:20:00.000Z"
             },
             {
-              "title": "여기 집값 왜 이렇게 오르는 거야…1년 새 2억 넘게 뛴 ‘이 동네’",
-              "source": "서울경제",
-              "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBxX1duOUVKSGlWX1lBV3hkMDNxX3BUamlBVEJhbUM3TXpvY1NXVVNUVDMwdVVIaGZJTnJhVTFKT2xZdDA5N3RWVENTaG84S3NxemfSAVNBVV95cUxQQnRjUy1qM1dWYjNMR1k5YUx2OFpDV1h3YUJzUDN4cndtaXJaX0xRNVVlc1lYOVN1WDJObXZEV2V1UkxnSVBpUVVQRlF6VHFBOHhEQQ?oc=5",
-              "publishedAt": "2026-12-09T10:32:35.000Z"
+              "title": "한국부동산원, 전국 아파트값 0.02%↑···서울 매매는 0.05%↓",
+              "source": "스마트비즈",
+              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBZbWRabEs3QUdLcEl5ZzBYNWRUSzZwdXlJcnVUOXVfbm1xNER5UFZPSEpKZmFRendzdmNBVlRLSl9vM1NfZEhKOWo3eDViUGtEWTlEYlU3RW8tNXJONUl2b3RlTkRxckRYMGtlQg?oc=5",
+              "publishedAt": "2026-12-10T06:55:05.000Z"
+            },
+            {
+              "title": "전국 아파트 매매·전세시장 양극화… 서울 매매 하락에도 전세 상승",
+              "source": "THE NEWS",
+              "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1TRzEwNXhqRWQzZGpNaE1WaXpEclhVd1k1NEpXWnd3ejFNT0hxTTJFaXVqSEtLajcyZElZN25Lekc1VVdZZkpsbHhiVmVzX2dZZno4RkZrTXdQQW40LUN3aWtxMEVhbFNpTDJN0gFvQVVfeXFMTXpSZTE1cTQ3c0dOY3ltRUktM0JwUW9HSUpTdGtWRUVlQjVPYVVDY0U1d0p6dF82RnNpdEpGbmlOblJVWTFKckFUbDVWVEFwN0FCVVZEX0RsSHlZS1lhSUdNWnMzeDc3S1B6QlR2QUxN?oc=5",
+              "publishedAt": "2026-12-10T05:22:38.000Z"
             }
           ]
         },
         {
           "id": "seoul-realestate-9",
-          "headline": "주택 인허가·자금 원스톱 지원…주택공급 통합지원센터 11일 출범",
-          "summary": "주택 인허가와 자금 지원을 한곳에서 처리하는 주택공급 통합지원센터가 11일 문을 열었다. 재개발 지원팀은 서울 5개, 경기·인천 3개 권역으로 운영된다.",
+          "headline": "여의도 재건축도 1년새 6억 빠졌다",
+          "summary": "서울 여의도 재건축 단지 가격이 1년 사이 6억원 정도 내렸다는 보도가 나왔다.",
           "sourceCount": 3,
-          "updatedAt": "2026-12-11T01:26:00.000Z",
-          "score": 29.2,
+          "updatedAt": "2026-12-11T07:49:00.000Z",
+          "score": 29.4,
           "articles": [
             {
-              "title": "주택 인허가·자금 원스톱 지원…주택공급 통합지원센터 11일 출범",
-              "source": "nbn 시사경제",
-              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB6Z3A0bmwxWi14YjVBVUpybDQtZWZVazJLX3pyNG5qSUZTNHdUbUVsWk13S0VzUTZEb255dERtalJ3RURlMzBsV2w0Z2pJQXAtdlJJVVNUSDNLQy1MUWNkNk9mVmlJMV93V2c?oc=5",
-              "publishedAt": "2026-12-11T01:26:00.000Z"
+              "title": "목동 옆 여의도 재건축은 지금…",
+              "source": "주간현대",
+              "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1aQXZjampKcXFDeTlWaTJpejVpcWRjNVBZdUhKcXdLVnYtc2M3eDFNd2hsTG1ISzhYY3RFNDNnVUJBNUU?oc=5",
+              "publishedAt": "2026-12-11T07:49:00.000Z"
             },
             {
-              "title": "주택공급 통합지원센터 11일 출범…재개발 지원팀 서울 5·경기·인천 3권역",
-              "source": "제민일보",
-              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54TUU0S2ljWE9jelY0MG82VWtJREQ5enBVa2FVQkM5di04bDdiZWZDUU9ZN01kUW93RnZDSm9YRTJBMndlejhTLWx1NjlRcTM2c1ZvLU5xVHpCejgxU3JQYzhaY2J5YVE?oc=5",
-              "publishedAt": "2026-12-10T12:56:53.000Z"
+              "title": "여의도 재건축도 1년새 6억 빠졌다",
+              "source": "헤럴드경제",
+              "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5UVlJQWEhPaU54cnBFU1N5MEJiek4za3N3aWQ5LUx6cnU3aTJnQjU3SnY0alE1TzBtOExNTUo1Y3JlazVqNmpuN2paSzRYNzdWY1cxTWZabw?oc=5",
+              "publishedAt": "2026-12-10T02:16:44.000Z"
             },
             {
-              "title": "서울 아파트값 2주 연속 하락…정부, 주택공급 통합지원센터 출범",
-              "source": "SBS Biz",
-              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBJblZZakJhbG1IeUZudndXOW1COW5vMXViS1FGNmJpMDhDTUlmQ0t6N3k0bEVJNWFiZkJVVGk3NEJJbEdEUXVxd1VEX1NLa2F0cUxXYXM1d3rSAVhBVV95cUxQSW5WWWpCYWxtSHlGbnZ3VzltQjlubzF1YktRRjZiaTA4Q01JZkNLejd5NGxFSTVhYmZCVVRpNzRCSWxHRFF1cXdVRF9TS2thdHFMV2FzNXd6?oc=5",
-              "publishedAt": "2026-12-10T08:51:00.000Z"
+              "title": "여의도 재건축도 1년새 6억 빠졌다",
+              "source": "헤럴드경제 미주판",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0tRjFydnVqdU1NQnBEdzFPRTZsZnZZQkdOU0d3aklEUnZCYk16c0NyRUtRMnNMLWMxVWI1T3U2U0puUXAxM1RZZ2RaZnBMLUs2dlE1aFhSTjRFUjlsZXFQZQ?oc=5",
+              "publishedAt": "2026-12-09T09:16:00.000Z"
             }
           ]
         },
         {
           "id": "seoul-realestate-10",
-          "headline": "서울 아파트값 하락폭 커져도…전셋값 오름폭 확대",
-          "summary": "서울 아파트값이 이번 주 0.05% 떨어져 하락폭이 전주보다 커졌다. 반면 전셋값은 오름폭이 확대됐고 과천·분당은 하락으로 돌아섰다.",
+          "headline": "[부동산라운지-12월1주]서울 아파트값 95주 만에 하락 전환…송파·강남 낙폭 확대",
+          "summary": "서울 아파트값이 95주 만에 하락으로 돌아섰고 송파·강남의 낙폭이 커졌다. 전세가격지수는 역대 최고치를 나타냈다.",
           "sourceCount": 3,
-          "updatedAt": "2026-12-11T00:54:00.000Z",
-          "score": 28.9,
+          "updatedAt": "2026-12-11T05:51:39.000Z",
+          "score": 28.4,
           "articles": [
             {
-              "title": "서울 아파트값 하락폭 커져도…전셋값 오름폭 확대",
-              "source": "데일리안",
-              "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNWVQwTXZ5cjZOSzlFYnBGY29sLTdETWRENGFldkpmV3UzVUtWTVRPZ0lHZVlLSnk0NTJsWGtQWVBxOU1acXRZWTFYQVpZT1FEaENueW4zdVA5bGNGdmxHREcxSzh3YnNNWWEwWGNWcEh6dVRoVDJOZ2pHeHoweV9sa1FaVmRaS2k3eldHZ2pNTTY3WGVmNTlMTHJXbTFSUl9MTVNLZXI1YTNtRmZJTTRPVjQyeko3NlU5UlNJUUZUblQxSWg4aHFWaWR4WjJxbFA0bm1MSmNKQWkyX0Z2VnlvZThVdTV0bHp0cmpPLW12TDQtQWtRMFBNaDZDZnltTXdfYWtNNWN2SDlfSDBnTG03Z3lQa3VzMXc1LW94T05TbkYyRlE?oc=5",
-              "publishedAt": "2026-12-11T00:54:00.000Z"
+              "title": "[전문가 기고] 서울 아파트 95주 만에 하락, 차라리 다행이다",
+              "source": "서울파이낸스",
+              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9iWjJjbV85OWlMaWZ5QUZfS0JRTmF1OXVDeGdTNGJwRjZpRTl5Z3BOakpLS3RSUHhYTERZOGduMF9KdGp3TDZ0Y05qSy0tRnlvbkZManFEQlpkVWEtYkd5blpGOHprb1RueXc?oc=5",
+              "publishedAt": "2026-12-11T05:51:39.000Z"
             },
             {
-              "title": "서울 아파트값 −0.05% 내려…전주보다 하락폭 확대",
-              "source": "KBS 뉴스",
-              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ORWRsb1l5THd5V3JIMHE4NWMzWVJBN0pOMGNKTWFyRkpLVlE2VTJFMEJETGNfMmVSRS0wNWpISEVsQ19ZbFhqMEtic0kwVVRCS0xvTHlKblVNc3c?oc=5",
-              "publishedAt": "2026-12-10T05:03:00.000Z"
+              "title": "[부동산라운지-12월1주]서울 아파트값 95주 만에 하락 전환…송파·강남 낙폭 확대",
+              "source": "비즈트리뷴",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1uX3lpajRUZEVocnNrVE84SW9mN3N0MU1odUxHY3BzbTJOTmFJb2hPWlVnTmF0QnljRDlJNF94UkFKZFZCYTZ2VjF6b2VfYzBGOEhVR28tVjd4Y3RpeW9yZXA1OVRGc24yX1JnYzVtNF8?oc=5",
+              "publishedAt": "2026-12-10T22:55:33.000Z"
             },
             {
-              "title": "서울 아파트값 하락 폭 커져…경기도 주춤, 과천·분당 하락 전환",
-              "source": "스트레이트뉴스",
-              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0tQ2FpRUdMTERPdTZjd3dsWDVvbEl4dERvWG5ZTkVDWEJlWWszSUoyUTRwMXFwRzFjN2licTJjRDB2LUJOQjhfZEsxOWxaUGxoV2NrbzF0SFo4ZXUxWGpQQU1lRXNsdjFORXNHUnh6ZnZuVVnSAXdBVV95cUxPeTRHNzN2NEtIUllWdXVXRXItQkxsUVZGWm9fVTZEc1E5WjNuVnR1T0MwZlBMMmI3MGJuTXByZkV6b21Da3dDQ0lxUzV4Z0lEOFI1TVJvSkZLbHcwSm5sUDIyYWFRMVNSTjI3dHByYnJHbm95RTlHdw?oc=5",
-              "publishedAt": "2026-12-10T05:00:00.000Z"
+              "title": "서울아파트값 95주만 하락, 전세가격지수는 역대최고",
+              "source": "kmjournal",
+              "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE45RERNcmZYNk9sV2wwdmN1UEVlY0xuRWUwUXFTbHBQc3JDNWRwbTN2bzhyemFuRU9IcFk4LXZJQ3l1VUNMYTJoTDVJNXJwdlBsNTZqc1VCU3U2M2hPOU5taDNDZ3F4YXJFOENJ?oc=5",
+              "publishedAt": "2026-12-10T02:37:05.000Z"
             }
           ]
         }
